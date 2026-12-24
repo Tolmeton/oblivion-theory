@@ -8,7 +8,7 @@
 >
 > **記号上の注意 (Notation Caveat):** 本稿における α は Amari の α-接続パラメータであり、α ∈ ℝ（α > 0: m-接続/ボソン的、α < 0: e-接続/フェルミオン的、α = 0: 臨界相転移）として定義される。Paper VIII §6 では異なるパラメータ α ∈ [0,1] が忘却の強度として導入されるが、両者は α_VIII(n) = n/ω による正規化で接続される（Paper VIII 系 6.5.3 参照）。混同を避けるため、文脈から一意に定まらない場合は α_III（本稿）、α_VIII（Paper VIII）と添字で区別する。また、本稿で曲率に用いる K は統一記号表では K_geom に対応し、Paper IV の K_total / K_task / K_ext とは別物である。
 >
-> **ブリッジ注.** Paper II の 0-cell / 1-cell は局所規約として de Rham 的次数 $d_{\mathrm{dR}}$ を用いている。Paper VIII の α-忘却濾過は知覚階層 $d_{\mathrm{hier}}$ を用いるが、両者は競合しない。本稿は α_III による Z₂-セクターを扱い、$d_{\mathrm{dR}}$ の局所差分を $d_{\mathrm{hier}}$ の大域階層へ橋渡しする中間稿として読む。CPS0'[^cps0iii] も本稿では作業名として参照し、厳密導出は Paper VIII に譲る。さらに、Paper II で使う $\Delta d \sim \mathrm{ord}(\ker U)$ という整数化は、双対平坦な場合には厳密だが、一般多様体では holonomy 補正を受ける proxy として読む。
+> **ブリッジ注.** Paper II の 0-cell / 1-cell は局所規約として de Rham 的次数 $d_{\mathrm{dR}}$ を用いている。Paper VIII の α-忘却濾過は知覚階層 $d_{\mathrm{hier}}$ を用いるが、両者は競合しない。本稿は α_III による Z₂-セクターを扱い、 $d_{\mathrm{dR}}$ の局所差分を $d_{\mathrm{hier}}$ の大域階層へ橋渡しする中間稿として読む。CPS0'[^cps0iii] も本稿では作業名として参照し、厳密導出は Paper VIII に譲る。さらに、Paper II で使う $\Delta d \sim \mathrm{ord}(\ker U)$ という整数化は、双対平坦な場合には厳密だが、一般多様体では holonomy 補正を受ける proxy として読む。
 
 [^cps0iii]: 本系列では CPS0' を本稿段階では作業公理として用い、Paper VIII §6 で改めて導出する。
 
@@ -332,7 +332,7 @@ $$(f_1 \otimes_K f_2) \circ (g_1 \otimes_K g_2) = (-1)^{|f_2| \cdot |g_1|} (f_1 
 
 **Case 2: 奇×奇 → 偶 (|f| = |g| = 1).** 両射は Hahn 分解を反転。合成 $g \circ f$ は反転の反転 → 保存。したがって $|g \circ f| = 0$ (偶)。テンソル: $(f_1 \otimes_K f_2) \circ (g_1 \otimes_K g_2) = (-1)^{1 \cdot 1} (f_1 \circ g_1) \otimes_K (f_2 \circ g_2) = -(f_1 \circ g_1) \otimes_K (f_2 \circ g_2)$。この符号の出現は外積代数の $e_i \wedge e_j = -e_j \wedge e_i$ と整合。 ✅
 
-**Case 3: 偶×奇 → 奇 (|f| = 0, |g| = 1 or vice versa).** 合成は奇。保存→反転 → 反転 or 反転→保存 → 反転。$|g \circ f| = 1$。テンソル: Koszul 符号 $(-1)^{1 \cdot 0} = 1$ or $(-1)^{0 \cdot 1} = 1$。符号変化なし。 ✅
+**Case 3: 偶×奇 → 奇 (|f| = 0, |g| = 1 or vice versa).** 合成は奇。保存→反転 → 反転 or 反転→保存 → 反転。 $|g \circ f| = 1$。テンソル: Koszul 符号 $(-1)^{1 \cdot 0} = 1$ or $(-1)^{0 \cdot 1} = 1$。符号変化なし。 ✅
 
 **結合律の検証.** 3射 $f, g, h$ の合成 $(h \circ g) \circ f = h \circ (g \circ f)$ を全8通りの Z₂ 組合せ $(|f|, |g|, |h|) \in \{0,1\}^3$ で検証する。Koszul 符号の蓄積量は各ケースで:
 
@@ -343,7 +343,7 @@ $$(-1)^{|g| \cdot |f|} \cdot (-1)^{|h| \cdot (|g| + |f|)} = (-1)^{|g||f| + |h||g
 - **copy/anti-copy の整合性**: copy (偶) と anti-copy (奇) が混在するテンソル合成で Koszul 符号が整合的に伝播する。上記 Case 2 の $(-1)^{1 \cdot 1} = -1$ がこれを保証。
 - **del/anti-del の整合性**: del の自然性 ($|del| = 0$) と anti-del の超自然性 ($|anti\text{-}del| = 1$) は (aM-3) で検証済み。
 
-以上を合わせ、$\mathcal{C}^{Z_2}$ は symmetric monoidal supercategory を構成する。 □
+以上を合わせ、 $\mathcal{C}^{Z_2}$ は symmetric monoidal supercategory を構成する。 □
 
 **リマーク (構成の正準性).** anti-copy の定義は Hahn 分解 X = P ⊔ N に依存する。Hahn 分解は μ-a.e. で一意であるため、anti-copy は正準的に (一意的に) 構成される。これは α > 0 における copy の一意性 (Fritz [16, Prop. 2.4]) の反-Markov 版である。
 
@@ -357,7 +357,7 @@ $$(-1)^{|g| \cdot |f|} \cdot (-1)^{|h| \cdot (|g| + |f|)} = (-1)^{|g||f| + |h||g
 
 Fritz [16, Def. 12.1] による条件付き独立性の圏論的定義を回顧する (Paper II, §3.7.1 の詳細を圧縮):
 
-**Fritz factorization.** Markov category $\mathcal{C}$ において、分布 $\psi: I \to X \otimes W \otimes Y$ が「$X$ と $Y$ が $W$ を条件として独立」($X \perp Y \mid W$) を示すとは:
+**Fritz factorization.** Markov category $\mathcal{C}$ において、分布 $\psi: I \to X \otimes W \otimes Y$ が「 $X$ と $Y$ が $W$ を条件として独立」($X \perp Y \mid W$) を示すとは:
 
 $$\psi = (f \otimes \mathrm{id}_W \otimes g) \circ (\mathrm{id}_W \otimes \mathrm{copy}_W) \circ \mathrm{copy}_W \circ \varphi \quad \cdots (\star)$$
 
@@ -370,29 +370,29 @@ $(\star)$ の構造的前提は3つある:
 
 α < 0 では3つすべてが崩壊する:
 - (1) copy → anti-copy (幂零: $e_x \wedge e_x = 0$)
-- (2) $\varphi: I \to W$ は ill-defined ($\int \Phi \neq 1$、$I$ の終対象性崩壊)
+- (2) $\varphi: I \to W$ は ill-defined ($\int \Phi \neq 1$、 $I$ の終対象性崩壊)
 - (3) 可換性 → 反可換性 ($\sigma \circ \mathrm{anti\text{-}copy} = -\mathrm{anti\text{-}copy}$)
 
 #### 3.4.2 条件付き排他性の定義
 
-**定義 3.4.1 (条件付き排他性).** 反-Markov 圏 $\mathcal{C}^{aM}$ において、射 $\psi: J \to X \wedge W \wedge Y$ が「$X$ と $Y$ が $W$ を条件として排他的」($X \barwedge Y \mid W$) であるとは、以下の**反-factorization 条件**を満たすことをいう:
+**定義 3.4.1 (条件付き排他性).** 反-Markov 圏 $\mathcal{C}^{aM}$ において、射 $\psi: J \to X \wedge W \wedge Y$ が「 $X$ と $Y$ が $W$ を条件として排他的」($X \barwedge Y \mid W$) であるとは、以下の**反-factorization 条件**を満たすことをいう:
 
 $$\psi = (f \wedge \mathrm{id}_W \wedge g) \circ (\mathrm{id}_W \wedge \mathrm{anti\text{-}copy}_W) \circ \mathrm{anti\text{-}copy}_W \circ \phi \quad \cdots (\star\star)$$
 
-ここで $f: W \to X$, $g: W \to Y$ は反-Markov 圏の射、$\phi: J \to W$ は正規化射 ($J$ は $\|\Phi_W\|^{-1} \Phi_W$ で正規化された全変動源)。
+ここで $f: W \to X$, $g: W \to Y$ は反-Markov 圏の射、 $\phi: J \to W$ は正規化射 ($J$ は $\|\Phi_W\|^{-1} \Phi_W$ で正規化された全変動源)。
 
 **リマーク.** $(\star)$ と $(\star\star)$ の構造的差異:
 - $(\star)$ は $\otimes$ (テンソル積、対称) を使い、情報を**複製して分配**する
 - $(\star\star)$ は $\wedge$ (外積、反対称) を使い、情報を**排斥しつつ配分**する
 - $(\star)$ の $I$ (終対象) は $(\star\star)$ の $J$ (全変動正規化源) に置き換わる
 
-**定義 3.4.2 (排斥ブランケット; exclusion blanket).** 反-Markov 圏の対象 $X$ に対し、$X$ の排斥ブランケット $E(X)$ とは、$\mathrm{Hom}(-, X)$ の以下の3分割:
+**定義 3.4.2 (排斥ブランケット; exclusion blanket).** 反-Markov 圏の対象 $X$ に対し、 $X$ の排斥ブランケット $E(X)$ とは、 $\mathrm{Hom}(-, X)$ の以下の3分割:
 
 $$\mathrm{Hom}(-, X) = \mathrm{Hom}_{\mathrm{int}}(-, X) \amalg \mathrm{Hom}_E(-, X) \amalg \mathrm{Hom}_{\mathrm{ext}}(-, X)$$
 
 であって、以下を満たすものをいう:
-- **分割条件**: $\mathrm{Hom}_{\mathrm{int}}$, $\mathrm{Hom}_E$, $\mathrm{Hom}_{\mathrm{ext}}$ は互いに素
-- **条件付き排他性**: $\mathrm{int} \barwedge \mathrm{ext} \mid E$ — すなわち、$\mathrm{ext}$ と $\mathrm{int}$ が $E$ を経由して同時に同一状態を取る射は恒等的にゼロ
+- **分割条件**: $\mathrm{Hom}_{\mathrm{int}}$, $\mathrm{Hom}_E$, $\mathrm{Hom} _{\mathrm{ext}}$ は互いに素
+- **条件付き排他性**: $\mathrm{int} \barwedge \mathrm{ext} \mid E$ — すなわち、 $\mathrm{ext}$ と $\mathrm{int}$ が $E$ を経由して同時に同一状態を取る射は恒等的にゼロ
 
 #### 3.4.3 条件付き排他性の性質
 
@@ -404,11 +404,11 @@ $$\mathrm{Hom}(-, X) = \mathrm{Hom}_{\mathrm{int}}(-, X) \amalg \mathrm{Hom}_E(-
 
 (iii) **幂零合成**: $\psi$ の自己合成 $\psi \circ \psi = 0$ ($X \wedge X$ の反対称性)。
 
-*証明.* (i) $(\star\star)$ において $X = Y$ かつ $f = g$ とすると、$\mathrm{anti\text{-}copy}_W \circ \mathrm{anti\text{-}copy}_W$ が出現する。$\mathrm{anti\text{-}copy}$ は外積代数に値を取るため、$e_w \wedge e_w = 0$ ($\forall w \in W$) から $\psi|_\Delta = 0$。これは aM-4 (幂零性) の直接的帰結。
+*証明.* (i) $(\star\star)$ において $X = Y$ かつ $f = g$ とすると、 $\mathrm{anti\text{-}copy}_W \circ \mathrm{anti\text{-}copy}_W$ が出現する。 $\mathrm{anti\text{-}copy}$ は外積代数に値を取るため、 $e_w \wedge e_w = 0$ ($\forall w \in W$) から $\psi| _\Delta = 0$。これは aM-4 (幂零性) の直接的帰結。
 
-(ii) $(\star\star)$ で $f$ と $g$ を交換すると、$e_x \wedge e_y \mapsto e_y \wedge e_x = -(e_x \wedge e_y)$ (外積の反可換性) から $\psi_{g,f} = -\psi_{f,g}$。これは aM-2 (反可換性) の帰結。
+(ii) $(\star\star)$ で $f$ と $g$ を交換すると、 $e_x \wedge e_y \mapsto e_y \wedge e_x = -(e_x \wedge e_y)$ (外積の反可換性) から $\psi_{g,f} = -\psi_{f,g}$。これは aM-2 (反可換性) の帰結。
 
-(iii) (i) と (ii) の合成: $\psi \circ \psi$ は $X \wedge X$ への射だが、(i) により対角成分がゼロ、(ii) により非対角成分が反対称。$X \wedge X$ への反対称射の自己合成は、$\Lambda^2$ の自然な $\Lambda^4$ への射が $\dim X < 4$ で消滅することに対応 (有限状態空間の場合)。一般には外積代数の次数上昇と高次幂零性により $\psi^2 = 0$。 □
+(iii) (i) と (ii) の合成: $\psi \circ \psi$ は $X \wedge X$ への射だが、(i) により対角成分がゼロ、(ii) により非対角成分が反対称。 $X \wedge X$ への反対称射の自己合成は、 $\Lambda^2$ の自然な $\Lambda^4$ への射が $\dim X < 4$ で消滅することに対応 (有限状態空間の場合)。一般には外積代数の次数上昇と高次幂零性により $\psi^2 = 0$。 □
 
 **命題 3.4.4 (対比定理: 条件付き独立 vs 条件付き排他).** $\alpha > 0$ と $\alpha < 0$ のセクターにおいて、以下の対応が成立する:
 
@@ -434,15 +434,15 @@ $$\mathrm{Hom}(-, X) = \mathrm{Hom}_{\mathrm{int}}(-, X) \amalg \mathrm{Hom}_E(-
 
 (iii) $X$ 上の $\mathrm{anti\text{-}copy}_X$ が非自明 ($\mathrm{anti\text{-}copy}_X \not\equiv 0$)
 
-*証明.* (ii)→(iii): §3.2 Step 3 の anti-copy の構成式より、$P \neq \emptyset$ かつ $N \neq \emptyset$ ならば異なる符号の元 $p \in P$, $n \in N$ が存在し、$e_p \wedge e_n \neq 0$ であるから anti-copy は非自明。
+*証明.* (ii)→(iii): §3.2 Step 3 の anti-copy の構成式より、 $P \neq \emptyset$ かつ $N \neq \emptyset$ ならば異なる符号の元 $p \in P$, $n \in N$ が存在し、 $e_p \wedge e_n \neq 0$ であるから anti-copy は非自明。
 
-(iii)→(i): anti-copy が非自明なら、定義 3.4.2 の排斥条件 $\mathrm{int} \barwedge \mathrm{ext} \mid E$ は anti-copy による外積分解が well-defined であることから満たされる。$E$ の構成は Paper II §3.7.2 の Markov blanket 生成定理 (Face Lemma) の α 符号反転版として得られる。
+(iii)→(i): anti-copy が非自明なら、定義 3.4.2 の排斥条件 $\mathrm{int} \barwedge \mathrm{ext} \mid E$ は anti-copy による外積分解が well-defined であることから満たされる。 $E$ の構成は Paper II §3.7.2 の Markov blanket 生成定理 (Face Lemma) の α 符号反転版として得られる。
 
-符号理論的に見ると、ここでの exclusion blanket は Markov blanket の「排他的 check node 版」である。anti-copy は bit-flip を補正するのではなく、同一状態の二重占有を禁止することで erasure を露出させる。したがって Face Lemma の detectability 条件は、$\alpha < 0$ セクターでは「何が複製不能か」を局在化する排斥検査面として読める。対応表は `01_草稿｜Drafts/07_インキュベータ｜Incubator/FaceLemma_技術設計.md`。
+符号理論的に見ると、ここでの exclusion blanket は Markov blanket の「排他的 check node 版」である。anti-copy は bit-flip を補正するのではなく、同一状態の二重占有を禁止することで erasure を露出させる。したがって Face Lemma の detectability 条件は、 $\alpha < 0$ セクターでは「何が複製不能か」を局在化する排斥検査面として読める。対応表は `01_草稿｜Drafts/07_インキュベータ｜Incubator/FaceLemma_技術設計.md`。
 
-(i)→(ii): 対偶を示す。$P = \emptyset$ (全元が奇) または $N = \emptyset$ (全元が偶) のとき、$\Phi_X$ は定符号であり α > 0 の構造に退化する。このとき exclusion blanket は Markov blanket に退化し、非自明な排斥構造は持たない。 □
+(i)→(ii): 対偶を示す。 $P = \emptyset$ (全元が奇) または $N = \emptyset$ (全元が偶) のとき、 $\Phi_X$ は定符号であり α > 0 の構造に退化する。このとき exclusion blanket は Markov blanket に退化し、非自明な排斥構造は持たない。 □
 
-**系 3.4.6 (排斥ブランケットの唯一性).** 反-Markov 圏における排斥ブランケット $E(X)$ は、Hahn 分解の $\mu$-a.e. 一意性から、$\mu$-a.e. で一意に定まる。
+**系 3.4.6 (排斥ブランケットの唯一性).** 反-Markov 圏における排斥ブランケット $E(X)$ は、Hahn 分解の $\mu$-a.e. 一意性から、 $\mu$-a.e. で一意に定まる。
 
 *証明.* §3.2 リマークの構成の正準性と同一の論法。Hahn 分解 $X = P \sqcup N$ は $\mu$-a.e. 一意であり、anti-copy の構成は Hahn 分解のみに依存する。したがって排斥ブランケットも $\mu$-a.e. 一意。 □
 
@@ -664,8 +664,8 @@ $$\delta^2 S[\Phi] = \int_M \left( \frac{C(\alpha,g)}{2} \|\nabla\delta\Phi\|_g^
 $$\mathcal{L}_{\text{FR}} \approx \frac{1}{2} B_{\text{FR}} \cdot \Phi^2, \qquad \mathcal{L}_{\text{JF}} \approx \frac{1}{2} B_{\text{JF}} \cdot \|\nabla\Phi\|_g^2$$
 
 ここで:
-- $B_{\text{FR}} := \partial^2 \mathcal{L}_{\text{FR}}/\partial\Phi^2 |_{\Phi=0} > 0$ (FR 圧縮曲率 — I-射影距離の2次係数)
-- $B_{\text{JF}} := \partial^2 \mathcal{L}_{\text{JF}}/\partial(\nabla\Phi)^2 |_{\Phi=0} > 0$ (JF 拡散曲率 — pullback 計量の2次係数)
+- $B_{\text{FR}} := \partial^2 \mathcal{L}_{\text{FR}}/\partial\Phi^2 | _{\Phi=0} > 0$ (FR 圧縮曲率 — I-射影距離の2次係数)
+- $B_{\text{JF}} := \partial^2 \mathcal{L}_{\text{JF}}/\partial(\nabla\Phi)^2 | _{\Phi=0} > 0$ (JF 拡散曲率 — pullback 計量の2次係数)
 
 同様に、精度項を展開する:
 
@@ -802,7 +802,7 @@ $$I(Z;X) \leq \frac{1}{2} \mathbb{E}\left[\left\|\Sigma^{-1/2} J_f\right\|_F^2\r
 
 $$\|F\|^2 := \frac{1}{4} F_{ij} F^{ij} \leq \frac{\alpha^2}{4} \|T\|_g^2 \cdot \|\nabla\Phi\|_g^2$$
 
-ここで $\|T\|_g^2 = g^{ij}T_i T_j$、$\|\nabla\Phi\|_g^2 = g^{ij}(\partial_i\Phi)(\partial_j\Phi)$。等号は dT = 0 (Chebyshev 形式が閉) かつ dΦ∧T ≠ 0 のとき成立する。
+ここで $\|T\|_g^2 = g^{ij}T_i T_j$、 $\|\nabla\Phi\|_g^2 = g^{ij}(\partial_i\Phi)(\partial_j\Phi)$。等号は dT = 0 (Chebyshev 形式が閉) かつ dΦ∧T ≠ 0 のとき成立する。
 
 *証明.* F_{ij} を展開する:
 
@@ -862,7 +862,7 @@ $$\frac{9\alpha^2\mu^2\sigma^2}{4} \leq \frac{9\alpha^2}{2} \cdot \sigma^2\left[
 
 右辺 - 左辺 = $(9\alpha^2\sigma^2/4)[\mu^2 + (\sigma - 1/\sigma)^2] \geq 0$ ✓
 
-等号は $\sigma = 1$ (dT = 0 は常に成立するが、追加項が消えるのは $\nabla\Phi \parallel T$、すなわち $\mu = 0$ のときで、そのとき $F = 0$) のときではなく、$\langle\nabla\Phi, T\rangle_g = 0$ (∇Φ が T に直交) のときに成立する。ガウス族では $T = (0, 6/\sigma)$ なので、$\langle\nabla\Phi, T\rangle_g = g^{22}(\partial_\sigma\Phi)(6/\sigma) = (\sigma/2)(\sigma - 1/\sigma)(6/\sigma) = 3(\sigma - 1/\sigma)$。$\sigma = 1$ で正確に直交 → 等号。
+等号は $\sigma = 1$ (dT = 0 は常に成立するが、追加項が消えるのは $\nabla\Phi \parallel T$、すなわち $\mu = 0$ のときで、そのとき $F = 0$) のときではなく、 $\langle\nabla\Phi, T\rangle_g = 0$ (∇Φ が T に直交) のときに成立する。ガウス族では $T = (0, 6/\sigma)$ なので、 $\langle\nabla\Phi, T\rangle_g = g^{22}(\partial_\sigma\Phi)(6/\sigma) = (\sigma/2)(\sigma - 1/\sigma)(6/\sigma) = 3(\sigma - 1/\sigma)$。 $\sigma = 1$ で正確に直交 → 等号。
 
 #### 4.3.4 FR 距離と CKA の階層
 
@@ -936,7 +936,7 @@ $$\mathbf{F}_{\text{code}}^* = \beta \cdot \mathbf{F}_{\text{cat}}$$
 
 [BGN25, Appendix E.3] は、有限 β での臨界構造を解析する:
 
-**命題 4.3.12 (β 分岐 [BGN25]).** ガウスチャネル $R = X + \xi$ ($\xi \sim N(0, \sigma^2 I)$) において、最適符号化の条件は $\beta = \beta_0 / \sigma^2$ のスケーリングに従う。$\sigma^2 \to \sigma_c^2$ で新しい非自明な解が分岐 (bifurcation) し、カテゴリ的知覚 (Categorical Perception, CP) の出現に対応する。
+**命題 4.3.12 (β 分岐 [BGN25]).** ガウスチャネル $R = X + \xi$ ($\xi \sim N(0, \sigma^2 I)$ ) において、最適符号化の条件は $\beta = \beta_0 / \sigma^2$ のスケーリングに従う。 $\sigma^2 \to \sigma_c^2$ で新しい非自明な解が分岐 (bifurcation) し、カテゴリ的知覚 (Categorical Perception, CP) の出現に対応する。
 
 *忘却場理論との接続.* この分岐構造は Paper I §4.6 の **pitchfork 分岐** と同型である:
 
@@ -962,13 +962,13 @@ $$P(y=1|x) = \frac{1}{1 + \exp(-2\mu x / \sigma^2)} \qquad (\mu_1 = \mu, \mu_2 =
 
 $$F_{\text{cat}}(x) = \left(\frac{2\mu}{\sigma^2}\right)^2 P(1|x) P(2|x) = \left(\frac{2\mu}{\sigma^2}\right)^2 \cdot \frac{1}{4\cosh^2(\mu x / \sigma^2)}$$
 
-$F_{\text{cat}}(x)$ は $x = 0$ (カテゴリ境界) で最大値 $(2\mu/\sigma^2)^2 / 4$ を取り、$|x| \to \infty$ で指数的に減衰する。
+$F_{\text{cat}}(x)$ は $x = 0$ (カテゴリ境界) で最大値 $(2\mu/\sigma^2)^2 / 4$ を取り、 $|x| \to \infty$ で指数的に減衰する。
 
-Paper I §4 のケース B (異方的忘却) で $\Phi_B = -\log\sigma + (\sigma^2 + \mu^2)/2 - 1/2$ に対し、$\partial^2 \Phi_B / \partial\mu^2 = 1$ は一様。一方 $F_{\text{cat}}(x)$ の $x$ 依存性は入力空間の構造を反映する。**パラメータ空間の Fisher 計量 (Paper I) と入力空間の Categorical Fisher (BGN25) の対応**:
+Paper I §4 のケース B (異方的忘却) で $\Phi_B = -\log\sigma + (\sigma^2 + \mu^2)/2 - 1/2$ に対し、 $\partial^2 \Phi_B / \partial\mu^2 = 1$ は一様。一方 $F_{\text{cat}}(x)$ の $x$ 依存性は入力空間の構造を反映する。**パラメータ空間の Fisher 計量 (Paper I) と入力空間の Categorical Fisher (BGN25) の対応**:
 
 $$g_{\mu\mu}^{\text{Fisher}} = 1/\sigma^2 \quad \leftrightarrow \quad \mathbb{E}_x[F_{\text{cat}}(x)] = \frac{\mu^2}{\sigma^4} \cdot \mathbb{E}_x\left[\frac{1}{4\cosh^2(\mu x/\sigma^2)}\right]$$
 
-右辺の期待値は $\mu/\sigma$ に依存し、$\mu/\sigma \to 0$ (カテゴリが不分離) で $\mu^2/(4\sigma^4) \to 0$、$\mu/\sigma \to \infty$ (完全分離) で指数的減衰。**中間的な $\mu/\sigma$ で最大** を取り、これは忘却場がカテゴリの「分離度」の中間領域で最も活性であるという Paper I の予測と整合する。
+右辺の期待値は $\mu/\sigma$ に依存し、 $\mu/\sigma \to 0$ (カテゴリが不分離) で $\mu^2/(4\sigma^4) \to 0$、 $\mu/\sigma \to \infty$ (完全分離) で指数的減衰。**中間的な $\mu/\sigma$ で最大** を取り、これは忘却場がカテゴリの「分離度」の中間領域で最も活性であるという Paper I の予測と整合する。
 
 ##### 4.3.5e 多クラス (n > 2): 正規 n-シンプレックス上の F_cat
 
@@ -980,7 +980,7 @@ $$P(x | y = k) = \mathcal{N}(\mu_k, \sigma^2 I_n), \qquad P(y = k) = \frac{1}{n+
 
 $$\sum_{k=0}^n \mu_k = 0, \qquad |\mu_k|^2 = R^2 = \frac{nd^2}{2(n+1)}, \qquad \mu_k \cdot \mu_j = -\frac{d^2}{2(n+1)} \quad (k \neq j)$$
 
-*証明.* $|\mu_k - \mu_j|^2 = 2R^2 - 2c = d^2$ と $\sum_{j \neq k} \mu_j = -\mu_k$ から $nc = -R^2$。連立して $R^2 = nd^2/(2(n+1))$、$c = -d^2/(2(n+1))$。□
+*証明.* $|\mu_k - \mu_j|^2 = 2R^2 - 2c = d^2$ と $\sum_{j \neq k} \mu_j = -\mu_k$ から $nc = -R^2$。連立して $R^2 = nd^2/(2(n+1))$、 $c = -d^2/(2(n+1))$。□
 
 **系.** 頂点ベクトルの二次モーメント:
 
@@ -988,7 +988,7 @@ $$\sum_{k=0}^n \mu_k \mu_k^T = \frac{d^2}{2} I_n$$
 
 *証明.* 対称性により $\sum_k \mu_k \mu_k^T \propto I_n$。トレースを取ると $(n+1)R^2 = nd^2/2$。□
 
-**F_cat の事後共分散表現.** softmax 事後確率 $P(k|x) = \exp(\eta_k \cdot x - \psi(\eta, x)) $ に対し、自然パラメータ $\eta_k = \mu_k / \sigma^2$ を用いると:
+**F_cat の事後共分散表現.** softmax 事後確率 $P(k|x) = \exp(\eta_k \cdot x - \psi(\eta, x))$ に対し、自然パラメータ $\eta_k = \mu_k / \sigma^2$ を用いると:
 
 $$[\mathbf{F}_{\text{cat}}]_{\mu\nu}(x) = \text{Cov}_{P(\cdot|x)}[\eta_{Y,\mu}, \eta_{Y,\nu}] = \sum_{k} P(k|x) \eta_{k,\mu} \eta_{k,\nu} - \bar{\eta}_\mu(x) \bar{\eta}_\nu(x)$$
 
@@ -1007,7 +1007,7 @@ $$\mathbf{F}_{\text{cat}}(0) = \frac{1}{(n+1)\sigma^4} \sum_{k=0}^n \mu_k \mu_k^
 | $\text{Tr}(\mathbf{F}_{\text{cat}}(0))$ | $\frac{n}{n+1} \cdot \frac{d^2}{2\sigma^4}$ | $O(1)$ |
 | $\max \text{eig}$ | $d^2 / (2(n+1)\sigma^4)$ | $O(1/n)$ |
 
-*証明.* 系より $\sum_k \mu_k \mu_k^T = (d^2/2) I_n$ であるから、$\mathbf{F}_{\text{cat}}(0) = d^2/(2(n+1)\sigma^4) \cdot I_n$ は等方的。トレースは $n \cdot d^2/(2(n+1)\sigma^4) = n/(n+1) \cdot d^2/(2\sigma^4)$。n=1 を代入すると $d = 2\mu$ (2クラスの中心間距離) で $\text{Tr} = 1/2 \cdot 4\mu^2/(2\sigma^4) = \mu^2/\sigma^4$。これは §4.3.5d の結果と一致する。□
+*証明.* 系より $\sum_k \mu_k \mu_k^T = (d^2/2) I_n$ であるから、 $\mathbf{F}_{\text{cat}}(0) = d^2/(2(n+1)\sigma^4) \cdot I_n$ は等方的。トレースは $n \cdot d^2/(2(n+1)\sigma^4) = n/(n+1) \cdot d^2/(2\sigma^4)$。n=1 を代入すると $d = 2\mu$ (2クラスの中心間距離) で $\text{Tr} = 1/2 \cdot 4\mu^2/(2\sigma^4) = \mu^2/\sigma^4$。これは §4.3.5d の結果と一致する。□
 
 **定理 4.3.11 (β_c の n 非依存性).** IB 分岐条件は事後分散の**全分散分解** (law of total variance) から導かれる:
 
@@ -1040,14 +1040,14 @@ $V(\rho)$ はクラス分離度を測る無次元量であり:
 
 $$\beta_c = f(\rho) \in O(1) \qquad \text{(n に非依存)}$$
 
-ここで $f(\rho)$ は単調増加関数であり、$f(0) = 1$, $f(\infty) = \infty$。
+ここで $f(\rho)$ は単調増加関数であり、 $f(0) = 1$, $f(\infty) = \infty$。
 
 *§4.3.2c との接続.* §4.3.2c の $\beta_c = A / (B_{\text{FR}} + B_{\text{JF}} \cdot \mu_1)$ において:
 - $A$ は独立性多様体への KL 距離 → $\log(n+1)$ (一様分布のエントロピー) でスケール
 - $B_{\text{FR}} + B_{\text{JF}} \cdot \mu_1$ は FR 距離 + JF 項 → $\text{Tr}(\mathbf{F}_{\text{cat}})$ に比例 → $n/(n+1) \cdot d^2/(2\sigma^4)$ でスケール
 - 比: $\log(n+1) / (n/(n+1) \cdot d^2/(2\sigma^4)) = O(\log n / n) \to 0$ as $n \to \infty$
 
-ところが上のスケーリングは **IB の分岐** β_c ではなく **忘却の有効質量** $\lambda(\beta_c)$ のスケーリングである。$\lambda(\beta_c) = \beta_c \cdot B_{\text{FR}} - A$ が正から負に転じる臨界点は:
+ところが上のスケーリングは **IB の分岐** β_c ではなく **忘却の有効質量** $\lambda(\beta_c)$ のスケーリングである。 $\lambda(\beta_c) = \beta_c \cdot B_{\text{FR}} - A$ が正から負に転じる臨界点は:
 
 $$\beta_c^{\text{mass}} = \frac{A}{B_{\text{FR}}} = \frac{2(n+1)\sigma^4 \log(n+1)}{n \cdot d^2 / 2} \cdot \frac{1}{C_{\text{geom}}}$$
 
@@ -1055,7 +1055,7 @@ $n \gg 1$ では $\beta_c^{\text{mass}} \sim 2\sigma^4 \log n / d^2 \to 0$ (対�
 
 **n=1 との検証:** $\beta_c^{\text{mass}}(n=1) = 4\sigma^4 \log 2 / d^2 = \sigma^4 \log 2 / \mu^2$ (d = 2μ)。次元 $n=1$ のシンプレックスは区間 $[0,1]$ であり、IB の2クラス場合の既知結果 $\beta_c \approx \ln 2 / (\mu^2/\sigma^2)$ [Chechik et al. 2005] と整合する。 ✓
 
-**数値的裏付け.** リマーク 4.3.10 の ODE 固有値分解により、$\beta_c^{\text{mass}}$ が定義する bare 質量 $E_0^{\text{free}} = D\mu_1$ は Schrödinger 固有値 $E_0^{\text{full}}$ の 0.2%–14% しか占めないことが n = 2–200 で数値確認されている。$E_0$ の支配的寄与は $|T|^2_g$ ポテンシャル ($\alpha^2$ 依存) からの $\langle V \rangle$ であり、Virial 定理的に $E_0 \approx 2\langle V \rangle$ が成立する。したがって系 4.3.12 の $\beta_c = O(1)$ は bare 部分に対して成立するが、忘却の実効的安定性は命題 4.3.9 の完全有効質量 $\lambda_{\text{full}}(\alpha, \beta)$ で定まる。
+**数値的裏付け.** リマーク 4.3.10 の ODE 固有値分解により、 $\beta_c^{\text{mass}}$ が定義する bare 質量 $E_0^{\text{free}} = D\mu_1$ は Schrödinger 固有値 $E_0^{\text{full}}$ の 0.2%–14% しか占めないことが n = 2–200 で数値確認されている。 $E_0$ の支配的寄与は $|T|^2_g$ ポテンシャル ($\alpha^2$ 依存) からの $\langle V \rangle$ であり、Virial 定理的に $E_0 \approx 2\langle V \rangle$ が成立する。したがって系 4.3.12 の $\beta_c = O(1)$ は bare 部分に対して成立するが、忘却の実効的安定性は命題 4.3.9 の完全有効質量 $\lambda_{\text{full}}(\alpha, \beta)$ で定まる。
 
 ### 4.4 臨界現象としての α = 0 転移
 
@@ -1070,13 +1070,13 @@ $n \gg 1$ では $\beta_c^{\text{mass}} \sim 2\sigma^4 \log n / d^2 \to 0$ (対�
 
 #### 4.4.2 幾何学的に誘起される Landau-Ginzburg 作用
 
-旧来の平均場近似では、相転移の制御パラメータ $r$ が $\alpha$ 自身に依存する（$r \propto \alpha$）と仮定したため、「$\alpha > 0$ における copy の生存（$\eta > 0$）」と「L-G ポテンシャルの最小点」の間に不整合が生じていた。本節では、統計多様体のスカラー曲率 $K$ が秩序パラメータ $\eta$ に共役な**外部場 (source field)** として作用することで、この不整合が完全に解消されることを示す。
+旧来の平均場近似では、相転移の制御パラメータ $r$ が $\alpha$ 自身に依存する（ $r \propto \alpha$）と仮定したため、「 $\alpha > 0$ における copy の生存（ $\eta > 0$）」と「L-G ポテンシャルの最小点」の間に不整合が生じていた。本節では、統計多様体のスカラー曲率 $K$ が秩序パラメータ $\eta$ に共役な**外部場 (source field)** として作用することで、この不整合が完全に解消されることを示す。
 
 **定義 4.4.1 (秩序パラメータ).** CPS 圏の秩序パラメータを以下で定義する:
 
 $$\eta(\theta) := \langle \text{copy}_\alpha - \text{anti-copy}_\alpha \rangle_\theta$$
 
-ここで $\langle \cdot \rangle_\theta$ は統計多様体上の座標 $\theta$ での期待値。$\eta > 0$ は Markov 相 (ボソン秩序 $\alpha > 0$)、$\eta < 0$ は反-Markov 相 (フェルミオン秩序 $\alpha < 0$)、$\eta = 0$ は無秩序相を表す。
+ここで $\langle \cdot \rangle_\theta$ は統計多様体上の座標 $\theta$ での期待値。 $\eta > 0$ は Markov 相 (ボソン秩序 $\alpha > 0$)、 $\eta < 0$ は反-Markov 相 (フェルミオン秩序 $\alpha < 0$)、 $\eta = 0$ は無秩序相を表す。
 
 **定義 4.4.2 (曲率カプリングを伴う臨界作用).** 統計多様体上の有効作用を、スカラー曲率 $K$ を外部場とした Landau-Ginzburg 型で定式化する:
 
@@ -1088,7 +1088,7 @@ $$S_{\text{eff}}[\eta] = \int_{\mathcal{M}} \left[ \frac{D}{2} |\nabla_g \eta|^2
 - $u > 0$ は安定化のための四次結合定数
 - $D$ は Paper I (Eq. 1) の拡散係数
 
-**命題 4.4.3 (曲率誘起の相選択).** 上記理論は、$K$ による「明示的な対称性の破れ (explicit symmetry breaking)」を通じて、$\eta$ (すなわち $\alpha$ と統計性) の符号を一意に決定する:
+**命題 4.4.3 (曲率誘起の相選択).** 上記理論は、 $K$ による「明示的な対称性の破れ (explicit symmetry breaking)」を通じて、 $\eta$ (すなわち $\alpha$ と統計性) の符号を一意に決定する:
 
 - $K > 0 \implies \eta_0 > 0$ (ボソン秩序 / copy 生存)
 - $K < 0 \implies \eta_0 < 0$ (フェルミオン秩序 / anti-copy 生存)
@@ -1097,9 +1097,9 @@ $$S_{\text{eff}}[\eta] = \int_{\mathcal{M}} \left[ \frac{D}{2} |\nabla_g \eta|^2
 
 $$m_0^2 \eta_0 - \chi K + u\eta_0^3 = 0$$
 
-微小な $|K|$ に対し線形応答 $\eta_0 \approx (\chi/m_0^2) K$ を得る。したがって、曲率 $K$ と $\eta_0$ の符号は一致する。 $K > 0$ ならば $\eta_0 > 0$ (Markov 相)、$K < 0$ ならば $\eta_0 < 0$ (反-Markov 相) となる。□
+微小な $|K|$ に対し線形応答 $\eta_0 \approx (\chi/m_0^2) K$ を得る。したがって、曲率 $K$ と $\eta_0$ の符号は一致する。 $K > 0$ ならば $\eta_0 > 0$ (Markov 相)、 $K < 0$ ならば $\eta_0 < 0$ (反-Markov 相) となる。□
 
-**リマーク (不整合の解消).** 不整合の根本原因は、「相状態 $\eta_0 \sim \alpha$ が $\alpha$ 自身を制御パラメータとして自発的に対称性を破る」という自己言及的な仮定 ($r \propto \alpha$) にあった。本モデルでは、$\eta$ は**統計空間の幾何 $K$ によって外から強制的に選択される**。これは次節 (§4.5) の「曲率選択則」——K が $\alpha$ を決定する——という主結果と完璧な整合性を持つ。
+**リマーク (不整合の解消).** 不整合の根本原因は、「相状態 $\eta_0 \sim \alpha$ が $\alpha$ 自身を制御パラメータとして自発的に対称性を破る」という自己言及的な仮定 ($r \propto \alpha$) にあった。本モデルでは、 $\eta$ は**統計空間の幾何 $K$ によって外から強制的に選択される**。これは次節 (§4.5) の「曲率選択則」——K が $\alpha$ を決定する——という主結果と完璧な整合性を持つ。
 
 **リマーク (認知科学への含意).** $\alpha = 0$ ($\eta = 0$) の臨界状態は、幾何学的に $K = 0$ (ユークリッド的平坦性) 近傍で発現する。
 
@@ -1129,7 +1129,7 @@ Paper I–III を通じて3つの独立な分岐構造が同じ二値的選択�
 
 #### 4.5.2 曲率選択定理
 
-**定理 4.5.1 (曲率選択則).** $(\mathcal{M}, g, \nabla^{(\alpha)})$ を n 次元統計多様体、$K$ を Fisher 計量 $g$ のスカラー曲率、$\Phi$ を忘却場方程式
+**定理 4.5.1 (曲率選択則).** $(\mathcal{M}, g, \nabla^{(\alpha)})$ を n 次元統計多様体、 $K$ を Fisher 計量 $g$ のスカラー曲率、 $\Phi$ を忘却場方程式
 
 $$-D\Delta_g \Phi + V(\theta)\Phi = E\Phi$$
 
@@ -1139,7 +1139,7 @@ $$-D\Delta_g \Phi + V(\theta)\Phi = E\Phi$$
 
 $$|\lambda_c^{\text{eff}}(n)| = C(\alpha, D) \cdot n + O(1) < \infty \qquad \text{(Paper II 定理 4.5.1)}$$
 
-したがって $|\lambda| > |\lambda_c^{\text{eff}}|$ で $\Phi \neq 0$ が安定化する。安定な忘却場 $\Phi > 0$ の存在は copy 射の well-definedness を保証し (§3.1 公理 (D))、$\alpha(X) > 0$。定理 5.1.1 (i) により Z₂ 次数 $|X| = 0$: **ボソン統計**。
+したがって $|\lambda| > |\lambda_c^{\text{eff}}|$ で $\Phi \neq 0$ が安定化する。安定な忘却場 $\Phi > 0$ の存在は copy 射の well-definedness を保証し (§3.1 公理 (D))、 $\alpha(X) > 0$。定理 5.1.1 (i) により Z₂ 次数 $|X| = 0$: **ボソン統計**。
 
 多粒子状態空間は対称テンソル積 $S^n(X)$。占有数制限なし。
 
@@ -1147,19 +1147,19 @@ $$|\lambda_c^{\text{eff}}(n)| = C(\alpha, D) \cdot n + O(1) < \infty \qquad \tex
 
 $$|\lambda_c^{\text{eff}}| = \infty$$
 
-したがって任意の有限 $\lambda$ に対し $\Phi = 0$ のみが安定解。$\Phi$ が符号付き (準確率的) になり、copy は構造的に不在。$\alpha(X) < 0$ であり anti-copy のみが well-defined (§3.2)。定理 5.1.1 (ii) により Z₂ 次数 $|X| = 1$: **フェルミオン統計**。
+したがって任意の有限 $\lambda$ に対し $\Phi = 0$ のみが安定解。 $\Phi$ が符号付き (準確率的) になり、copy は構造的に不在。 $\alpha(X) < 0$ であり anti-copy のみが well-defined (§3.2)。定理 5.1.1 (ii) により Z₂ 次数 $|X| = 1$: **フェルミオン統計**。
 
 多粒子状態空間は反対称テンソル積 $\Lambda^n(X)$。Pauli 排他律 ($\xi \wedge \xi = 0$, aM-4)。
 
-**(III) パラ統計の排除.** 中間的な統計 (パラ-ボソン、パラ-フェルミオン、エニオン) は CPS 圏に存在しない。$K$ の符号が $\alpha$ の符号を二値的に決定し (§3.1 (D))、$\alpha$ の符号が Z₂ 次数 $|X| \in \{0, 1\}$ を二値的に決定する (定理 5.1.1)。中間的な K = 0 は (II) に含まれる (束縛状態なし)。
+**(III) パラ統計の排除.** 中間的な統計 (パラ-ボソン、パラ-フェルミオン、エニオン) は CPS 圏に存在しない。 $K$ の符号が $\alpha$ の符号を二値的に決定し (§3.1 (D))、 $\alpha$ の符号が Z₂ 次数 $|X| \in \{0, 1\}$ を二値的に決定する (定理 5.1.1)。中間的な K = 0 は (II) に含まれる (束縛状態なし)。
 
 *証明.*
 
-**Step 1 (K > 0: 束縛状態の存在).** Paper II 定理 4.5.1 により、$\Delta^n$ 上の Liouville 変換は忘却場方程式を区間 $(0, \pi)$ 上の Sturm-Liouville 問題に帰着させる:
+**Step 1 (K > 0: 束縛状態の存在).** Paper II 定理 4.5.1 により、 $\Delta^n$ 上の Liouville 変換は忘却場方程式を区間 $(0, \pi)$ 上の Sturm-Liouville 問題に帰着させる:
 
 $$-D\frac{d^2\phi}{ds^2} + V(s)\phi = E\phi, \qquad s \in (0, \pi)$$
 
-$K > 0$ では $V(s)$ は $s_0 = \pi/2$ (均一分布に対応) を中心とする**正のポテンシャル井戸**を形成する。調和近似 $V(s) \approx V_0 + \frac{1}{2}\Omega^2(s - s_0)^2$ で $\Omega^2 = V''(s_0) = \alpha^2 n^2 / 2$ (Paper II Step 2)。有限区間上の正ポテンシャル井戸は少なくとも1つの束縛状態 (基底状態 $E_0 < \infty$) を持つ (Sturm-Liouville の定理)。$E_0 = |\lambda_c^{\text{eff}}| = O(n)$。
+$K > 0$ では $V(s)$ は $s_0 = \pi/2$ (均一分布に対応) を中心とする**正のポテンシャル井戸**を形成する。調和近似 $V(s) \approx V_0 + \frac{1}{2}\Omega^2(s - s_0)^2$ で $\Omega^2 = V''(s_0) = \alpha^2 n^2 / 2$ (Paper II Step 2)。有限区間上の正ポテンシャル井戸は少なくとも1つの束縛状態 (基底状態 $E_0 < \infty$) を持つ (Sturm-Liouville の定理)。 $E_0 = |\lambda_c^{\text{eff}}| = O(n)$。
 
 **Step 2 (K ≤ 0: 束縛状態の不在 — 一般理論).** 一般の K ≤ 0 統計多様体に対し、Liouville 変換後のポテンシャル V(s) が束縛状態を許容しないことを3段階で示す。
 
@@ -1254,11 +1254,11 @@ Paper III: 排他性は忘却である (本稿)
 
 #### 4.6.1 忘却場の操作的定義
 
-Paper I §6.8.1 で確立された CKA-KL 橋渡し（定理 6.8.1）を用いる。系が $L$ 層の階層構造を持ち、各層 $l$ の表現が $h_l \in \mathbb{R}^d$ （$N$ サンプル）で与えられるとする。**操作的忘却場**を以下で定義する:
+Paper I §6.8.1 で確立された CKA-KL 橋渡し（定理 6.8.1）を用いる。系が $L$ 層の階層構造を持ち、各層 $l$ の表現が $h_l \in \mathbb{R}^d$ （ $N$ サンプル）で与えられるとする。**操作的忘却場**を以下で定義する:
 
 $$\Phi_{\text{CKA}}(l) = 1 - \text{CKA}(h_l, h_0)$$
 
-ここで $\text{CKA}(X, Y) = \|X^\top Y\|_F^2 / (\|X^\top X\|_F \|Y^\top Y\|_F)$ は線形 CKA (Kornblith et al. 2019) であり、$h_0$ は入力層の表現。Paper I 定理 6.8.1 (iii) により $\Phi_{\text{CKA}}$ は理論的忘却場 $\Phi_{\text{KL}}$ の shape 成分と対応する:
+ここで $\text{CKA}(X, Y) = \|X^\top Y\|_F^2 / (\|X^\top X\|_F \|Y^\top Y\|_F)$ は線形 CKA (Kornblith et al. 2019) であり、 $h_0$ は入力層の表現。Paper I 定理 6.8.1 (iii) により $\Phi _{\text{CKA}}$ は理論的忘却場 $\Phi _{\text{KL}}$ の shape 成分と対応する:
 
 $$\Phi_{\text{KL}} = \underbrace{\Phi_{\text{shape}}}_{\text{CKA が測定}} + \underbrace{\Phi_{\text{scale}}}_{\text{CKA が見逃す}} + \underbrace{J(p_l)}_{\text{非ガウス性}}$$
 
@@ -1268,23 +1268,23 @@ $$\Phi_{\text{KL}} = \underbrace{\Phi_{\text{shape}}}_{\text{CKA が測定}} + \
 
 $$\hat{K}(l) = \Phi_{\text{CKA}}(l+1) - 2\Phi_{\text{CKA}}(l) + \Phi_{\text{CKA}}(l-1), \qquad l = 1, \ldots, L-1$$
 
-これは $\Phi_{\text{CKA}}$ の中心差分による二階微分の離散近似であり、$\Phi$ の凸凹を測定する。
+これは $\Phi_{\text{CKA}}$ の中心差分による二階微分の離散近似であり、 $\Phi$ の凸凹を測定する。
 
-**命題 4.6.1 (曲率プロキシの符号保存).** 以下の条件のもとで、$\hat{K}(l)$ の符号は定理 4.5.1 のスカラー曲率 $K$ の符号と対応する:
+**命題 4.6.1 (曲率プロキシの符号保存).** 以下の条件のもとで、 $\hat{K}(l)$ の符号は定理 4.5.1 のスカラー曲率 $K$ の符号と対応する:
 
 (i) **方向保存** (Paper I 命題 6.8.2): $|\partial_l \Phi_{\text{scale}}| + |\partial_l J| \ll |\partial_l \Phi_{\text{shape}}|$。BatchNorm または LayerNorm によるスケール等化のもとで環境的に保証される。
 
-(ii) **滑らかさ**: $\Phi_{\text{CKA}}(l)$ が $l$ に関して十分滑らか ($C^2$ 的)。離散層間隔 $\Delta l = 1$ が $\Phi$ の変動スケールに対して十分小さい（$L \gg 1$）。
+(ii) **滑らかさ**: $\Phi_{\text{CKA}}(l)$ が $l$ に関して十分滑らか ($C^2$ 的)。離散層間隔 $\Delta l = 1$ が $\Phi$ の変動スケールに対して十分小さい（ $L \gg 1$）。
 
-(iii) **単調性**: 各層の表現変換が忘却場の勾配方向に沿うとき、$\text{sign}(\hat{K}) = \text{sign}(K)$ が局所的に成立する。正確には: $K > 0$ の領域で $\Phi$ が加速的に増加（凸）し、$K \leq 0$ の領域で $\Phi$ が減速（凹）する。
+(iii) **単調性**: 各層の表現変換が忘却場の勾配方向に沿うとき、 $\text{sign}(\hat{K}) = \text{sign}(K)$ が局所的に成立する。正確には: $K > 0$ の領域で $\Phi$ が加速的に増加（凸）し、 $K \leq 0$ の領域で $\Phi$ が減速（凹）する。
 
-*証明.* 条件 (i) により $\Phi_{\text{CKA}} \approx (4/d) \Phi_{\text{KL}}$ + $O(\epsilon^3)$ (Paper I 命題 6.8.3)。理論的忘却場 $\Phi_{\text{KL}}$ は忘却場方程式 $-D\Delta_g \Phi + V(\theta)\Phi = E\Phi$ の解であり、$K > 0$ では束縛状態（離散固有値）が存在するため $\Phi$ は空間的に局在する（量子力学の束縛状態と同相：ポテンシャル井戸の底で凸）。$K \leq 0$ では連続スペクトルのみに帰着し $\Phi$ は拡散的（凹的減衰）。条件 (ii) の離散化と合わせ、$\hat{K}$ は $\partial_l^2 \Phi$ の $O(\Delta l^2)$ 近似であり、符号は保存される。 □
+*証明.* 条件 (i) により $\Phi_{\text{CKA}} \approx (4/d) \Phi_{\text{KL}}$ + $O(\epsilon^3)$ (Paper I 命題 6.8.3)。理論的忘却場 $\Phi_{\text{KL}}$ は忘却場方程式 $-D\Delta_g \Phi + V(\theta)\Phi = E\Phi$ の解であり、 $K > 0$ では束縛状態（離散固有値）が存在するため $\Phi$ は空間的に局在する（量子力学の束縛状態と同相：ポテンシャル井戸の底で凸）。 $K \leq 0$ では連続スペクトルのみに帰着し $\Phi$ は拡散的（凹的減衰）。条件 (ii) の離散化と合わせ、 $\hat{K}$ は $\partial_l^2 \Phi$ の $O(\Delta l^2)$ 近似であり、符号は保存される。 □
 
 **リマーク (条件の限界).** 以下の場合に符号保存は破れうる:
 
 (a) LayerNorm が弱く、スケール成分 $\Phi_{\text{scale}}$ が支配的なとき（条件 (i) の違反）
 
-(b) $L$ が小さく（$L \lesssim 12$）離散化誤差が大きいとき（条件 (ii) の違反）
+(b) $L$ が小さく（ $L \lesssim 12$）離散化誤差が大きいとき（条件 (ii) の違反）
 
 (c) 残差接続 (ResNet skip) が $\Phi$ の二階微分を振動させるとき（局所的な偽符号変化）
 
@@ -1296,15 +1296,15 @@ $$\hat{K}(l) = \Phi_{\text{CKA}}(l+1) - 2\Phi_{\text{CKA}}(l) + \Phi_{\text{CKA}
 
 (i) **二領域構造**: $\hat{K}(l)$ のプロファイルは、浅層域 ($\hat{K} > 0$) と深層域 ($\hat{K} < 0$) の少なくとも二つの連続領域に分離する。
 
-(ii) **曲率反転点**: $\hat{K}(l^*) = 0$ を満たす反転点 $l^*$ が存在する。この点は忘却場の「加速→減速」の遷移に対応し、$\alpha$ の符号が変わる臨界領域と近傍する。
+(ii) **曲率反転点**: $\hat{K}(l^*) = 0$ を満たす反転点 $l^ *$ が存在する。この点は忘却場の「加速→減速」の遷移に対応し、 $\alpha$ の符号が変わる臨界領域と近傍する。
 
 (iii) **スケーリング**: 反転点の相対位置 $l^*/L$ はモデルの総層数 $L$ に対しておおよそ一定（普遍的）である。
 
 (iv) **反証条件**: 全層で $\hat{K}$ が同符号、または反転方向が逆（凹→凸）の場合、曲率選択則の層間版は棄却される。
 
-*証明.* 定理 4.5.1 により、$K > 0$ の領域（離散スペクトル）と $K \leq 0$ の領域（連続スペクトル）は異なる束縛構造を持つ。深層ネットワークにおいて浅層はカテゴリカル埋め込み（離散→連続コード変換: $K > 0$ 的）を行い、深層は連続的な表現操作（$K \leq 0$ 的）を行うとする自然な仮説のもとで (i)–(iii) が従う。(iv) は対偶。 □
+*証明.* 定理 4.5.1 により、 $K > 0$ の領域（離散スペクトル）と $K \leq 0$ の領域（連続スペクトル）は異なる束縛構造を持つ。深層ネットワークにおいて浅層はカテゴリカル埋め込み（離散→連続コード変換: $K > 0$ 的）を行い、深層は連続的な表現操作（ $K \leq 0$ 的）を行うとする自然な仮説のもとで (i)–(iii) が従う。(iv) は対偶。 □
 
-**注意.** 命題 4.6.2 は**理論の帰結を述べているだけであり、理論を証明しない**。$\hat{K}$ の二領域構造が観測されたとしても、それが曲率選択則の帰結であることの証明にはならない——別の原因（例えば LayerNorm のスケール効果、残差接続の構造的影響）で同じパターンが生じうる。実験の役割は理論を**反証**することにある (D-02)。
+**注意.** 命題 4.6.2 は**理論の帰結を述べているだけであり、理論を証明しない**。 $\hat{K}$ の二領域構造が観測されたとしても、それが曲率選択則の帰結であることの証明にはならない——別の原因（例えば LayerNorm のスケール効果、残差接続の構造的影響）で同じパターンが生じうる。実験の役割は理論を**反証**することにある (D-02)。
 
 ### 4.7 繰り込みは忘却である: Wilson の RG への埋め込み
 
@@ -1316,19 +1316,19 @@ Wilson の繰り込み群ステップは、運動量カットオフ $\Lambda' > 
 
 $$\mathcal{R}_{\Lambda' \to \Lambda}: \text{QFT}(\Lambda') \to \text{QFT}(\Lambda), \qquad e^{-S_\Lambda[\phi_<]} = \int \mathcal{D}\phi_> \, e^{-S_{\Lambda'}[\phi_< + \phi_>]}$$
 
-ここで $\phi_<$ はカットオフ $\Lambda$ 以下のモード、$\phi_>$ は $\Lambda$ と $\Lambda'$ の間のモード。$\phi_>$ に対する積分は、高エネルギー自由度の**忘却**にほかならない。
+ここで $\phi_<$ はカットオフ $\Lambda$ 以下のモード、 $\phi_>$ は $\Lambda$ と $\Lambda'$ の間のモード。 $\phi_>$ に対する積分は、高エネルギー自由度の**忘却**にほかならない。
 
 この操作は CPS スパン (Paper II §2) のインスタンスを構成する:
 
 $$\text{QFT}(\Lambda) \xleftarrow{\mathcal{R}_{\Lambda' \to \Lambda}} \text{QFT}(\Lambda') \xrightarrow{\mathcal{R}_{\Lambda' \to \Lambda''}} \text{QFT}(\Lambda'')$$
 
-完全な理論 $\text{QFT}(\Lambda')$ が CPS の容器 $C_D$ であり、$\mathcal{R}$ が忘却関手 $U$ に対応する。
+完全な理論 $\text{QFT}(\Lambda')$ が CPS の容器 $C_D$ であり、 $\mathcal{R}$ が忘却関手 $U$ に対応する。
 
 **命題 4.7.1 (方向性定理の RG 的帰結).** Paper I 定理 5.1 (方向性定理) を RG の文脈に翻訳すると:
 
 > 全モードを均等に積分消去する RG ステップでは有効相互作用 (力) は生じない。有効相互作用は、モードの**方向的に不均一な**消去から創発する。
 
-*証明スケッチ.* 均等消去は $\partial_i\Phi = c \cdot T_i$ (忘却勾配が Chebyshev 方向に平行) に対応し、$d\Phi \wedge T = 0$ であるから $F_{ij} = 0$ (Paper I 定理 5.1)。不均等消去では $d\Phi \wedge T \neq 0$ となり $F_{ij} \neq 0$。具体的には、自由場理論 ($S_\Lambda = \frac{1}{2}\int \phi(-\Delta + m^2)\phi$) に対する RG ステップは全モードに等価に作用し有効相互作用を生まない (Gaussian 固定点) が、相互作用項 ($\lambda\phi^4$ 等) の存在下では高運動量モードと低運動量モードの消去が非等価となり有効結合が走る。 □
+*証明スケッチ.* 均等消去は $\partial_i\Phi = c \cdot T_i$ (忘却勾配が Chebyshev 方向に平行) に対応し、 $d\Phi \wedge T = 0$ であるから $F_{ij} = 0$ (Paper I 定理 5.1)。不均等消去では $d\Phi \wedge T \neq 0$ となり $F_{ij} \neq 0$。具体的には、自由場理論 ($S_\Lambda = \frac{1}{2}\int \phi(-\Delta + m^2)\phi$) に対する RG ステップは全モードに等価に作用し有効相互作用を生まない (Gaussian 固定点) が、相互作用項 ($\lambda\phi^4$ 等) の存在下では高運動量モードと低運動量モードの消去が非等価となり有効結合が走る。 □
 
 #### 4.7.2 有効質量 = 質量繰り込み
 
@@ -1358,13 +1358,13 @@ $$m_{\text{phys}}^2 = \underbrace{m_{\text{bare}}^2}_{\text{Lagrangian}} + \unde
 
 $$\xi^{-2} \propto \lambda_{\text{eff}} = \lambda + \frac{\alpha^2}{4}\langle|T|^2_g\rangle$$
 
-$\xi \to \infty$ が臨界点であり、これは $\lambda_{\text{eff}} \to 0$ に対応する。$n$ 依存性は臨界指数の**次元依存性**に翻訳される:
+$\xi \to \infty$ が臨界点であり、これは $\lambda_{\text{eff}} \to 0$ に対応する。 $n$ 依存性は臨界指数の**次元依存性**に翻訳される:
 
 $$\xi(n) \propto |\lambda_{\text{eff}}|^{-1/2} \propto (\alpha^2 n)^{-1/2}$$
 
 大語彙空間 ($n \gg 1$) で $\xi \to 0$: 相関が短距離に閉じ込められ、自発的忘却が抑制される。これは §4.2.4 系 (大語彙空間での相転移抑制) の RG 的再表現にほかならない。
 
-**リマーク (普遍性).** §4.4 の臨界現象と合わせると、$\alpha = 0$ 近傍の忘却場理論は**普遍性クラス**を定義する可能性がある。すなわち、統計多様体の微視的詳細 (分布族の具体的形状) に依存せず、$(n, \alpha)$ のみで長距離挙動が決定される。系 4.3.8 ($\beta_c$ の $n$ 非依存性) はこの普遍性の最初の兆候である。完全な RG 方程式の導出は将来の課題とする。
+**リマーク (普遍性).** §4.4 の臨界現象と合わせると、 $\alpha = 0$ 近傍の忘却場理論は**普遍性クラス**を定義する可能性がある。すなわち、統計多様体の微視的詳細 (分布族の具体的形状) に依存せず、 $(n, \alpha)$ のみで長距離挙動が決定される。系 4.3.8 ($\beta_c$ の $n$ 非依存性) はこの普遍性の最初の兆候である。完全な RG 方程式の導出は将来の課題とする。
 
 #### 4.7.4 Paper IV への含意: 効果量減衰 = 波動関数繰り込み
 
@@ -1375,7 +1375,7 @@ $$r_{\text{obs}} = \underbrace{\sqrt{\rho}}_{\sim Z^{1/2}} \cdot \frac{r_{\text{
 - **層 I** (Schur-Horn 射影効率 $\sqrt{\rho}$): 波動関数繰り込み $Z^{1/2} < 1$ に対応。内部状態から観測可能量への射影で情報が減衰する
 - **層 II** (分散分配 $1/\sqrt{K+1}$): 頂点補正・真空偏極による遮蔽に対応。他の要因が観測される効果を希釈する
 
-この対応により、Paper IV の中心的主張——「$r \approx 0.1$ は理論の弱さではなく構造的上界である」——は物理学の常識として読み替えられる: **裸の結合定数と観測される結合定数が異なるのは、繰り込みが教える最も基本的な事実である。** 効果量が「小さい」という批判は、QFT の文脈では「物理的質量が bare 質量より小さい」と言っているに等しく、それは理論の不備ではなく繰り込みの帰結そのものである。
+この対応により、Paper IV の中心的主張——「 $r \approx 0.1$ は理論の弱さではなく構造的上界である」——は物理学の常識として読み替えられる: **裸の結合定数と観測される結合定数が異なるのは、繰り込みが教える最も基本的な事実である。** 効果量が「小さい」という批判は、QFT の文脈では「物理的質量が bare 質量より小さい」と言っているに等しく、それは理論の不備ではなく繰り込みの帰結そのものである。
 
 #### 4.7.5 攻勢的要約
 
@@ -1395,9 +1395,9 @@ Hyphē フレームワーク (Possati 2025) は G∘F ダイナミクスの **Li
 
 $$\lambda(\rho) = 1 - \eta(\rho), \qquad \eta(\rho) = \eta_{\text{base}} + \kappa(1 - e^{-\beta\rho})$$
 
-ここで $\rho = \rho_{\text{MB}} \in [0, 1]$ は Markov blanket 密度 (Possati Def. 12.1: $\rho(x) = 1 - \text{CMI}(x)/\text{MI}(x)$)。臨界密度 $\tau$ は $\lambda(\tau) = 1$ で定義され、$\rho > \tau$ で G∘F が収縮 ($\lambda < 1$)、$\rho < \tau$ で発散 ($\lambda > 1$) する。
+ここで $\rho = \rho_{\text{MB}} \in [0, 1]$ は Markov blanket 密度 (Possati Def. 12.1: $\rho(x) = 1 - \text{CMI}(x)/\text{MI}(x)$ )。臨界密度 $\tau$ は $\lambda(\tau) = 1$ で定義され、 $\rho > \tau$ で G∘F が収縮 ($\lambda < 1$)、 $\rho < \tau$ で発散 ($\lambda > 1$) する。
 
-一方、§4.2 の有効質量 $\lambda_{\text{eff}}(\alpha) = \lambda_{\text{mass}} + \alpha^2\langle|T|^2_g\rangle/4$ は忘却場 $\Phi = 0$ の安定性を制御する: $\lambda_{\text{eff}} > 0$ で安定 (忘却不要)、$\lambda_{\text{eff}} < 0$ で不安定 (自発的忘却)。
+一方、§4.2 の有効質量 $\lambda_{\text{eff}}(\alpha) = \lambda_{\text{mass}} + \alpha^2\langle|T|^2_g\rangle/4$ は忘却場 $\Phi = 0$ の安定性を制御する: $\lambda_{\text{eff}} > 0$ で安定 (忘却不要)、 $\lambda_{\text{eff}} < 0$ で不安定 (自発的忘却)。
 
 $\eta(\rho)$ と $\lambda_{\text{eff}}$ は一見独立に定義された量に見える。前者は G∘F の Lipschitz 定数 (力学)、後者は作用汎関数の二次変分 (場の理論)。本節はこの2つが**同一の幾何学的構造の異なる表現**であることを示す。
 
@@ -1423,13 +1423,13 @@ $$d(G \circ F) = I - \mu \, g^{-1} \text{Hess}(\mathcal{F})$$
 
 $$\lambda = \|d(G \circ F)\|_g = \|I - \mu \, g^{-1} \text{Hess}(\mathcal{F})\|_g$$
 
-$\Phi = 0$ 近傍で $\mathcal{F}$ の二次展開 $\mathcal{F} \approx \frac{1}{2}\lambda_{\text{eff}} \Phi^2$ (§4.2.1) を用いると、$g^{-1} \text{Hess}(\mathcal{F})|_{\Phi=0} = \lambda_{\text{eff}}$ であるから:
+$\Phi = 0$ 近傍で $\mathcal{F}$ の二次展開 $\mathcal{F} \approx \frac{1}{2}\lambda_{\text{eff}} \Phi^2$ (§4.2.1) を用いると、 $g^{-1} \text{Hess}(\mathcal{F})|_{\Phi=0} = \lambda _{\text{eff}}$ であるから:
 
 $$\lambda = 1 - \mu \cdot \lambda_{\text{eff}}$$
 
 $\eta = 1 - \lambda$ の定義と合わせて $\eta = \mu \cdot \lambda_{\text{eff}}$。 □
 
-**リマーク (定理の前提条件).** (a) Possati (2025) Theorem 2 の変調降下則 $\dot{x} = -(1-\rho)\nabla F(x)$ は G∘F が VFE 勾配降下であることを確立する。学習率 $\mu$ は $(1-\rho)$ に依存するが、$\Phi = 0$ 近傍では $\mu \approx \mu_0 (1-\rho)|_{\rho=\tau} = \mu_0(1-\tau)$ と局所定数で近似可能。(b) §4.3.2b 定理 4.3.4 (測地線-自然勾配等価性 [GeoIB, 25]) により、Fisher 計量 $g$ に関する勾配降下は統計多様体上の測地線に1次等価であることが保証される。したがって $g^{-1}\nabla\mathcal{F}$ は自然勾配 (natural gradient) そのものであり、$d(G \circ F) = I - \mu \, g^{-1} \text{Hess}(\mathcal{F})$ は座標系によらない。
+**リマーク (定理の前提条件).** (a) Possati (2025) Theorem 2 の変調降下則 $\dot{x} = -(1-\rho)\nabla F(x)$ は G∘F が VFE 勾配降下であることを確立する。学習率 $\mu$ は $(1-\rho)$ に依存するが、 $\Phi = 0$ 近傍では $\mu \approx \mu_0 (1-\rho)|_{\rho=\tau} = \mu_0(1-\tau)$ と局所定数で近似可能。(b) §4.3.2b 定理 4.3.4 (測地線-自然勾配等価性 [GeoIB, 25]) により、Fisher 計量 $g$ に関する勾配降下は統計多様体上の測地線に1次等価であることが保証される。したがって $g^{-1}\nabla\mathcal{F}$ は自然勾配 (natural gradient) そのものであり、 $d(G \circ F) = I - \mu \, g^{-1} \text{Hess}(\mathcal{F})$ は座標系によらない。
 
 #### 4.8.2 α²(ρ) の導出
 
@@ -1441,7 +1441,7 @@ $$\eta(\rho) = \mu \left(\lambda_{\text{mass}} + \frac{\alpha^2}{4}\langle|T|^2_
 
 $$\lambda_{\text{mass}} = -\frac{\alpha^2(\tau)}{4}\langle|T|^2_g\rangle$$
 
-§4.4 の秩序パラメータ $\eta_0 \approx (\chi/m_0^2)K$ (命題 4.4.3 の線形応答) より、$\alpha(\tau) = 0$ は曲率 $K = 0$ (§4.4.2 の無秩序相) に対応する。$\alpha(\tau) = 0$ を代入して $\lambda_{\text{mass}} = 0$。すなわち、**bare 質量の消失は §4.4 の Landau-Ginzburg 臨界条件の帰結であり、独立の仮定ではない**。
+§4.4 の秩序パラメータ $\eta_0 \approx (\chi/m_0^2)K$ (命題 4.4.3 の線形応答) より、 $\alpha(\tau) = 0$ は曲率 $K = 0$ (§4.4.2 の無秩序相) に対応する。 $\alpha(\tau) = 0$ を代入して $\lambda_{\text{mass}} = 0$。すなわち、**bare 質量の消失は §4.4 の Landau-Ginzburg 臨界条件の帰結であり、独立の仮定ではない**。
 
 $\lambda_{\text{mass}} = 0$ により:
 
@@ -1455,13 +1455,13 @@ $\rho \approx \tau$ で指数関数を線形近似: $e^{-\beta\tau} - e^{-\beta\
 
 $$\alpha^2 \approx A^2(\rho - \tau), \qquad A^2 := \frac{4\kappa\beta e^{-\beta\tau}}{\mu\langle|T|^2_g\rangle}$$
 
-§4.8.2 は $\alpha^2$ を与える。$\alpha$ の**符号**は §4.4 の Landau-Ginzburg 構造から決まる: 命題 4.4.3 (曲率誘起の相選択) により、秩序パラメータ $\eta_0 \propto K$ であり、§4.5 定理 4.5.1 (曲率選択則) により $K > 0 \Rightarrow \alpha > 0$ (Markov 相)、$K \leq 0 \Rightarrow \alpha \leq 0$ (反-Markov 相)。$\rho > \tau$ は G∘F が収縮する構造化領域であり $K > 0$ に対応し、$\rho < \tau$ は $K \leq 0$ に対応する。したがって $\text{sgn}(\alpha) = \text{sgn}(\rho - \tau)$ であり:
+§4.8.2 は $\alpha^2$ を与える。 $\alpha$ の**符号**は §4.4 の Landau-Ginzburg 構造から決まる: 命題 4.4.3 (曲率誘起の相選択) により、秩序パラメータ $\eta_0 \propto K$ であり、§4.5 定理 4.5.1 (曲率選択則) により $K > 0 \Rightarrow \alpha > 0$ (Markov 相)、 $K \leq 0 \Rightarrow \alpha \leq 0$ (反-Markov 相)。 $\rho > \tau$ は G∘F が収縮する構造化領域であり $K > 0$ に対応し、 $\rho < \tau$ は $K \leq 0$ に対応する。したがって $\text{sgn}(\alpha) = \text{sgn}(\rho - \tau)$ であり:
 
 $$\boxed{\alpha(\rho) = A \cdot \text{sgn}(\rho - \tau) \cdot \sqrt{|\rho - \tau|}}$$
 
-**系 4.8.2 (平均場臨界指数).** $\alpha$ は臨界密度 $\tau$ からの距離の平方根に比例する。臨界指数 $\beta_{\text{crit}} = 1/2$ は §4.4 の Landau-Ginzburg 作用 (定義 4.4.2) の平均場近似から導かれ、磁性体の磁化 $M \propto \sqrt{T_c - T}$ と同型である。$\rho - \tau$ が「臨界温度からの距離」の役割を果たす。
+**系 4.8.2 (平均場臨界指数).** $\alpha$ は臨界密度 $\tau$ からの距離の平方根に比例する。臨界指数 $\beta_{\text{crit}} = 1/2$ は §4.4 の Landau-Ginzburg 作用 (定義 4.4.2) の平均場近似から導かれ、磁性体の磁化 $M \propto \sqrt{T_c - T}$ と同型である。 $\rho - \tau$ が「臨界温度からの距離」の役割を果たす。
 
-**リマーク (定理 4.8.1 による学習率 $\mu$ の決定).** 旧版 (v0) では比例定数 $C$ を未決定パラメータとしたが、定理 4.8.1 により $C = 1/\mu$ と同定された。Possati (2025) Theorem 2 の $\dot{x} = -(1-\rho)\nabla F$ より $\mu = (1-\rho)|_{\rho=\tau} = 1-\tau$。linkage_hyphe §3.4a の実測 $\tau_\rho \approx 0.21$ を用いると $\mu \approx 0.79$。$A$ は $\mu, \kappa, \beta, \langle|T|^2\rangle$ の関数として完全に決定される。
+**リマーク (定理 4.8.1 による学習率 $\mu$ の決定).** 旧版 (v0) では比例定数 $C$ を未決定パラメータとしたが、定理 4.8.1 により $C = 1/\mu$ と同定された。Possati (2025) Theorem 2 の $\dot{x} = -(1-\rho)\nabla F$ より $\mu = (1-\rho)|_{\rho=\tau} = 1-\tau$。linkage_hyphe §3.4a の実測 $\tau _\rho \approx 0.21$ を用いると $\mu \approx 0.79$。 $A$ は $\mu, \kappa, \beta, \langle|T|^2\rangle$ の関数として完全に決定される。
 
 #### 4.8.4 E11 実験データとの対応
 
@@ -1472,20 +1472,20 @@ E11 の3レジーム構造は本節の理論と以下のように対応する:
 | E11 レジーム | $\tau_{\cos}$ | $\rho_{\text{MB}}$ vs $\tau$ | $\alpha$ の状態 | 予測 $N$ |
 |:---|:---|:---|:---|:---|
 | 未分化 | $\leq 0.62$ | $\rho < \tau$ | $\alpha < 0$ (anti-copy) | $N = 1$ (分割不能) |
-| 相転移 | $0.63$–$0.75$ | $\rho \approx \tau$ | $\alpha \approx 0$ (臨界) | $N$ 急増 ($1 \to 11$) |
+| 相転移 | $0.63$– $0.75$ | $\rho \approx \tau$ | $\alpha \approx 0$ (臨界) | $N$ 急増 ($1 \to 11$) |
 | 構造化 | $> 0.75$ | $\rho > \tau$ | $\alpha > 0$ (copy 可能) | $N$ 飽和 ($11 \to 33$) |
 
-**系 4.8.3 (2つの臨界値の解釈).** E11 は2つの臨界 $\tau$ を示す: $\tau_{\cos} = 0.70$ (coherence 変化率最大) と $\tau_c = 0.75$ (チャンク核生成率最大, $\max|dN/d\tau| = 223$)。これは矛盾ではなく、臨界領域の有限幅を反映する。平均場理論は鋭い相転移を予測するが、有限サイズ系 (13 sessions) では臨界点がクロスオーバー領域 $\Delta\tau_{\cos} \approx 0.05$ に拡がる。$\tau_{\cos} = 0.70$ は $\alpha = 0$ の開始点 (G∘F が収縮し始める点)、$\tau_c = 0.75$ は $\alpha > 0$ が十分に確立されコピー操作が構造的に可能になる点と解釈される。
+**系 4.8.3 (2つの臨界値の解釈).** E11 は2つの臨界 $\tau$ を示す: $\tau_{\cos} = 0.70$ (coherence 変化率最大) と $\tau_c = 0.75$ (チャンク核生成率最大, $\max|dN/d\tau| = 223$)。これは矛盾ではなく、臨界領域の有限幅を反映する。平均場理論は鋭い相転移を予測するが、有限サイズ系 (13 sessions) では臨界点がクロスオーバー領域 $\Delta\tau_{\cos} \approx 0.05$ に拡がる。 $\tau_{\cos} = 0.70$ は $\alpha = 0$ の開始点 (G∘F が収縮し始める点)、 $\tau_c = 0.75$ は $\alpha > 0$ が十分に確立されコピー操作が構造的に可能になる点と解釈される。
 
 **検証可能な予測.**
 
-(P-III-α1) E11 の $N(\tau)$ データに $N \propto \Theta(\alpha^2) \cdot f(\alpha^2)$ をフィットしたとき、$\alpha^2 \propto (\tau_{\cos} - 0.70)$ の線形関係が $R^2 > 0.9$ で成立する。
+(P-III-α1) E11 の $N(\tau)$ データに $N \propto \Theta(\alpha^2) \cdot f(\alpha^2)$ をフィットしたとき、 $\alpha^2 \propto (\tau_{\cos} - 0.70)$ の線形関係が $R^2 > 0.9$ で成立する。
 
-(P-III-α2) 臨界指数 $\beta_{\text{crit}}$ を $\alpha \propto |\rho - \tau|^{\beta_{\text{crit}}}$ の形でデータからフィットしたとき、$\beta_{\text{crit}} = 0.50 \pm 0.15$ (平均場予測) が得られる。有意なずれ ($\beta_{\text{crit}} < 0.35$ または $> 0.65$) は非平均場効果 (ゆらぎ補正) の存在を示す。
+(P-III-α2) 臨界指数 $\beta_{\text{crit}}$ を $\alpha \propto |\rho - \tau|^{\beta_{\text{crit}}}$ の形でデータからフィットしたとき、 $\beta_{\text{crit}} = 0.50 \pm 0.15$ (平均場予測) が得られる。有意なずれ ($\beta_{\text{crit}} < 0.35$ または $> 0.65$) は非平均場効果 (ゆらぎ補正) の存在を示す。
 
-(P-III-α3) Possati の $(1-\tau)\|\nabla F\|^2$ を Hyphē embedding データから計算し、$\alpha$ の絶対スケール $A$ を独立推定したとき、E11 の $N(\tau)$ カーブの遷移幅と定量的に整合する ($\Delta\tau$ の理論値と実測値の差 $< 20\%$)。
+(P-III-α3) Possati の $(1-\tau)\|\nabla F\|^2$ を Hyphē embedding データから計算し、 $\alpha$ の絶対スケール $A$ を独立推定したとき、E11 の $N(\tau)$ カーブの遷移幅と定量的に整合する ($\Delta\tau$ の理論値と実測値の差 $< 20\%$)。
 
-**Coherence Invariance との整合.** E11 で $N$ が 1→33 と 33 倍変動する間、coherence は $0.806$–$0.818$ ($\pm 0.7\%$) で不変である (Paper I 定理 5.8.1)。これは $\alpha$ の値が変化しても G∘F の不動点の質 (coherence) は保存されることを意味し、$\alpha$ が制御するのは不動点の**構造** (分割数 $N$) であって不動点の**値** (coherence) ではないことを示す。
+**Coherence Invariance との整合.** E11 で $N$ が 1→33 と 33 倍変動する間、coherence は $0.806$– $0.818$ ($\pm 0.7\%$) で不変である (Paper I 定理 5.8.1)。これは $\alpha$ の値が変化しても G∘F の不動点の質 (coherence) は保存されることを意味し、 $\alpha$ が制御するのは不動点の**構造** (分割数 $N$) であって不動点の**値** (coherence) ではないことを示す。
 
 #### 4.8.5 実験的検証: E11 フィット結果
 
@@ -1493,7 +1493,7 @@ E11 の 46 点データ ($\tau_{\cos} \in [0.50, 0.95]$, 13 sessions) に対し�
 
 **データ構造の制限事項.** 46 点は同一の 13 セッションに対し τ を変えて再計算した結果であり、独立標本ではない。**有効自由度は ~13** (セッション数) であり 46 ではない。以下の p 値は自由度 46 で計算されているため過大評価を含む。また、構造化レジーム ($\tau > 0.64$) でのセッション間変動係数は **CV = 48%** ($\tau = 0.80$ で $N = 20.1 \pm 10.06$) と大きく、集団平均値の滑らかさと個別セッションの散布は質的に異なる。
 
-**τ_c の同定.** $N(\tau)$ と $(\tau_{\cos} - \tau_c)$ の Pearson 相関を $\tau_c \in [0.58, 0.72]$ でスキャンした結果、$\tau_c \in [0.58, 0.64]$ で $R^2 > 0.96$ のプラトーを形成し、最適値は **$\tau_c = 0.62 \pm 0.02$**。linkage_hyphe §3.4a の $\mu_{\text{noise}} \approx 0.62$ と一致するが、$\tau_c$ は事後最適化であり事前予測ではない。一致の理論的解釈: $\tau_{\cos} \leq \mu_{\text{noise}}$ では similarity がノイズに埋もれるため SNR < 1 であり、構造検出が不可能 (linkage_hyphe §3.4 の第2条件 $\text{SNR}(\rho) = 1$)。
+**τ_c の同定.** $N(\tau)$ と $(\tau_{\cos} - \tau_c)$ の Pearson 相関を $\tau_c \in [0.58, 0.72]$ でスキャンした結果、 $\tau_c \in [0.58, 0.64]$ で $R^2 > 0.96$ のプラトーを形成し、最適値は **$\tau_c = 0.62 \pm 0.02$**。linkage_hyphe §3.4a の $\mu_{\text{noise}} \approx 0.62$ と一致するが、 $\tau_c$ は事後最適化であり事前予測ではない。一致の理論的解釈: $\tau_{\cos} \leq \mu_{\text{noise}}$ では similarity がノイズに埋もれるため SNR < 1 であり、構造検出が不可能 (linkage_hyphe §3.4 の第2条件 $\text{SNR}(\rho) = 1$)。
 
 **P-III-α1 検証.** 構造化レジーム ($\tau_{\cos} > 0.64$, 32 点) で $\bar{N}$ vs $(\tau_{\cos} - 0.62)$ の関係:
 
@@ -1879,7 +1879,7 @@ CKDF は半順序集合 $(P, \leq)$ 上のガロア接続 $F \dashv G$ ($F$: 発
 - **Kalon△(x, A)**: エージェント $A$ の Markov blanket $\text{MB}(A)$ 内で $\text{Fix}(G \circ F)|_{\text{MB}(A)}$。到達可能。
 - **Kalon▽(x)**: 全空間 $\Omega$ 上で $\text{Fix}(G \circ F)|_\Omega$。存在は Knaster-Tarski 定理で保証されるが、到達不能。
 
-Kalon△ が P (多項式時間到達可能) であるのは、$\text{MB}(A)$ 内での $G \circ F$ 反復が**単調増加列**を生成し、有限ステップで収束するためである (CKDF §5.2):
+Kalon△ が P (多項式時間到達可能) であるのは、 $\text{MB}(A)$ 内での $G \circ F$ 反復が**単調増加列**を生成し、有限ステップで収束するためである (CKDF §5.2):
 
 $$x_0 \leq G \circ F(x_0) \leq (G \circ F)^2(x_0) \leq \cdots \leq (G \circ F)^n(x_0) = \text{Fix}$$
 
@@ -1895,31 +1895,31 @@ $$\text{copy} \xrightarrow{\text{(1)}} \text{単調性} \xrightarrow{\text{(2)}}
 
 **補題 5.5.1a (Copy → 単調性).** $\alpha > 0$ のとき $G \circ F$ は半順序 $(P, \leq)$ 上の**単調写像**である。
 
-*証明.* Markov 圏の copy 構造 $\text{copy}_X: X \to X \otimes X$ (Fritz [16, §4.2]) は条件付き独立性 $P(X|Y,Z) = P(X|Y)$ を保証し、$G \circ F$ の各ステップで中間状態を複製して部分問題に分割可能にする。部分問題が独立に解けるとき、$x \leq y \Rightarrow G \circ F(x) \leq G \circ F(y)$ が成立する——部分解の合成が全体の順序を保存するからである。これは動的計画法の**最適部分構造** (optimal substructure) 条件に他ならない。 □
+*証明.* Markov 圏の copy 構造 $\text{copy}_X: X \to X \otimes X$ (Fritz [16, §4.2]) は条件付き独立性 $P(X|Y,Z) = P(X|Y)$ を保証し、 $G \circ F$ の各ステップで中間状態を複製して部分問題に分割可能にする。部分問題が独立に解けるとき、 $x \leq y \Rightarrow G \circ F(x) \leq G \circ F(y)$ が成立する——部分解の合成が全体の順序を保存するからである。これは動的計画法の**最適部分構造** (optimal substructure) 条件に他ならない。 □
 
-**補題 5.5.1b (単調性 → 収縮 → P).** 完備束 $(P, \leq)$ 上の単調写像 $G \circ F$ は Knaster-Tarski 定理により不動点を持ち、任意の初期値 $x_0$ から単調増加列 $x_0 \leq G \circ F(x_0) \leq \cdots \leq (G \circ F)^n(x_0) = \text{Fix}$ が有限ステップで収束する。$|P| = N$ なら最大 $N$ 回の反復で到達するため $O(N \times \text{cost}(G \circ F))$ = P。
+**補題 5.5.1b (単調性 → 収縮 → P).** 完備束 $(P, \leq)$ 上の単調写像 $G \circ F$ は Knaster-Tarski 定理により不動点を持ち、任意の初期値 $x_0$ から単調増加列 $x_0 \leq G \circ F(x_0) \leq \cdots \leq (G \circ F)^n(x_0) = \text{Fix}$ が有限ステップで収束する。 $|P| = N$ なら最大 $N$ 回の反復で到達するため $O(N \times \text{cost}(G \circ F))$ = P。
 
-さらに §4.8 の α-τ 対応により、$\alpha > 0$ ($\rho > \tau$) では $\lambda(\rho) < 1$ で $G \circ F$ が Banach 収縮写像をなし、収束は幾何級数的に加速される: $\|x_n - \text{Fix}\| \leq \lambda^n \|x_0 - \text{Fix}\|$。 □
+さらに §4.8 の α-τ 対応により、 $\alpha > 0$ ($\rho > \tau$) では $\lambda(\rho) < 1$ で $G \circ F$ が Banach 収縮写像をなし、収束は幾何級数的に加速される: $\|x_n - \text{Fix}\| \leq \lambda^n \|x_0 - \text{Fix}\|$。 □
 
 **定理 5.5.1 (Copy-Computability 対応).** Z₂-次数付き CPS 圏 $\mathcal{C}^{Z_2}$ において:
 
 **(i) $\alpha > 0$ $\Rightarrow$ P.** 補題 5.5.1a + 5.5.1b の合成。copy → 単調性 → 収縮 → P。
 
-**(ii) $\alpha \leq 0$ $\Rightarrow$ 収縮保証の構造的消失 $\Rightarrow$ NP$^*$.** anti-copy の幂零性 $e_x \wedge e_x = 0$ (aM-4) が因果連鎖の**第1段を破壊する**:
+**(ii) $\alpha \leq 0$ $\Rightarrow$ 収縮保証の構造的消失 $\Rightarrow$ NP $^*$.** anti-copy の幂零性 $e_x \wedge e_x = 0$ (aM-4) が因果連鎖の**第1段を破壊する**:
 
 (a) **幂零性 → 分岐の消失**: $\text{anti-copy}_{X,X} \circ \Delta = 0$ により、同一状態の複製がゼロ。中間結果の再利用が構造的に不可能。
 
-(b) **分割不可能性 → 最適部分構造の崩壊**: 定理 5.3.1 (ii) より、anti-copy は部分の積に分解不能 ($\Lambda^n(V) \ncong \bigotimes S^{n_i}(V_i)$)。部分問題への分割が代数的に禁止され、補題 5.5.1a の前提が崩壊する。
+(b) **分割不可能性 → 最適部分構造の崩壊**: 定理 5.3.1 (ii) より、anti-copy は部分の積に分解不能 ($\Lambda^n(V) \ncong \bigotimes S^{n_i}(V_i)$ )。部分問題への分割が代数的に禁止され、補題 5.5.1a の前提が崩壊する。
 
 (c) **単調性なし → Knaster-Tarski 不適用**: 単調性が保証されないため、反復列 $\{(G \circ F)^n(x_0)\}$ は収束を保証されない。§4.8 の力学では $\lambda(\rho) > 1$ ($\rho < \tau$) で $G \circ F$ が膨張写像となり、反復は発散する。
 
-(d) **帰結**: 収縮的反復到達の3条件 (copy, 単調性, 完備束) のうち第1が代数的に消失し、残り2つが連鎖的に崩壊する。不動点の存在は Knaster-Tarski で保証されうるが、到達には全候補の走査が不可避$^*$。
+(d) **帰結**: 収縮的反復到達の3条件 (copy, 単調性, 完備束) のうち第1が代数的に消失し、残り2つが連鎖的に崩壊する。不動点の存在は Knaster-Tarski で保証されうるが、到達には全候補の走査が不可避 $^*$。
 
 $^*$ **NP の正確な意味について.** 本稿で NP と記すのは「検証は P だが探索の多項式時間アルゴリズムが構造的に排除される」の意である。copy の幂零性は動的計画法・分割統治法・反復収束法の3大高速化戦略を同時に封じる。これは「ある特定のアルゴリズムが使えない」のではなく、**高速化の代数的基盤そのものが消失する**構造的障壁である。NP ≠ EXPTIME であり、検証の容易さ (anti-copy 対象の不動点に対して $G \circ F$ を1回適用すれば検証可能) は保持される。CKDF §5.3 の「ガロア接続 + 完備束に限定して P を主張する」制限と整合する。
 
 *証明完了.*
 
-(i) の因果連鎖 copy → 単調 → 収縮 → P は、各段が定理で裏付けられている (Fritz [16] → Knaster-Tarski → Banach)。(ii) は anti-copy の幂零性 (aM-4) が第1段を破壊し、以降が連鎖崩壊する構造を示した。$\alpha$ の符号が因果連鎖の起点を制御するため、P/NP 分離の代数的基盤を構成する。 □
+(i) の因果連鎖 copy → 単調 → 収縮 → P は、各段が定理で裏付けられている (Fritz [16] → Knaster-Tarski → Banach)。(ii) は anti-copy の幂零性 (aM-4) が第1段を破壊し、以降が連鎖崩壊する構造を示した。 $\alpha$ の符号が因果連鎖の起点を制御するため、P/NP 分離の代数的基盤を構成する。 □
 
 #### 5.5.3 相転移としての P/NP 境界
 
@@ -1931,7 +1931,7 @@ $^*$ **NP の正確な意味について.** 本稿で NP と記すのは「検�
 | $\rho = \tau$ | $= 0$ | $= 1$ | 臨界 | 臨界減速 (critical slowing down) |
 | $\rho < \tau$ | $< 0$ | $> 1$ | 膨張 (発散) | 収縮保証消失 → **NP** |
 
-**系 5.5.2 (P/NP 分離の相転移的性格).** CKDF の P/NP 分離は離散的な分類ではなく、$\alpha = 0$ を臨界点とする連続的な相転移の両側として理解される。臨界指数 $1/2$ (§4.8 系 4.8.2) は、収縮率 $\lambda$ が臨界点近傍で $1 - \lambda \propto \sqrt{|\rho - \tau|}$ のスケーリングに従うことを意味し、P 側での収束速度の漸近的減速を定量化する。
+**系 5.5.2 (P/NP 分離の相転移的性格).** CKDF の P/NP 分離は離散的な分類ではなく、 $\alpha = 0$ を臨界点とする連続的な相転移の両側として理解される。臨界指数 $1/2$ (§4.8 系 4.8.2) は、収縮率 $\lambda$ が臨界点近傍で $1 - \lambda \propto \sqrt{|\rho - \tau|}$ のスケーリングに従うことを意味し、P 側での収束速度の漸近的減速を定量化する。
 
 #### 5.5.4 CKDF Q3 への応答
 
@@ -2151,7 +2151,7 @@ anti-del の超自然性 (aM-3) は「anti-del はその前射の Z₂ 次数に
 
 **Step 3 (不可能性の帰結).** (P1) と (P2) の両崩壊から、Bayesian 更新の圏論的表現:
 $$\pi(\cdot | y) = d_y \circ \pi \qquad (\text{Parzygnat [21, Eq. 3.2]})$$
-は反-Markov 圏で well-defined でない。$\pi$ が存在せず、$d_y$ も (anti-disintegration の幂零性から) 自己参照を許さない。 □
+は反-Markov 圏で well-defined でない。 $\pi$ が存在せず、 $d_y$ も (anti-disintegration の幂零性から) 自己参照を許さない。 □
 
 **Parzygnat の disintegration 3層階層との対比:**
 

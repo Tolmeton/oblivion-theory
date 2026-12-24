@@ -267,9 +267,9 @@ Level 1 (0-cell): 局所的な力
 
 §3.3 で述べた通り、四つの力の区別自体が忘却の産物であるなら、物理学の歴史は組織的な忘却の回復 (recovery) の歴史として読み直せる:
 
-- **Maxwell (1861-1864)**: 電気と磁気の「or」を溶かし、電磁場として統一した。$U_{electric}$ と $U_{magnetic}$ が同一の Maxwell 場の二つの射影であることを示した。
+- **Maxwell (1861-1864)**: 電気と磁気の「or」を溶かし、電磁場として統一した。 $U_{electric}$ と $U_{magnetic}$ が同一の Maxwell 場の二つの射影であることを示した。
 - **Weinberg-Salam (1967-1968)**: 電磁力と弱い力の「or」を溶かし、電弱力として統一した。SU(2) × U(1) が一つの対称性の低エネルギー破れであることを示した。
-- **大統一理論 (GUT, 1974-)**: SU(3) × SU(2) × U(1) を一つの単純群 ($SU(5)$, $SO(10)$) に還元する試み。実験的確認は未完。
+- **大統一理論 (GUT, 1974-)**: SU(3) × SU(2) × U(1) を一つの単純群 ($SU(5)$, $SO(10)$ ) に還元する試み。実験的確認は未完。
 - **万物の理論 (TOE)**: 重力を含めた完全な統一。未完。
 
 各回復は、二つ以上の忘却関手が実は一つの忘却関手の異なる射影であることの証明である。Paper II の CPS スパンの言葉では、それぞれの段階で容器 $C$ が上位の圏に持ち上げられ、それまで独立に見えていた二つの忘却関手が上位圏からの自然変換として統一される。
@@ -383,7 +383,7 @@ Face Lemma の構造的核心は、随伴 $F \dashv G$ の三角恒等式 $\vare
 ここで重要なのは、D1-D3 を雰囲気で信じないことである。本稿が Phase 5 で本当に閉じるべき義務は、少なくとも次の四段階に分かれる。
 
 1. **O1: 型付け義務**  
-   Face Lemma の 3射を、接ベクトル・計量・接続にただ似ているものとしてではなく、独立性を保ったまま対応づける。要点は「3つある」ことではなく、**第三射が前二者から自明に消えない最小追加情報である**ことを示す点にある。この義務の障害は二重である。第一に、候補の3項 ($f = \partial/\partial x^\mu$, $g = g_{\mu\nu}$, $h = \Gamma^\lambda_{\mu\nu}$) はベクトル場・双線形形式・接続係数であり、同型の量を3つ並べているわけではない。第二に、$\Gamma$ は Levi-Civita 条件のもとで $g$ から導出されるため、$h$ が「独立な第三射」であるという直感と表面上衝突する。解決の方向は、3項を「三つの場」ではなく**三つの検証役割** — 方向の選択 / 計量による比較 / その比較の可搬化 — として型付けし直すことにある。この読みでは $h = \Gamma$ は独立な物理量を追加するのではなく、比較を隣接点へ輸送可能にする最小の witness を与える。ここまでが O1 の局所的応答であり、曲率そのものは次段 O2 の責任である。
+   Face Lemma の 3射を、接ベクトル・計量・接続にただ似ているものとしてではなく、独立性を保ったまま対応づける。要点は「3つある」ことではなく、**第三射が前二者から自明に消えない最小追加情報である**ことを示す点にある。この義務の障害は二重である。第一に、候補の3項 ($f = \partial/\partial x^\mu$, $g = g_{\mu\nu}$, $h = \Gamma^\lambda_{\mu\nu}$) はベクトル場・双線形形式・接続係数であり、同型の量を3つ並べているわけではない。第二に、 $\Gamma$ は Levi-Civita 条件のもとで $g$ から導出されるため、 $h$ が「独立な第三射」であるという直感と表面上衝突する。解決の方向は、3項を「三つの場」ではなく**三つの検証役割** — 方向の選択 / 計量による比較 / その比較の可搬化 — として型付けし直すことにある。この読みでは $h = \Gamma$ は独立な物理量を追加するのではなく、比較を隣接点へ輸送可能にする最小の witness を与える。ここまでが O1 の局所的応答であり、曲率そのものは次段 O2 の責任である。
 
 2. **O2: defect 義務**  
    曲率を単なる二階微分としてではなく、Face Lemma の 2-simplex が閉じないときに現れる幾何的 defect として読む。Riemann / holonomy、Ricci / scalar、Einstein tensor が、raw defect、contracted defect、conserved coupling projection のどの層に当たるかを固定しなければならない。
@@ -403,10 +403,10 @@ Face Lemma の構造的核心は、随伴 $F \dashv G$ の三角恒等式 $\vare
 | 実験 | 対象 | 得られた支持 | 残る境界 |
 |:---|:---|:---|:---|
 | E-XIII-C3-02 | Bianchi closure | Carroll [19] の標準 GR 接地を背景に、Face Lemma は raw defect の detectability、contracted Bianchi identity は projected defect の closure / conservation、Einstein tensor は conserved coupling projection と読むのがよい | Bianchi identity は Face Lemma そのものではない |
-| E-XIII-C3-03/04a | flat FLRW + perfect fluid | Carroll [19] の FLRW / perfect fluid / conservation を接地に、$G_{00} \leftrightarrow \rho$、$G_{ii}/a^2 \leftrightarrow p$、$\nabla T=0$ は $\rho' + 3H(\rho+p)=0$ を与える。O4 は標準 GR source と symbolic run の二重支持を得る | 高対称 case。係数と作用原理は未導出 |
-| E-XIII-C3-04b | static spherical perfect fluid / TOV | Tolman [20] と Oppenheimer-Volkoff [21] を接地に、$G^t_t \leftrightarrow \rho(r)$、$G^r_r \leftrightarrow p(r)$、$\nabla T=0$ は $p'(r)+(\rho+p)\Phi'(r)=0$ を与える。FLRW の slot coincidence だけではない | static spherical perfect fluid に限る。異方性は 04d で別検査 |
-| E-XIII-C3-04d | static spherical anisotropic stress | TOV 型の同じ容器で $T^\mu_\nu=\mathrm{diag}(-\rho,p_r,p_t,p_t)$ と置くと、$G^r_r \leftrightarrow p_r(r)$、$G^\theta_\theta=G^\phi_\phi \leftrightarrow p_t(r)$、$\nabla T=0$ は $p_r'+(\rho+p_r)\Phi'+2(p_r-p_t)/r=0$ を与える | static spherical diagonal stress に限る |
-| E-XIII-C3-04e | stationary spherical radial heat flux probe | stationary + diagonal metric で $T^t_r,T^r_t\neq 0$ を許すと、off-diagonal Einstein slot は消え ($G^t_r = G^r_t = 0$)、Einstein matching は $q=0$ を強制する。一方で energy-flux conservation $\nabla_\mu T^\mu_t = 0$ は $q' + 2q\Phi' + 2q/r = 0$ を与え、$(r^2 e^{2\Phi} q)' = 0$ (steady-state conserved redshifted radial flux) と等価。Probe (i) は単純 PASS でも単純 FAIL でもなく、ansatz 選択の structural 境界を露出した | static + diagonal metric では非対角 flux を Einstein side に乗せられない。cross-term $g_{tr}$ metric (Eddington-Finkelstein 系、04f) または Probe (ii) shear stress (04g) が next。一般の shear / 非球対称は依然として未検査 |
+| E-XIII-C3-03/04a | flat FLRW + perfect fluid | Carroll [19] の FLRW / perfect fluid / conservation を接地に、 $G_{00} \leftrightarrow \rho$、 $G_{ii}/a^2 \leftrightarrow p$、 $\nabla T=0$ は $\rho' + 3H(\rho+p)=0$ を与える。O4 は標準 GR source と symbolic run の二重支持を得る | 高対称 case。係数と作用原理は未導出 |
+| E-XIII-C3-04b | static spherical perfect fluid / TOV | Tolman [20] と Oppenheimer-Volkoff [21] を接地に、 $G^t_t \leftrightarrow \rho(r)$、 $G^r_r \leftrightarrow p(r)$、 $\nabla T=0$ は $p'(r)+(\rho+p)\Phi'(r)=0$ を与える。FLRW の slot coincidence だけではない | static spherical perfect fluid に限る。異方性は 04d で別検査 |
+| E-XIII-C3-04d | static spherical anisotropic stress | TOV 型の同じ容器で $T^\mu_\nu=\mathrm{diag}(-\rho,p_r,p_t,p_t)$ と置くと、 $G^r_r \leftrightarrow p_r(r)$、 $G^\theta_\theta=G^\phi_\phi \leftrightarrow p_t(r)$、 $\nabla T=0$ は $p_r'+(\rho+p_r)\Phi'+2(p_r-p_t)/r=0$ を与える | static spherical diagonal stress に限る |
+| E-XIII-C3-04e | stationary spherical radial heat flux probe | stationary + diagonal metric で $T^t_r,T^r_t\neq 0$ を許すと、off-diagonal Einstein slot は消え ($G^t_r = G^r_t = 0$)、Einstein matching は $q=0$ を強制する。一方で energy-flux conservation $\nabla_\mu T^\mu_t = 0$ は $q' + 2q\Phi' + 2q/r = 0$ を与え、 $(r^2 e^{2\Phi} q)' = 0$ (steady-state conserved redshifted radial flux) と等価。Probe (i) は単純 PASS でも単純 FAIL でもなく、ansatz 選択の structural 境界を露出した | static + diagonal metric では非対角 flux を Einstein side に乗せられない。cross-term $g_{tr}$ metric (Eddington-Finkelstein 系、04f) または Probe (ii) shear stress (04g) が next。一般の shear / 非球対称は依然として未検査 |
 | E-XIII-C3-04c | Jacobson-style local patch | Jacobson [11] では local Rindler horizon、heat flux、area response、Raychaudhuri focusing、conservation + Bianchi closure が一つの局所物理的導出経路に並ぶ | entropy-area proportionality と local equilibrium は仮定。Face Lemma の証明ではない |
 
 この実験群から得られる最小の修正は、D2 の直読を捨てることである。Einstein tensor を Face Lemma の raw defect と読むと、Schwarzschild exterior のような vacuum curvature を処理できない。したがって現時点の対応は次の三層に分けるべきである。
@@ -442,7 +442,7 @@ Riemann / holonomy   = raw geometric defect
 
 **未閉鎖の三つの Open Question** (詳細はメタデータ §M6 Open Question Ledger 参照、読者向け概要は付録 A Q8-Q10):
 
-- **OQ-DIV**: 欠損 cocycle $\kappa$ から、曲率発散に対応する非負観測量を定義できるか。Paper XIV §5.3 路線 2 (λ-依存弱*連続測度族 $\mu_\lambda$) を延伸して、$\kappa$ の有界性 / 非有界性を区別する観測量を構成する必要がある。連続側で $\kappa$ がそもそも well-defined になる前提 (Paper XIV Open C) 自体が未閉
+- **OQ-DIV**: 欠損 cocycle $\kappa$ から、曲率発散に対応する非負観測量を定義できるか。Paper XIV §5.3 路線 2 (λ-依存弱*連続測度族 $\mu_\lambda$) を延伸して、 $\kappa$ の有界性 / 非有界性を区別する観測量を構成する必要がある。連続側で $\kappa$ がそもそも well-defined になる前提 (Paper XIV Open C) 自体が未閉
 - **OQ-WEY**: Weyl 曲率を縮約されない生の幾何 defect 残差として定式化できるか。§8.2.2 三層分離を四分岐へ拡張する候補。Penrose (1979) Weyl Curvature Hypothesis (Weyl 増大 = エントロピー増大方向 = 熱力学的時間方向) と Paper IX (エントロピーは忘却である) の接続候補
 - **OQ-ALPHA**: 局所 $\alpha(x) \to 1$ と曲率不変量 $K = R^{abcd} R_{abcd} \to \infty$ を結ぶ写像はあるか。Paper VIII §6.2.3 (iii) の $\alpha = 1 \Rightarrow C_1 = C_{\text{disc}}$ を点ごとに変動する場 $\alpha(x)$ として読む候補
 
@@ -461,7 +461,7 @@ Riemann / holonomy   = raw geometric defect
 
 §8.2.2 の局所支持は、先行研究を「根拠」として輸入するためではなく、dictionary が物理的に駆動しうる実現候補を見分けるために使う。したがって本節では、Verlinde と Jacobson を本稿の証明者としてではなく、closure 後の検査面として扱う。
 
-**Verlinde (2011)** [構造的対応]: Verlinde の entropic gravity は、重力が情報のエントロピー勾配から導出される力であると主張する。$F = T \nabla S$ の形式は、本稿 §5.2 で議論した通り、CPS スパンの Θ パラメータ (架橋射の情報損失量) の空間的勾配として再定式化できる可能性がある。これが成功すれば Verlinde の主張は CPS0' の具体例として位置づけられる。
+**Verlinde (2011)** [構造的対応]: Verlinde の entropic gravity は、重力が情報のエントロピー勾配から導出される力であると主張する。 $F = T \nabla S$ の形式は、本稿 §5.2 で議論した通り、CPS スパンの Θ パラメータ (架橋射の情報損失量) の空間的勾配として再定式化できる可能性がある。これが成功すれば Verlinde の主張は CPS0' の具体例として位置づけられる。
 
 **Jacobson (1995)** [構造的対応]: Jacobson は Rindler 観測者の見る局所的な Clausius 関係 $\delta Q = T dS$ から、重力場の方程式 $G_{\mu\nu} = 8\pi G_N T_{\mu\nu}$ を導出した。この導出の鍵は、null 面の面積が観測者依存でありながら Einstein 方程式はローレンツ共変であるという構造である。本稿の言葉で言えば: **Jacobson の導出は容器 (時空) の幾何的性質と内容 (熱力学的エネルギー) の整合条件の具体化**である。
 
@@ -642,17 +642,17 @@ critical path は、まず Blocker A1 が閉じ、かつ Blocker B が最低限�
 
   この問いでは、(i) `λ_eff` 符号反転と自発的対称性の破れが Paper III §4.7 の作用汎関数経由で **構造的同型** (単なる類比ではなく射の対応) として読めるか、(ii) ヒッグス VEV による質量生成が C2 容器/内容射影の電弱領域での具体実現として動くかを分けて検査する。前者は Paper V §M8 D2/D3 の v3.5 再導出と並行する経路で、後者は Paper II §3.3 `α_CPS` と電弱結合定数 `g_W` の関係を SOURCE 化する経路で進む。
 
-- **Q8 (OQ-DIV)**: 欠損 cocycle $\kappa$ から、曲率発散 (Kretschmann スカラー $K = R^{abcd} R_{abcd} \to \infty$ 型) に対応する非負観測量を定義できるか。Paper XIV §5.3 Open C 三路線のうち路線 2 (λ-依存弱\*連続測度族 $\mu_\lambda$) を延伸して、$\kappa$ の有界性と非有界性を区別する観測量を構成する必要がある。連続側で $\kappa$ がそもそも well-defined になる前提自体が Paper XIV Open C として未閉であり、現状の路線 2 は連続変形構成までで非有界性まで踏み込んでいない。
+- **Q8 (OQ-DIV)**: 欠損 cocycle $\kappa$ から、曲率発散 (Kretschmann スカラー $K = R^{abcd} R_{abcd} \to \infty$ 型) に対応する非負観測量を定義できるか。Paper XIV §5.3 Open C 三路線のうち路線 2 (λ-依存弱\*連続測度族 $\mu_\lambda$) を延伸して、 $\kappa$ の有界性と非有界性を区別する観測量を構成する必要がある。連続側で $\kappa$ がそもそも well-defined になる前提自体が Paper XIV Open C として未閉であり、現状の路線 2 は連続変形構成までで非有界性まで踏み込んでいない。
   - **検査対象**: 古典 GR の曲率発散の物理的解決ではなく、欠損 cocycle $\kappa$ に「有界 / 非有界」述語を追加して路線 2 の期待値で追跡できるか、という構造的問いである。
   - **棄却条件**: 連続側 $\kappa$ の同定が Paper XIV Open C で別経路 (路線 1 橋梁公理 or 路線 3 関手 debt) のみで閉じ、路線 2 延伸が冗長になることが判明した場合、Q8 は OQ-WEY / OQ-ALPHA に吸収される。
 
 - **Q9 (OQ-WEY)**: Weyl 曲率 (Riemann の trace-free 部分) を、縮約されない生の幾何 defect 残差として定式化できるか。§8.2.3 の四分岐拡張候補は、§8.2.2 三層分離 (Riemann = raw defect / Ricci = contracted defect / Einstein = conserved coupling projection) を Riemann の標準分解 (Ricci 部分 + Weyl 部分) に沿って拡張し、Weyl を「内容に結合不可能な trace-free 残差」として位置づける読みである。Penrose (1979) Weyl Curvature Hypothesis (Weyl 増大 = エントロピー増大方向 = 熱力学的時間方向) と Paper IX (エントロピーは忘却である) の接続候補。
-  - **検査対象**: Weyl 曲率の物理的再定義ではなく、§8.2.2 三層分離を四分岐に拡張したとき、Schwarzschild (Weyl 発散、$R_{\mu\nu} = 0$, $K \sim 1/r^6$) と FLRW (Ricci 発散、Weyl = 0) の対比が forgetting 的に区別して読めるか、という構造的問いである。
+  - **検査対象**: Weyl 曲率の物理的再定義ではなく、§8.2.2 三層分離を四分岐に拡張したとき、Schwarzschild (Weyl 発散、 $R_{\mu\nu} = 0$, $K \sim 1/r^6$) と FLRW (Ricci 発散、Weyl = 0) の対比が forgetting 的に区別して読めるか、という構造的問いである。
   - **棄却条件**: 四分岐拡張が §8.2.2 三層と整合せず、Weyl を Ricci 側へ縮退させて読まざるを得ない場合、Q9 は OQ-DIV に吸収される。
 
-- **Q10 (OQ-ALPHA)**: 局所 $\alpha(x) \to 1$ と曲率不変量 $K = R^{abcd} R_{abcd} \to \infty$ を結ぶ写像はあるか。Paper VIII §6.2.3 (iii) の $\alpha = 1 \Rightarrow C_1 = C_{\text{disc}}$ (対象だけ残り射構造が消える極限) を、点ごとに変動する場 $\alpha(x)$ として読み直し、$\alpha(x) \to 1$ の局所達成と曲率発散点の対応を構成する。Paper VIII の「存在は忘却の影響を受けない」(α 不変な Level 0) と曲率発散点での「同定不能」を整合する読みである。
+- **Q10 (OQ-ALPHA)**: 局所 $\alpha(x) \to 1$ と曲率不変量 $K = R^{abcd} R_{abcd} \to \infty$ を結ぶ写像はあるか。Paper VIII §6.2.3 (iii) の $\alpha = 1 \Rightarrow C_1 = C_{\text{disc}}$ (対象だけ残り射構造が消える極限) を、点ごとに変動する場 $\alpha(x)$ として読み直し、 $\alpha(x) \to 1$ の局所達成と曲率発散点の対応を構成する。Paper VIII の「存在は忘却の影響を受けない」(α 不変な Level 0) と曲率発散点での「同定不能」を整合する読みである。
   - **検査対象**: Paper VIII §6.2.3 (iii) は $\alpha = 1$ で $C_{\text{disc}}$ と定義するが、ただちに「曲率 cocycle が未定義」へ自動接続する命題は SOURCE に無い。α を点ごとの場 $\alpha(x)$ として時空曲率へ接続する写像の構成自体が虚な点である。
-  - **棄却条件**: $\alpha(x)$ 場の構成が Paper VIII の有限主体定理 (Th. 6.3.2) と整合せず、$\alpha(x)$ 場が局所的に well-defined にできない場合、Q10 は棄却される。
+  - **棄却条件**: $\alpha(x)$ 場の構成が Paper VIII の有限主体定理 (Th. 6.3.2) と整合せず、 $\alpha(x)$ 場が局所的に well-defined にできない場合、Q10 は棄却される。
 
 Q8-Q10 は §8.2.3 で起票した三 Open Question (OQ-DIV / OQ-WEY / OQ-ALPHA) の付録 A 上の公開形式である。詳細はメタデータ §M6 Open Question Ledger (2026-05-24) 参照。Codex Lane 2 セカンドオピニオン (gpt-5.5:xhigh) と Claude 一次見立てのダブルチェック結果で、三 Open Question は排他的ではなく「主線 (OQ-DIV) + 補助 (OQ-ALPHA 存在論的 / OQ-WEY 物理的)」の並列補助関係として固定された。
 
@@ -668,5 +668,5 @@ Q8-Q10 は §8.2.3 で起票した三 Open Question (OQ-DIV / OQ-WEY / OQ-ALPHA)
 - **v0.1.5 (§8 cold reread polish)**: §8.2 の D2 を直読形から改訂形へ変更し、`Einstein tensor = raw Face Lemma defect` の残存を除去。D2 / O2 / Blocker A1 を `Riemann/holonomy = raw defect`、`Ricci/scalar = contracted defect`、`Einstein tensor = conserved coupling projection` の三層分離へ統一。主張水準の変更なし。
 - **v0.1.6 (Q7 ヒッグス機構候補起票, 2026-05-06)**: 付録 A に Q7 「ヒッグス機構は CPS スパン Type I の弱い力射影として読めるか」を Q6 同型形式 (検査対象 / `λ_eff` 符号反転の役割 / 容器先行の限定 / 補助検査 / 棄却条件) で起票。Paper III §4.7 `λ_eff(α) = λ + α²⟨|T|²⟩/4` と Paper V §M8 D2 (CPS-YM 関手) / D3 (CW 導出) を入口とする検査問題化。Q7 は C2 容器/内容射影の電弱領域での同型候補検査として設計され、物理過程の同一視 (ヒッグス粒子 = 忘却粒子) は明示棄却。Paper V meta §M8 D2 status を「Q7 と並行扱い (Q7 検査後に v3.5 吸収可否を再判定)」に更新済み。本稿 §M6 C1 / C2 / C4 の虚→実変換面も同日更新 (C2 判定条件 (5) は同型候補検査として弱化)。主張水準の変更なし。
 - **v0.1.7 (§8 Face Lemma ↔ GR/Riemann 文献辞書, 2026-05-23)**: §8.2 冒頭に identity/proof 禁止の non-identity paragraph を追加し、Ambrose-Singer / Schreiber-Waldorf / Baez-Schreiber / Navarro-Navarro / Dadhich を `raw defect / transport functor / higher comparison surface / conserved projection` の SOURCE として接続。D1 を「Christoffel 記号の独立第三射」から「方向 / 比較 / 輸送の検証役割 + Γ は可搬化 witness」へ再固定。§8.3 では Verlinde を contested heuristic realization candidate、Jacobson / entanglement 系を条件付き local / holographic realization candidate として降格し、Eling-Guedens-Jacobson / Faulkner et al. / Lashkari et al. / Jacobson 2016 / Casini-Galante-Myers を failure-condition つきで参照。主張水準は [構造的対応] / [skeleton] のまま維持。
-- **v0.1.8 (§8.2.3 Ricci/Weyl 分解と曲率発散の Open Question 起票, 2026-05-24)**: §8.2.2 三層分離 (Riemann/holonomy = raw defect / Ricci/scalar = contracted defect / Einstein = conserved coupling projection) の Ricci 側偏重を補い、Weyl 曲率の空席を §8.2.3 として skeleton 起票。Riemann の標準分解 (Ricci 部分 + Weyl 部分) に沿った四分岐拡張候補を提示し、Schwarzschild (Weyl 発散、$R_{\mu\nu} = 0$, $K \sim 1/r^6$) と FLRW (Ricci 発散、Weyl = 0) の最小実験対比を据えた。Open Question 三件 (OQ-DIV / OQ-WEY / OQ-ALPHA) をメタデータ §M6 Open Question Ledger に台帳化し、付録 A に Q8-Q10 として公開。Codex Lane 2 セカンドオピニオン (gpt-5.5:xhigh) + Claude 一次見立てのダブルチェックで「主線 (OQ-DIV) + 補助 (OQ-ALPHA 存在論的 / OQ-WEY 物理的)」並列補助関係として固定。Penrose (1979) Weyl Curvature Hypothesis と Paper IX (エントロピーは忘却である) の接続候補を OQ-WEY に内蔵。主張水準は [skeleton] のまま、定理昇格なし。本変更は append のみで既存記述の削除・上書きなし。
+- **v0.1.8 (§8.2.3 Ricci/Weyl 分解と曲率発散の Open Question 起票, 2026-05-24)**: §8.2.2 三層分離 (Riemann/holonomy = raw defect / Ricci/scalar = contracted defect / Einstein = conserved coupling projection) の Ricci 側偏重を補い、Weyl 曲率の空席を §8.2.3 として skeleton 起票。Riemann の標準分解 (Ricci 部分 + Weyl 部分) に沿った四分岐拡張候補を提示し、Schwarzschild (Weyl 発散、 $R_{\mu\nu} = 0$, $K \sim 1/r^6$) と FLRW (Ricci 発散、Weyl = 0) の最小実験対比を据えた。Open Question 三件 (OQ-DIV / OQ-WEY / OQ-ALPHA) をメタデータ §M6 Open Question Ledger に台帳化し、付録 A に Q8-Q10 として公開。Codex Lane 2 セカンドオピニオン (gpt-5.5:xhigh) + Claude 一次見立てのダブルチェックで「主線 (OQ-DIV) + 補助 (OQ-ALPHA 存在論的 / OQ-WEY 物理的)」並列補助関係として固定。Penrose (1979) Weyl Curvature Hypothesis と Paper IX (エントロピーは忘却である) の接続候補を OQ-WEY に内蔵。主張水準は [skeleton] のまま、定理昇格なし。本変更は append のみで既存記述の削除・上書きなし。
 - **v0.1.9 (§8 C3 ledger/citation polish, 2026-05-25)**: C3 claimmap 本体行を `GR/Riemann 側の方向・比較・輸送、Riemann/holonomy raw defect、Ricci/scalar contracted defect、Einstein tensor conserved coupling projection` の danger-ranked structural correspondence へ更新。refs [28]-[32] に DOI を追加し、Round 17 後の次手を PublicEdition §8 限定同期 / SOURCE pack 化へ更新。主張水準の変更なし。

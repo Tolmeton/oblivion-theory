@@ -189,7 +189,7 @@ touch ~/A/a ~/A/b ~/A/c    # 要素を配置する
 
 ここまでの議論だけを読むと、THAT と WHAT は固定的な二分法に見える。しかし本稿の本当の主張はそうではない。**THAT と WHAT の区別は、何を対象として固定しているかに依存する。**
 
-便宜上、ある記述水準 $n$ で対象化されたものを THAT$_n$、それを規定する cell-$(n+1)$ の射の総体を WHAT$_n$ と書く。このとき、ある水準で WHAT だったものは、反省や記述の対象として固定された瞬間に、次の水準では THAT になる。したがって THAT/WHAT は絶対的属性ではなく、**relative path** である。
+便宜上、ある記述水準 $n$ で対象化されたものを THAT $_n$、それを規定する cell- $(n+1)$ の射の総体を WHAT $_n$ と書く。このとき、ある水準で WHAT だったものは、反省や記述の対象として固定された瞬間に、次の水準では THAT になる。したがって THAT/WHAT は絶対的属性ではなく、**relative path** である。
 
 本稿の C1「成立場 = -1-cell、居住状態 = 0-cell、規定射 = 1-cell」は、この relative path の**基底断面**を述べている。CPS では、まず成立場が THAT として立ち、その上に居住状態が切り出され、さらに規定射がその状態を他との関係で定める。だがそこから先、規定射についての規定射、知覚者によるその比較へと進めば、同じ構造が高階に反復される。
 
@@ -360,7 +360,7 @@ $$\|F\| = g_{\text{eff}} \cdot \|T\|_g$$
 
 Paper I L500 の核心:
 
-> 「$g$ は物体を区別しない。落下の速さが異なるのは空気抵抗 — すなわち物体の側の性質 — による。同様に、広義忘却 $g_{\text{eff}}$ は情報を区別しない。**「何が忘れられるか」は情報の側の性質 — 圏における射の密度、すなわち Chebyshev ノルム $\|T\|_g$ — が決める。**」
+> 「 $g$ は物体を区別しない。落下の速さが異なるのは空気抵抗 — すなわち物体の側の性質 — による。同様に、広義忘却 $g_{\text{eff}}$ は情報を区別しない。**「何が忘れられるか」は情報の側の性質 — 圏における射の密度、すなわち Chebyshev ノルム $\|T\|_g$ — が決める。**」
 
 これは CPS0' の動的表現に他ならない:
 
@@ -533,7 +533,7 @@ Paper VII §1.3 の核心的観察: 「世界 S のインスタンスは無限�
 >
 > $$J_\kappa(X) \subseteq \coprod_{Y \in \mathrm{Ob}(C)} \mathrm{Hom}_C(Y, X), \quad |J_\kappa(X)| \leq \kappa$$
 >
-> の選択をいう。J_κ(X) は X に対して O が実際にアクセスする射の集合であり、**部分的前層** (partial presheaf) $\tilde{y}_\kappa(X)(Y) := J_\kappa(X) \cap \mathrm{Hom}_C(Y, X) \subseteq y(X)(Y)$ を定義する。
+> の選択をいう。J_κ(X) は X に対して O が実際にアクセスする射の集合であり、**部分的前層** (partial presheaf) $\tilde{y}_\kappa(X)(Y) := J _\kappa(X) \cap \mathrm{Hom}_C(Y, X) \subseteq y(X)(Y)$ を定義する。
 
 > **定理 6.3.2 (有限主体定理).** 観測容量 κ < ∞ の有限主体 O に対し、実効忘却パラメータ
 >
@@ -551,7 +551,7 @@ Paper VII §1.3 の核心的観察: 「世界 S のインスタンスは無限�
 
 (i) κ ≥ |∐_Y Hom_C(Y, X)| のとき κ/|∐_Y Hom| ≥ 1 であるから 1 − κ/|∐_Y Hom| ≤ 0 より α_O(X) = max(0, ⋯) = 0。このとき J_κ(X) = ∐_Y Hom_C(Y, X) と取れるから $\tilde{y}_κ(X) = y(X)$ となり、標準の米田の補題が適用される。
 
-(ii) κ < |∐_Y Hom_C(Y, X)| のとき 0 < κ/|∐_Y Hom| < 1 であるから α_O(X) = 1 − κ/|∐_Y Hom| ∈ (0,1)。部分的前層 $\tilde{y}_κ(X)$ は y(X) の真の部分前層であり、$\tilde{y}_κ(X)(Y) \subsetneq y(X)(Y)$ なる Y が存在する。よって $\tilde{y}_κ$ からの X の同定は不完全であり、定理 6.2.3 (ii) の部分的同定に対応する。
+(ii) κ < |∐_Y Hom_C(Y, X)| のとき 0 < κ/|∐_Y Hom| < 1 であるから α_O(X) = 1 − κ/|∐_Y Hom| ∈ (0,1)。部分的前層 $\tilde{y}_κ(X)$ は y(X) の真の部分前層であり、 $\tilde{y}_κ(X)(Y) \subsetneq y(X)(Y)$ なる Y が存在する。よって $\tilde{y}_κ$ からの X の同定は不完全であり、定理 6.2.3 (ii) の部分的同定に対応する。
 
 (iii) 任意の ε > 0 に対し N_ε := ⌈κ/ε⌉ + 1 と置く。|∐_Y Hom_C(Y, X)| ≥ N_ε ならば κ/|∐_Y Hom| ≤ κ/N_ε < ε であるから α_O(X) = 1 − κ/|∐_Y Hom| > 1 − ε。よって |∐_Y Hom_C(Y, X)| → ∞ のとき α_O(X) → 1。極限では定理 6.2.3 (iii) の「存在するが同定不能」状態に漸近する。
 
@@ -594,9 +594,7 @@ Inoué 4 概念は抽象度順序 $\mathrm{Name} \le_{\mathrm{abs}} \mathrm{Mean
 最抽象から書けば $\mathrm{Existence} \ge_{\mathrm{abs}} \mathrm{Object} \ge_{\mathrm{abs}} \mathrm{Meaning} \ge_{\mathrm{abs}} \mathrm{Name}$ である。
 この半順序圏を $\mathrm{Ino\acute{e}Ord}:=(\mathrm{Name} \le_{\mathrm{abs}} \mathrm{Meaning} \le_{\mathrm{abs}} \mathrm{Object} \le_{\mathrm{abs}} \mathrm{Existence})$ と書く。
 対応は共変関手 $\Phi: \mathrm{CellOrd}^{\mathrm{op}} \to \mathrm{Ino\acute{e}Ord}$ として定式化される:
-$$
-\Phi(-1)=\mathrm{Existence},\quad \Phi(0)=\mathrm{Object},\quad \Phi(1)=\mathrm{Meaning},\quad \Phi(2)=\mathrm{Name}.
-$$
+$$\Phi(-1)=\mathrm{Existence},\quad \Phi(0)=\mathrm{Object},\quad \Phi(1)=\mathrm{Meaning},\quad \Phi(2)=\mathrm{Name}.$$
 したがって cell 次元の上昇 $-1 \to 0 \to 1 \to 2$ は、Inoué 概念では抽象度の下降 $\mathrm{Existence} \to \mathrm{Object} \to \mathrm{Meaning} \to \mathrm{Name}$ として読まれる。
 
 この反変対応は、α-忘却感受性の階層を与える。
@@ -606,7 +604,7 @@ $$
 これは (F4) の単調性が述べる減衰である。
 
 §6.5.2 の米田対応は $\alpha=0$ における大域名が保たれる特殊ケースであり、この反変対応の端点を固定する。
-§6.8.10 の $\mathrm{Sh}(S^1)$ 計算では、$E \in \mathrm{Sh}(S^1)$ が -1-cell として well-defined である一方、$\Gamma(E)=\varnothing$ により 2-cell の Name が失われる。
+§6.8.10 の $\mathrm{Sh}(S^1)$ 計算では、 $E \in \mathrm{Sh}(S^1)$ が -1-cell として well-defined である一方、 $\Gamma(E)=\varnothing$ により 2-cell の Name が失われる。
 したがって §6.4 の対応表、§6.5.2 の米田特殊ケース、§6.8.10 の局所切断例は、同じ反変順序を別の解像度で述べている。
 
 ### 6.5 統合: α-米田、CPS0'、F=mg
@@ -704,15 +702,15 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 >
 > $$\bar{\eta}(\alpha) := \begin{cases} 0 & \text{if } \alpha = -\infty \\ \eta(\alpha) = \frac{1}{1+e^{-\alpha}} & \text{if } \alpha \in \mathbb{R} \\ 1 & \text{if } \alpha = +\infty \end{cases}$$
 >
-> と定義する（$\bar{\mathbb{R}} := \mathbb{R} \cup \{-\infty, +\infty\}$ は二点コンパクト化）。このとき:
+> と定義する（ $\bar{\mathbb{R}} := \mathbb{R} \cup \{-\infty, +\infty\}$ は二点コンパクト化）。このとき:
 >
 > (i) $\bar{\eta}$ は $\bar{\mathbb{R}}$ 上の連続単調増加全射 $\bar{\mathbb{R}} \to [0,1]$ であり、位相的同相写像。
 >
-> (ii) $\bar{\eta}$ は α-忘却濾過の境界公理と整合的: $\bar{\eta}(-\infty) = 0$ は (F2) $C_0 = C$ に、$\bar{\eta}(+\infty) = 1$ は (F3) $\mathrm{Mor}(C_1) = \{\mathrm{id}\}$ に対応。
+> (ii) $\bar{\eta}$ は α-忘却濾過の境界公理と整合的: $\bar{\eta}(-\infty) = 0$ は (F2) $C_0 = C$ に、 $\bar{\eta}(+\infty) = 1$ は (F3) $\mathrm{Mor}(C_1) = \{\mathrm{id}\}$ に対応。
 >
 > (iii) $\mathrm{CPS}^{Z_2}$ の拡大は**不要**: $\bar{\eta}$ の端点 $\pm\infty$ に対応する対象は CPS^{Z₂} には存在しないが、B の値域は Filt([0,1], WdSub(C)) であり、C_0 と C_1 は忘却濾過として**既に定義済み**（(F2), (F3)）。したがって B の値域を閉包するために必要なのは $\bar{\eta}$ の連続拡張のみであり、CPS^{Z₂} の圏構造の変更は不要。
 >
-> *証明.* (i) η は開区間 (0,1) への C^∞-微分同相（定義 6.7.1(i)）。$\bar{\mathbb{R}}$ に順序位相を入れると $\bar{\eta}$ は順序を保つ連続全射であり、$\bar{\mathbb{R}}$ はコンパクト、$[0,1]$ は Hausdorff だから連続全単射はコンパクト空間から Hausdorff 空間への写像として同相写像。(ii) 直接の代入。(iii) 値域 Filt([0,1], WdSub(C)) は α ∈ [0,1] の全体を添字とし、C_0, C_1 は忘却濾過の公理 (F2), (F3) で定義済み。B は各 α ∈ (0,1) で η を通じて CPS^{Z₂} の情報を Filt に写すが、α = 0, 1 の情報は忘却濾過自体に内在する。□
+> *証明.* (i) η は開区間 (0,1) への C^∞-微分同相（定義 6.7.1(i)）。 $\bar{\mathbb{R}}$ に順序位相を入れると $\bar{\eta}$ は順序を保つ連続全射であり、 $\bar{\mathbb{R}}$ はコンパクト、 $[0,1]$ は Hausdorff だから連続全単射はコンパクト空間から Hausdorff 空間への写像として同相写像。(ii) 直接の代入。(iii) 値域 Filt([0,1], WdSub(C)) は α ∈ [0,1] の全体を添字とし、C_0, C_1 は忘却濾過の公理 (F2), (F3) で定義済み。B は各 α ∈ (0,1) で η を通じて CPS^{Z₂} の情報を Filt に写すが、α = 0, 1 の情報は忘却濾過自体に内在する。□
 
 (b) **射レベルの合成保存**: 固定された α ∈ (0,1) に対し、B は以下の意味で合成を保存する:
 
@@ -740,11 +738,11 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 
 > *証明.*
 >
-> (a) 反例の構成: 有限圏 $C$ に $\mathrm{Hom}(X, Y) = \{f, g\}$、$|f| = |g| = 0$、$E(f) = E(g) = 1/2$ とする。すると $B(f)$ と $B(g)$ は共に「$\alpha < 1/2$ で存在し $\alpha \geq 1/2$ で消滅」という同一の生存プロファイルを持つ。B は両者を区別できない。
+> (a) 反例の構成: 有限圏 $C$ に $\mathrm{Hom}(X, Y) = \{f, g\}$、 $|f| = |g| = 0$、 $E(f) = E(g) = 1/2$ とする。すると $B(f)$ と $B(g)$ は共に「 $\alpha < 1/2$ で存在し $\alpha \geq 1/2$ で消滅」という同一の生存プロファイルを持つ。B は両者を区別できない。
 >
 > (b) (Sep) の下では: $B(f) = B(g)$ ならば全ての $\alpha$ で $f \in \mathrm{Mor}(C_\alpha) \Leftrightarrow g \in \mathrm{Mor}(C_\alpha)$。これは $E(f) = E(g)$ を意味する。命題 6.7.4(ii) より $|f| = |g|$ も保存される。(Sep) より $f = g$。
 >
-> (c) $\tau: B(X) \to B(Y)$ を Filt 内の射（自然変換）とする。各 $\alpha$ に対し $\tau_\alpha: C_\alpha(X) \to C_\alpha(Y)$ は射の族。これが CPS^{Z₂} の射 $f: X \to Y$ で $B(f) = \tau$ を満たすものに持ち上がるためには、$\tau$ が単一の射 $f$ から全ての α-レベルで一貫して生じている必要がある。(Sat) は各レベルの射が CPS^{Z₂} 由来であることを保証し、α-レベル間の整合性は命題 6.7.4b から保証される。(Sat) が不成立の場合、Filt 内に CPS^{Z₂} の像にない「外来射」が存在し充満性は破れる。□
+> (c) $\tau: B(X) \to B(Y)$ を Filt 内の射（自然変換）とする。各 $\alpha$ に対し $\tau_\alpha: C_\alpha(X) \to C_\alpha(Y)$ は射の族。これが CPS^{Z₂} の射 $f: X \to Y$ で $B(f) = \tau$ を満たすものに持ち上がるためには、 $\tau$ が単一の射 $f$ から全ての α-レベルで一貫して生じている必要がある。(Sat) は各レベルの射が CPS^{Z₂} 由来であることを保証し、α-レベル間の整合性は命題 6.7.4b から保証される。(Sat) が不成立の場合、Filt 内に CPS^{Z₂} の像にない「外来射」が存在し充満性は破れる。□
 >
 > **系 6.7.7.** (Sep) ∧ (Sat) の下で B は忠実充満関手であり、B が本質的全射（値域の各対象が B の像と同型）ならば B は圏同値を定める。
 
@@ -799,13 +797,13 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 > p:[0,\pi]\to M
 > $$
 >
-> であって、$\theta$ をその単調座標とするものをいう。ここで使う正規化は、可能な限り既存本文へ還元する。Paper I §6.7.1 は Fisher 計量 $g^{(0)}$ を唯一の計量として固定し、α は計量ではなく接続側にのみ入るとした。したがって経路速度の規格化は**新しい力学**ではなく、固定された計量背景での座標ゲージの選択として扱える。さらに Paper I Appendix C.5 は Liouville 変換（測地座標変換）により変数係数を除去できること、そして canonical simplex 模型ではその測地長が $\pi$ に正規化されることを示した。これを受けて、本節では Paper I §5.9 のノルム表示
+> であって、 $\theta$ をその単調座標とするものをいう。ここで使う正規化は、可能な限り既存本文へ還元する。Paper I §6.7.1 は Fisher 計量 $g^{(0)}$ を唯一の計量として固定し、α は計量ではなく接続側にのみ入るとした。したがって経路速度の規格化は**新しい力学**ではなく、固定された計量背景での座標ゲージの選択として扱える。さらに Paper I Appendix C.5 は Liouville 変換（測地座標変換）により変数係数を除去できること、そして canonical simplex 模型ではその測地長が $\pi$ に正規化されることを示した。これを受けて、本節では Paper I §5.9 のノルム表示
 >
 > $$
 > \|F\|=\frac{\alpha_I}{2}\|d\Phi\|\cdot\|T\|_g\cdot|\sin\theta|
 > $$
 >
-> における prefactor $(\alpha_I/2)\|d\Phi\|\|T\|_g$ が、固定計量のもとで選んだ測地的パラメータに吸収されているものを**正規化された Euler path**と呼ぶ。Paper VIII 定理 6.5.1 の力学的面では $g_{\mathrm{eff}}$ は全対象に一様に作用する forgetting face と読まれているから、この正規化の下で経路に沿って変化する局所非整列密度は角度因子 $\sin\theta$ のみで与えられる。$\alpha_E:[0,\pi]\to[0,1]$ を Euler path 上の**累積忘却度**とし、本稿が route B の最小追加公理として受理するのは次の 1 文である:
+> における prefactor $(\alpha_I/2)\|d\Phi\|\|T\|_g$ が、固定計量のもとで選んだ測地的パラメータに吸収されているものを**正規化された Euler path**と呼ぶ。Paper VIII 定理 6.5.1 の力学的面では $g _{\mathrm{eff}}$ は全対象に一様に作用する forgetting face と読まれているから、この正規化の下で経路に沿って変化する局所非整列密度は角度因子 $\sin\theta$ のみで与えられる。 $\alpha_E:[0,\pi]\to[0,1]$ を Euler path 上の**累積忘却度**とし、本稿が route B の最小追加公理として受理するのは次の 1 文である:
 >
 > **(Route B_min)** 正規化 Euler path 上で、累積忘却度 $\alpha_E$ は局所非整列密度 $\rho_E$ の**正規化累積量**である。すなわち、任意の $0\le a\le b\le\pi$ に対し
 >
@@ -877,7 +875,7 @@ $$
 > \alpha_E(\theta)
 > $$
 >
-> が可換であり、$\alpha_E$ は `α_III → α_VIII` 架橋の**開区間上での経路実現**とみなせる。さらに端点では $\alpha_{\mathrm{III}}^{E}(\theta)$ は発散するが、
+> が可換であり、 $\alpha_E$ は `α_III → α_VIII` 架橋の**開区間上での経路実現**とみなせる。さらに端点では $\alpha_{\mathrm{III}}^{E}(\theta)$ は発散するが、
 >
 > $$
 > \lim_{\theta\to 0^+}\alpha_{\mathrm{III}}^{E}(\theta)=-\infty,
@@ -895,7 +893,7 @@ $$
 > E_p(\theta):=C_{\alpha_E(\theta)}
 > $$
 >
-> と定めることで得られる。$\alpha_E$ は $[0,\pi]$ 上で単調増加であり、(F4) より $\theta_1\le\theta_2 \Rightarrow C_{\alpha_E(\theta_2)}\subseteq C_{\alpha_E(\theta_1)}$ だから、$E_p$ は経路順序を忘却濾過の縮退列へ送る order-preserving functor になる。したがって Euler path の categorical content はスカラー $\alpha_E$ 単体ではなく、それが誘導する濾過列 $E_p$ にある。
+> と定めることで得られる。 $\alpha_E$ は $[0,\pi]$ 上で単調増加であり、(F4) より $\theta_1\le\theta_2 \Rightarrow C_{\alpha_E(\theta_2)}\subseteq C_{\alpha_E(\theta_1)}$ だから、 $E_p$ は経路順序を忘却濾過の縮退列へ送る order-preserving functor になる。したがって Euler path の categorical content はスカラー $\alpha_E$ 単体ではなく、それが誘導する濾過列 $E_p$ にある。
 
 **注記 6.7.14e (公理的地位の縮減).** 以上により、6.7.14a の内容は三層に分かれる。(i) **固定計量**は Paper I §6.7.1 の既存 SOURCE、(ii) **測地的再パラメータ化**と $\pi$ 正規化は Paper I Appendix C.5 の既存 SOURCE による prototype、(iii) **端点閉包**は命題 6.7.4c の既存 SOURCE である。したがって本節で genuinely 追加されるのは、局所非整列を累積忘却度 $\alpha_E$ へ積み上げる law と、その law を `α_III → α_VIII` の既存統一へ差し込む pathwise bridge の部分に限られる。ゆえに補題候補 6.7.14b は依然として定理ではなく**縮減された最小追加公理つきの補題候補**である。重要なのは、本稿の α-統一を修正することではない。α 系の統一は既に η と B で与えられている。ここで追加されるのは、その統一へ Paper I の局所位相角 $\theta$ を接続する pathwise bridge に限られる。**本系列では、`θ \to α_E \to α_VIII` の橋に関する定義面の正本を本節に置く。** 統一表ドラフト側は、この節の要約・解説・横断的可視化を担う従属面として扱う。
 
@@ -941,11 +939,11 @@ $\bar{S}_\alpha(X)$ は C 上の X の篩であり、C_α の射から C の合�
 >
 > $$J_\alpha(X) := \{T \text{ sieve on } X \mid \exists\beta \leq \alpha:\; \bar{S}_\beta(X) \subseteq T\}$$
 >
-> と定義する。すなわち、忘却パラメータ β ≤ α で生成される篩 $\bar{S}_\beta(X)$ を含む全ての篩を被覆とする。この定義は上方閉（飽和）条件を内蔵する: $T \in J_\alpha(X)$ かつ $T \subseteq T'$（篩）ならば $T' \in J_\alpha(X)$ が直ちに従う。
+> と定義する。すなわち、忘却パラメータ β ≤ α で生成される篩 $\bar{S}_\beta(X)$ を含む全ての篩を被覆とする。この定義は上方閉（飽和）条件を内蔵する: $T \in J _\alpha(X)$ かつ $T \subseteq T'$（篩）ならば $T' \in J _\alpha(X)$ が直ちに従う。
 
-> **監査 6.8.6 (素朴な C-拡大構成の退化).** 上の $\bar{S}_\alpha(X)$ を用いると、任意の α と X について $\bar{S}_\alpha(X)=t_X$ となる。したがって定義 6.8.5 の $J_\alpha(X)$ は全 α で最大篩のみを被覆とする自明な位相へ退化し、非自明な α 依存 Grothendieck 位相は得られない。
+> **監査 6.8.6 (素朴な C-拡大構成の退化).** 上の $\bar{S}_\alpha(X)$ を用いると、任意の α と X について $\bar{S} _\alpha(X)=t_X$ となる。したがって定義 6.8.5 の $J _\alpha(X)$ は全 α で最大篩のみを被覆とする自明な位相へ退化し、非自明な α 依存 Grothendieck 位相は得られない。
 
-*証明.* C_α は広部分圏であるから、任意の対象 X について $id_X \in Mor(C_\alpha)$ であり、したがって $id_X \in S_\alpha(X)$。任意の C の射 h: Z → X に対し、$h = id_X \circ h$ と書ける。定義 6.8.4 の C-拡大では $f=id_X \in S_\alpha(X)$ と $g=h \in Mor(C)$ を許すので、全ての h: Z → X が $\bar{S}_\alpha(X)$ に含まれる。よって $\bar{S}_\alpha(X)=t_X$。このとき $J_\alpha(X)=\{T \mid t_X \subseteq T\}=\{t_X\}$ であり、α に依存しない。□
+*証明.* C_α は広部分圏であるから、任意の対象 X について $id_X \in Mor(C_\alpha)$ であり、したがって $id_X \in S_\alpha(X)$。任意の C の射 h: Z → X に対し、 $h = id_X \circ h$ と書ける。定義 6.8.4 の C-拡大では $f=id_X \in S_\alpha(X)$ と $g=h \in Mor(C)$ を許すので、全ての h: Z → X が $\bar{S}_\alpha(X)$ に含まれる。よって $\bar{S} _\alpha(X)=t_X$。このとき $J _\alpha(X)=\{T \mid t_X \subseteq T\}=\{t_X\}$ であり、α に依存しない。□
 
 **帰結.** 現行の素朴構成は Grothendieck 位相としては閉じるが、得られるのは常に自明位相である。したがって OP-VIII-1 の非自明な site-level realization は、次のいずれかを満たす別構成を要する:
 
@@ -986,9 +984,9 @@ $\bar{S}_\alpha(X)$ は C 上の X の篩であり、C_α の射から C の合�
 ### 6.8.10 Inoué Sh(S¹) の具体的計算 — 非退化候補の例
 
 §6.4 Prop. 6.4.1 と §6.8.7 注記が要請した「Inoué の $\mathrm{Sh}(S^1)$ の構成を $J_\alpha^{nd}$-層として再解釈する具体的計算」を、本節で陽に与える。
-監査 6.8.6 が検出した素朴な $C$-拡大の退化に対し、$\mathrm{Sh}(S^1)$ は非退化な site-level realization の具体例として機能する。
+監査 6.8.6 が検出した素朴な $C$-拡大の退化に対し、 $\mathrm{Sh}(S^1)$ は非退化な site-level realization の具体例として機能する。
 
-**設定.** $S^1$ を円周、$p: \mathbb{R} \to S^1$ を被覆写像 $p(t) = e^{2\pi i t}$ とする。$\mathbb{R}$ の $S^1$ 上の局所切断の層 $E \in \mathrm{Sh}(S^1)$ を次の関手で定義する:
+**設定.** $S^1$ を円周、 $p: \mathbb{R} \to S^1$ を被覆写像 $p(t) = e^{2\pi i t}$ とする。 $\mathbb{R}$ の $S^1$ 上の局所切断の層 $E \in \mathrm{Sh}(S^1)$ を次の関手で定義する:
 
 $$E(U) = \{s: U \to \mathbb{R} \mid p \circ s = \mathrm{id}_U\} \quad (U \subseteq S^1 \text{ 開集合})$$
 
@@ -997,7 +995,7 @@ $$E(U) = \{s: U \to \mathbb{R} \mid p \circ s = \mathrm{id}_U\} \quad (U \subset
 したがって $\mathrm{Sh}(S^1)$ の内部論理で $\exists x.\; x \in E$ が成立する。
 
 **大域的不在** $(\Gamma(E) = \varnothing)$. $E(S^1) = \Gamma(E) = \mathrm{Hom}(1, E) = \varnothing$。
-連続写像 $s: S^1 \to \mathbb{R}$ で $p \circ s = \mathrm{id}_{S^1}$ を満たすものが存在すれば、基本群に $p_* \circ s_* = \mathrm{id}_{\pi_1(S^1)}$ が生じる。
+連続写像 $s: S^1 \to \mathbb{R}$ で $p \circ s = \mathrm{id}_{S^1}$ を満たすものが存在すれば、基本群に $p _* \circ s _* = \mathrm{id} _{\pi_1(S^1)}$ が生じる。
 しかし $\pi_1(S^1) = \mathbb{Z}$ かつ $\pi_1(\mathbb{R}) = 0$ であるため、この等式は成立しない。
 
 **CPS0' の cell 階層実現** (Th. 4.2.1 と §6.4 の 4 概念対応表に基づく):
@@ -1025,11 +1023,11 @@ $J_{S^1}$ の被覆篩は、忘却パラメータの離散化を与える:
 
 - $U = S^1$ (全体):
   $\alpha = 0$ に対応する。
-  $\Gamma(E) = \varnothing$ であるため、$\alpha = 0$ でも大域同定は不可能であり、非自明な忘却構造が残る
+  $\Gamma(E) = \varnothing$ であるため、 $\alpha = 0$ でも大域同定は不可能であり、非自明な忘却構造が残る
 
 - $U \subsetneq S^1$ (局所):
   $0 < \alpha < 1$ に対応する。
-  $E(U) \neq \varnothing$ だが、$U \to S^1$ への拡張で切断の内容が失われる
+  $E(U) \neq \varnothing$ だが、 $U \to S^1$ への拡張で切断の内容が失われる
 
 Grothendieck コサイクル条件の非自明性が、α-忘却濾過の単調性公理 (F4) に対応する。
 
@@ -1039,7 +1037,7 @@ Grothendieck コサイクル条件の非自明性が、α-忘却濾過の単調�
 本節は §6.9 OP-VIII-1a「非退化な生成族・基底圏・被覆条件の再定式化」の方向に対し、具体的な非退化候補を 1 件供給する。
 
 **§6.4 Prop. 6.4.1 と §6.8.7 注記の橋渡し.** Prop. 6.4.1 が抽象的に述べた Inoué-CPS0' 対応は、本節の具体的計算により Th. 6.2.3 (ii)「部分的同定」の具体例として実体化される。
-局所的には同定可能 ($E(U) \neq \varnothing$) だが大域的には同定不可能 ($\Gamma(E) = \varnothing$) という構造が、§6.8.7 注記で予告された「$\mathrm{Sh}(S^1)$ の構成を $J_\alpha^{nd}$-層の性質として再解釈」の最小実現を与える。
+局所的には同定可能 ($E(U) \neq \varnothing$) だが大域的には同定不可能 ($\Gamma(E) = \varnothing$) という構造が、§6.8.7 注記で予告された「 $\mathrm{Sh}(S^1)$ の構成を $J_\alpha^{nd}$-層の性質として再解釈」の最小実現を与える。
 この基準点は、OP-VIII-4 の四条件を同時に見るための最小検査例になる。
 この例は Target 6.8.9 の降鎖列そのものを閉じる定理ではなく、非退化な $J_\alpha^{nd}$ を設計するための基準点である。
 
@@ -1085,9 +1083,9 @@ $$M_{ij}(\alpha) := |\mathrm{Hom}_{C_\alpha}(X_i, X_j)|$$
 
 で定義し、**全射数** $m(\alpha) := \sum_{i,j} M_{ij}(\alpha)$ とする。
 
-**補題 6.10.1 (射数の成分単調性).** (F4) より、$\alpha_1 \leq \alpha_2$ ならば各 $(i,j)$ に対して $M_{ij}(\alpha_2) \leq M_{ij}(\alpha_1)$。したがって $m(\alpha_2) \leq m(\alpha_1)$。
+**補題 6.10.1 (射数の成分単調性).** (F4) より、 $\alpha_1 \leq \alpha_2$ ならば各 $(i,j)$ に対して $M_{ij}(\alpha_2) \leq M_{ij}(\alpha_1)$。したがって $m(\alpha_2) \leq m(\alpha_1)$。
 
-*証明.* $\mathrm{Mor}(C_{\alpha_2}) \subseteq \mathrm{Mor}(C_{\alpha_1})$ を有限対象集合間の射に制限しても包含は保存される。$\square$
+*証明.* $\mathrm{Mor}(C_{\alpha_2}) \subseteq \mathrm{Mor}(C_{\alpha_1})$ を有限対象集合間の射に制限しても包含は保存される。 $\square$
 
 **定義 6.10.2 (圏論的忘却エントロピー).** α-忘却濾過 {C_α} の忘却エントロピーを
 
@@ -1097,9 +1095,9 @@ $$S_{\mathrm{cat}}(\alpha) := \log m(0) - \log m(\alpha) = \log \frac{|\mathrm{M
 
 **定理 6.10.3 (忘却の第二法則).** $\alpha_1 \leq \alpha_2 \implies S_{\mathrm{cat}}(\alpha_1) \leq S_{\mathrm{cat}}(\alpha_2)$。すなわち、忘却が進む（α が増大する）ほどエントロピーは単調に増大する。
 
-*証明.* 補題 6.10.1 より $m(\alpha_2) \leq m(\alpha_1)$。$\log$ の単調性から $S_{\mathrm{cat}}(\alpha_2) = \log m(0) - \log m(\alpha_2) \geq \log m(0) - \log m(\alpha_1) = S_{\mathrm{cat}}(\alpha_1)$。$\square$
+*証明.* 補題 6.10.1 より $m(\alpha_2) \leq m(\alpha_1)$。 $\log$ の単調性から $S_{\mathrm{cat}}(\alpha_2) = \log m(0) - \log m(\alpha_2) \geq \log m(0) - \log m(\alpha_1) = S_{\mathrm{cat}}(\alpha_1)$。 $\square$
 
-**境界条件.** (F2) より $S_{\mathrm{cat}}(0) = 0$（完全圏 = エントロピー零）。(F3) より $S_{\mathrm{cat}}(1) = \log m(0) - \log n$（恒等射のみ残存 = 最大忘却）。$S_{\mathrm{cat}}(1)$ は圏 C の**情報容量** $\log(m(0)/n)$ を測る。
+**境界条件.** (F2) より $S_{\mathrm{cat}}(0) = 0$（完全圏 = エントロピー零）。(F3) より $S_{\mathrm{cat}}(1) = \log m(0) - \log n$（恒等射のみ残存 = 最大忘却）。 $S_{\mathrm{cat}}(1)$ は圏 C の**情報容量** $\log(m(0)/n)$ を測る。
 
 **系 6.10.4 (Schur-凸関数の単調性).** 射計数ベクトル $\mathbf{v}(\alpha) := (M_{ij}(\alpha))_{i,j} \in \mathbb{N}^{n^2}$ に対し、(F4) は $\mathbf{v}(\alpha_2) \leq \mathbf{v}(\alpha_1)$ を成分ごとに保証する（弱超優越 $\mathbf{v}(\alpha_2) \prec_w \mathbf{v}(\alpha_1)$）。したがって、正規化ベクトル $\mathbf{p}(\alpha) := \mathbf{v}(\alpha)/m(\alpha)$ に対し、任意の Schur-凹関数 $\phi$（Shannon エントロピー、Rényi エントロピー $H_q$ ($q > 0$) 等）は
 
@@ -1109,9 +1107,9 @@ $$\phi(\mathbf{p}(\alpha_2)) \geq \phi(\mathbf{p}(\alpha_1))$$
 
 $$G(\mathbf{p}(\alpha_2)) \leq G(\mathbf{p}(\alpha_1))$$
 
-Paper I 定理 5.6.1 の Gini 不等式 $\Xi_{\mathrm{impl}} \leq \Xi_{\mathrm{theory}}$ は本系の特殊例（$\alpha = 0$ と $\alpha > 0$ の比較）として回収される。
+Paper I 定理 5.6.1 の Gini 不等式 $\Xi_{\mathrm{impl}} \leq \Xi_{\mathrm{theory}}$ は本系の特殊例（ $\alpha = 0$ と $\alpha > 0$ の比較）として回収される。
 
-*証明の注意.* 正規化後の優越関係は、成分単調性と全射数単調性を組み合わせた議論による。$\sum v_i(\alpha_2) = m(\alpha_2) \leq m(\alpha_1) = \sum v_i(\alpha_1)$ かつ各成分 $v_i(\alpha_2) \leq v_i(\alpha_1)$ であるから、正規化 $\mathbf{p}(\alpha) = \mathbf{v}(\alpha)/m(\alpha)$ に対しては Marshall & Olkin [MO, §5.A] の優越化定理を適用する。$\square$
+*証明の注意.* 正規化後の優越関係は、成分単調性と全射数単調性を組み合わせた議論による。 $\sum v_i(\alpha_2) = m(\alpha_2) \leq m(\alpha_1) = \sum v_i(\alpha_1)$ かつ各成分 $v_i(\alpha_2) \leq v_i(\alpha_1)$ であるから、正規化 $\mathbf{p}(\alpha) = \mathbf{v}(\alpha)/m(\alpha)$ に対しては Marshall & Olkin [MO, §5.A] の優越化定理を適用する。 $\square$
 
 **備考 6.10.5 (三つの第二法則 — うち弁別力版は条件付き予想).** 忘却の第二法則には現在3つの表現がある (代数的版・幾何的版は **定理**、弁別力版は **条件付き予想として育成中**):
 
@@ -1127,7 +1125,7 @@ Paper I 定理 5.6.1 の Gini 不等式 $\Xi_{\mathrm{impl}} \leq \Xi_{\mathrm{t
 
 代数的版と幾何的版は同一の原理——**忘却は不可逆である**——の異なる側面 (計数的・測度論的) を担う。弁別力版は意味的側面の追加軸候補だが、A1-A3 が独立に閉じるまで定理水準に昇格しない。
 
-**備考 6.10.6 (Markov 圏エントロピーへの拡張).** Perrone [P1] は Markov 圏上のエントロピーを確定的射（コピー・削除を保存する射）からの divergence として定義し、データ処理不等式 (DPI) が Markov 関手の下で成立することを示した。Paper II により CPS($\alpha > 0$) は Markov 圏であるから、忘却関手 $U_{\alpha_1 \to \alpha_2}: C_{\alpha_1} \to C_{\alpha_2}$（$\alpha_1 \leq \alpha_2$）が Markov 関手であれば Perrone の DPI が (F4) の精密化——Shannon/Rényi/Gini-Simpson エントロピーの単調性——を与える。この構成は Paper IX で詳述する。
+**備考 6.10.6 (Markov 圏エントロピーへの拡張).** Perrone [P1] は Markov 圏上のエントロピーを確定的射（コピー・削除を保存する射）からの divergence として定義し、データ処理不等式 (DPI) が Markov 関手の下で成立することを示した。Paper II により CPS($\alpha > 0$) は Markov 圏であるから、忘却関手 $U_{\alpha_1 \to \alpha_2}: C_{\alpha_1} \to C_{\alpha_2}$（ $\alpha_1 \leq \alpha_2$）が Markov 関手であれば Perrone の DPI が (F4) の精密化——Shannon/Rényi/Gini-Simpson エントロピーの単調性——を与える。この構成は Paper IX で詳述する。
 
 [P1] Perrone, P. "Markov Categories and Entropy." *IEEE Trans. Inform. Theory* 70 (2024), 1677–1719. arXiv:2212.11719.
 
@@ -1233,7 +1231,7 @@ Euler 読解に限っては、本稿は骨格完了の動的相/静的相をま�
 
 relative THAT/WHAT の見方を採ると、創発は曖昧な「余剰」ではなく、**下位 WHAT が上位 THAT として独立化する相転移**として読める。
 
-1-skeleton（2射の世界）では、たとえば独立な生成射 $f, g$ があっても、合成 $g \circ f$ はまだ**関係として生じているだけ**であり、独立な検証経路を持たない。言い換えれば、ここでは下位 WHAT がまだ WHAT のまま漂っている。ところが第三の独立射 $h$ が現れ、$g \circ f = h$ を外部からも検証できる 2-simplex ができると、状況は変わる。面ができた瞬間、先ほどまで「ただの関係」だったものが、**一つの安定した対象**として扱えるようになる。
+1-skeleton（2射の世界）では、たとえば独立な生成射 $f, g$ があっても、合成 $g \circ f$ はまだ**関係として生じているだけ**であり、独立な検証経路を持たない。言い換えれば、ここでは下位 WHAT がまだ WHAT のまま漂っている。ところが第三の独立射 $h$ が現れ、 $g \circ f = h$ を外部からも検証できる 2-simplex ができると、状況は変わる。面ができた瞬間、先ほどまで「ただの関係」だったものが、**一つの安定した対象**として扱えるようになる。
 
 これが Face Lemma の読みである。安定した概念には face が要る。face がない限り、その関係は生成していても固定されない。したがって、
 

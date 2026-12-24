@@ -31,11 +31,11 @@ Paper XIV — v0.2 (2026-05-05) — 忘却論 (Force is Oblivion) シリーズ
 
 1. **carry defect は忘却曲率の有限・離散 obstruction model である** — automath の carry defect $\delta(x,y) = \Phi_{\mathrm{fold}}(x \oplus y) - \Phi_{\mathrm{fold}}(x) \oplus \Phi_{\mathrm{fold}}(y)$ は、忘却論の合成ドリフト $\delta = G(f \circ g) - G(f) \circ G(g)$ の有限・離散側に現れる nonsplit witness である。Lean 4 で閉じているのは projection / restriction に沿った discrete defect cocycle の層までであり、連続側の composition drift と defect 2-cell の同一視は Paper I §9.5 の Open C に残る
 
-2. **Walsh-Stokes 側は cubical cochain level の discrete Stokes target を与える** — automath の `walshFlux` と `deltaSet` は忘却場の Leibniz 規則 $d(\Phi T) = d\Phi \wedge T + \Phi \cdot dT$ に向かう離散外微分対応を与える。ここで閉じるのは、$\Delta^n$ と `Man_No11` を足場にした cubical / multilinear / boundary-face observable 上の chain-map surface である。$\mathbf{Man}$ 全体への拡張は open である
+2. **Walsh-Stokes 側は cubical cochain level の discrete Stokes target を与える** — automath の `walshFlux` と `deltaSet` は忘却場の Leibniz 規則 $d(\Phi T) = d\Phi \wedge T + \Phi \cdot dT$ に向かう離散外微分対応を与える。ここで閉じるのは、 $\Delta^n$ と `Man_No11` を足場にした cubical / multilinear / boundary-face observable 上の chain-map surface である。 $\mathbf{Man}$ 全体への拡張は open である
 
 3. **OP-I-2 の離散鎖は Lean 4 で強く支持される** — no-consecutive-1s 制約が消えると carry defect は消え、fold は厳密な環準同型へ戻る。だが連続側では $\delta = 0 \Rightarrow \mathrm{Hom}_\Phi \in \{0,1\}$ は既存公理だけでは出ない。ここには追加公理 `ZeroForgetCollapse` と、離散から連続へのリフトが残る
 
-4. **黄金比 $\varphi$ は忘却論の内部に存在する** — ただし本稿で proof spine として先に固定するのは Route D である。Pauli 排他律 ($e_x \wedge e_x = 0$) が公理の加法的成長を強制し、$|A(n)| = |A(n-1)| + |A(n-2)|$ (Fibonacci 再帰) を生む。ここで直接に押すのは tower 全体の具体列ではなく、seed 非依存の漸近主張 `growth rate = \varphi` である。Route A はその離散証人、Route C は容量版の系、Route B は Kalon 読みである。$\varphi$ は忘却の文法の成長率である
+4. **黄金比 $\varphi$ は忘却論の内部に存在する** — ただし本稿で proof spine として先に固定するのは Route D である。Pauli 排他律 ($e_x \wedge e_x = 0$) が公理の加法的成長を強制し、 $|A(n)| = |A(n-1)| + |A(n-2)|$ (Fibonacci 再帰) を生む。ここで直接に押すのは tower 全体の具体列ではなく、seed 非依存の漸近主張 `growth rate = \varphi` である。Route A はその離散証人、Route C は容量版の系、Route B は Kalon 読みである。 $\varphi$ は忘却の文法の成長率である
 
 これらの主張を、以降の節で順に示す。
 
@@ -59,13 +59,13 @@ Paper XIV — v0.2 (2026-05-05) — 忘却論 (Force is Oblivion) シリーズ
 
 全状態空間 $\{0,1\}^m$ は $2^m$ 個である。
 
-だが、解像度をまたいで安定な語、すなわち連続する 1 を含まない語は、$F_{m+2}$ 個しかない。$F_n$ は Fibonacci 数である。
+だが、解像度をまたいで安定な語、すなわち連続する 1 を含まない語は、 $F_{m+2}$ 個しかない。 $F_n$ は Fibonacci 数である。
 
 この制約は選ばれたのでない。解像度間整合性が強制する。
 
-安定語空間 $X_m$ 上で、fold 演算子 $\Phi_{\mathrm{fold}}: X_{m+1} \to X_m$ を定める。末尾 bit を切り捨てる。$\Phi_{\mathrm{fold}}$ は情報を捨てる。忘却する。
+安定語空間 $X_m$ 上で、fold 演算子 $\Phi_{\mathrm{fold}}: X_{m+1} \to X_m$ を定める。末尾 bit を切り捨てる。 $\Phi_{\mathrm{fold}}$ は情報を捨てる。忘却する。
 
-$X_m$ には Zeckendorf 表現による自然な加算 $\oplus$ がある。$X_m \cong \mathbb{Z}/F_{m+2}\mathbb{Z}$ である。安定語空間は Fibonacci 数を法とする商環である。$F_{m+2}$ が素数なら ($F_3 = 2, F_5 = 5, F_7 = 13, F_{13} = 233, \ldots$)、有限体になる。
+$X_m$ には Zeckendorf 表現による自然な加算 $\oplus$ がある。 $X_m \cong \mathbb{Z}/F_{m+2}\mathbb{Z}$ である。安定語空間は Fibonacci 数を法とする商環である。 $F_{m+2}$ が素数なら ($F_3 = 2, F_5 = 5, F_7 = 13, F_{13} = 233, \ldots$)、有限体になる。
 
 ここで問うべきは一つである。fold と加算は可換か。
 
@@ -79,10 +79,10 @@ automath は次の定理を Lean 4 で証明する (`restrict_stableAdd_carry_de
 
 $$\Phi_{\mathrm{fold}}(x \oplus y) = \Phi_{\mathrm{fold}}(x) \oplus \Phi_{\mathrm{fold}}(y) \oplus \kappa \cdot e_m$$
 
-- $\kappa \in \{0, 1\}$ — **キャリー指標 (carry indicator)**。$x$ と $y$ の安定値の和が Fibonacci 数 $F_{m+3}$ に達するか超えるとき $\kappa = 1$ である。それ以外では $\kappa = 0$ である
+- $\kappa \in \{0, 1\}$ — **キャリー指標 (carry indicator)**。 $x$ と $y$ の安定値の和が Fibonacci 数 $F_{m+3}$ に達するか超えるとき $\kappa = 1$ である。それ以外では $\kappa = 0$ である
 - $e_m$ — **キャリー要素 (carry element)**。その安定値は $F_m$ である。Lean 4 で $m = 5, \ldots, 13$ が検証済みである
 
-直感的に言えば: 先に足してから射影すると、先に射影してから足す場合と比べて、$\kappa \cdot e_m$ という「余り」が残る。この余りが carry defect である。情報が完全保存される世界、すなわち制約のない世界では、carry は生じない。
+直感的に言えば: 先に足してから射影すると、先に射影してから足す場合と比べて、 $\kappa \cdot e_m$ という「余り」が残る。この余りが carry defect である。情報が完全保存される世界、すなわち制約のない世界では、carry は生じない。
 
 ### 2.3 忘却論の世界 — 統計多様体上の忘却場
 
@@ -94,7 +94,7 @@ $$\Phi(\theta) = D_{\text{KL}}(p_\theta \| q)$$
 - $p_\theta$ — パラメータ $\theta$ が定める確率分布
 - $q$ — 基準分布
 
-Chebyshev 1-形式 $T_i = g^{jk}C_{ijk}$ は、$\alpha$-接続が Levi-Civita 接続から最もずれる方向を指定する。忘却場の勾配 $d\Phi$ がこの方向と揃わないとき、すなわち $d\Phi \wedge T \neq 0$ のとき、忘却曲率が生じる。
+Chebyshev 1-形式 $T_i = g^{jk}C_{ijk}$ は、 $\alpha$-接続が Levi-Civita 接続から最もずれる方向を指定する。忘却場の勾配 $d\Phi$ がこの方向と揃わないとき、すなわち $d\Phi \wedge T \neq 0$ のとき、忘却曲率が生じる。
 
 **方向性定理** (Paper I, Th.5.1):
 
@@ -114,13 +114,13 @@ $$F_{ij} \neq 0 \iff d(\Phi T) \neq 0$$
 | 合成 | 安定語加算 $\oplus$ | 射の合成 $f \circ g$ |
 | **defect** | $\delta(x,y) = \kappa \cdot e_m$ [Lean 証明済み] | $\delta = G(f \circ g) - G(f) \circ G(g)$ [OP-I-2 予想] |
 | **曲率条件** | $\kappa \neq 0$ | $d(\Phi T) \neq 0$ |
-| ゼロ忘却 | No11 制約が消滅 → $\delta = 0$ → 環準同型 [Lean] | $\Phi = 0 \Rightarrow \ker(G)=\{0\} \Rightarrow \delta = 0$ は押せるが、$\delta = 0 \Rightarrow \mathrm{Hom}_\Phi \in \{0,1\}$ には `ZeroForgetCollapse` が必要 [Open] |
+| ゼロ忘却 | No11 制約が消滅 → $\delta = 0$ → 環準同型 [Lean] | $\Phi = 0 \Rightarrow \ker(G)=\{0\} \Rightarrow \delta = 0$ は押せるが、 $\delta = 0 \Rightarrow \mathrm{Hom}_\Phi \in \{0,1\}$ には `ZeroForgetCollapse` が必要 [Open] |
 
 構造は同一である。射影は合成を壊す。壊れ方の尺度が defect であり、曲率であり、力である。
 
 ここでいう不均一と曲率は、別々の対象を比喩的に対応させたものではない。状態の差が、比較の向きや合成の順序に依存して残るとき、その同じ差分構造を、状態の記述では不均一と呼び、幾何学の記述では曲率と呼ぶ。
 
-Paper I では、この同一性は $F_{ij} = (\alpha/2)[d(\Phi T)]_{ij}$ として書かれる。すなわち、$d(\Phi T)$ は忘却の方向的不均一であり、同時に、それが曲率テンソル $F_{ij}$ として測られる。
+Paper I では、この同一性は $F_{ij} = (\alpha/2)[d(\Phi T)]_{ij}$ として書かれる。すなわち、 $d(\Phi T)$ は忘却の方向的不均一であり、同時に、それが曲率テンソル $F _{ij}$ として測られる。
 
 したがって、不均一が曲率に似ているのではない。不均一が、幾何学的に書かれたものが曲率である。
 
@@ -136,7 +136,7 @@ Paper I では、この同一性は $F_{ij} = (\alpha/2)[d(\Phi T)]_{ij}$ とし
 
 $$\text{perfect crystal} \leftrightarrow \kappa = 0, \quad \text{dislocation} \leftrightarrow \kappa = 1$$
 
-これは比喩ではない。Paper VI が示した通り、忘却関手 $G$ の結晶化随伴 $F \dashv G$ において、$\text{Fix}(G \circ F)$ は Kalon である。固定点からのずれが曲率を生む。carry element $e_m$ は、離散結晶における転位の量的表現である。
+これは比喩ではない。Paper VI が示した通り、忘却関手 $G$ の結晶化随伴 $F \dashv G$ において、 $\text{Fix}(G \circ F)$ は Kalon である。固定点からのずれが曲率を生む。carry element $e_m$ は、離散結晶における転位の量的表現である。
 
 ### 3.2 地図学 — Mercator 歪みは carry である
 
@@ -213,17 +213,17 @@ Walsh 基底は位置 $w$ に依存しない。ゆえに離散 Chebyshev torsion
 
 ### 4.4 離散化 bridge の三層分解 — strict / chain-map / Open C
 
-上の対応は、単一の「$D: \mathbf{Man}\to\mathbf{Hyp}$ は関手か」という問いでは粗すぎる。2026-04 の再定式化では、問題は strict 1-functor 部分、chain-map 部分、lax monoidal coherence の defect 2-cell 同定に分かれる [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/関手の合成保存問題_再定式化.md L8]。
+上の対応は、単一の「 $D: \mathbf{Man}\to\mathbf{Hyp}$ は関手か」という問いでは粗すぎる。2026-04 の再定式化では、問題は strict 1-functor 部分、chain-map 部分、lax monoidal coherence の defect 2-cell 同定に分かれる [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/関手の合成保存問題_再定式化.md L8]。
 
 > **構造的対応** (schema $D$). $D$ は、統計多様体の幾何をハイパーキューブ側へ対応づける局所的な構造対応である。少なくとも $D(M)=\{0,1\}^n$, $D(\Phi)=f$, $D(T)=A\subseteq\mathrm{Fin}(n)$, $D(d)=\mathrm{deltaSet}$, $D(\wedge)=\mathrm{carry\ defect}$ という対応を持つ [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/形式化仕様書.md L27]。
 
-1. **定理 (Theorem A: strict 1-functor 部分)**. `CubeExp_proj`、すなわち product Bernoulli family $M_I=(\Delta^1)^I$ と座標忘却 $\pi_{J\subseteq I}$ からなる部分圏では、$D_{\mathrm{proj}}(\pi_{J\subseteq I})=\mathrm{restrict}_{J\subseteq I}$ と置くことで ordinary composition の strict functoriality が成り立つ [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/関手の合成保存問題_再定式化.md L120]。Lean 側の witness は `restrict_functorial` である [Lean: restrict_functorial in Omega/Folding/Defect.lean]。旧稿の「$D$ が厳密に関手なのは `Man_No11` に限定したときである」という観察は、ここでは「Theorem A は `CubeExp_proj` 上で成立し、`Man_No11` はその strictness を保持する実装包絡である」と読む [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L394]。
+1. **定理 (Theorem A: strict 1-functor 部分)**. `CubeExp_proj`、すなわち product Bernoulli family $M_I=(\Delta^1)^I$ と座標忘却 $\pi_{J\subseteq I}$ からなる部分圏では、 $D_{\mathrm{proj}}(\pi_{J\subseteq I})=\mathrm{restrict}_{J\subseteq I}$ と置くことで ordinary composition の strict functoriality が成り立つ [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/関手の合成保存問題_再定式化.md L120]。Lean 側の witness は `restrict_functorial` である [Lean: restrict_functorial in Omega/Folding/Defect.lean]。旧稿の「 $D$ が厳密に関手なのは `Man_No11` に限定したときである」という観察は、ここでは「Theorem A は `CubeExp_proj` 上で成立し、`Man_No11` はその strictness を保持する実装包絡である」と読む [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L394]。
 
 2. **定理 (Theorem B: chain-map 部分)**. 観測量を multilinear observable / cubical cochain に制限すると、`deltaSet` は混合偏微分の cell 積分に一致する。したがって $d\mapsto\mathrm{deltaSet}$ と $\int\mapsto\mathrm{walshFlux}$ は、単なる類推ではなく cubical cochain のレベルで実定理に落ちる [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/関手の合成保存問題_再定式化.md L180]。この層が閉じるのは、一般の滑らかな関数全体ではなく、cubical / multilinear / boundary-face 版に限られる [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/関手の合成保存問題_再定式化.md L245]。
 
 3. **予想 (Open C: lax monoidal coherence の defect 2-cell 同定)**. 残る核心は、ordinary functoriality ではなく、加法・合成・composition drift まで含めた monoidal coherence である。automath 側では `restrict_stableAdd_carry_defect` と `globalDefect_compose` が defect 2-cell を担い、bridge の型は strict functor だけでなく lax monoidal functor / pseudofunctor として読む必要がある [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/関手の合成保存問題_再定式化.md L255] [Lean: globalDefect_compose in Omega/Folding/Defect.lean] [Lean: restrict_stableAdd_carry_defect in Omega/Folding/CarryDefect.lean]。bridge essay も、忘却関手を lax functor として読み、laxity/compositor が carry defect と忘却曲率の対応点であると明記している [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/曲率は忘却の繰り上がりである_草稿.md L99]。
 
-したがって、本稿の主張は「$\mathbf{Man}$ 全域で離散化関手が完成した」ではない。正確には、strict 1-functor 部分と chain-map 部分は閉じ、残る未解決核が defect 2-cell の連続側同定へ縮約された、である。**合成保存**: ordinary composition としての合成保存は Theorem A の範囲で閉じ、monoidal coherence としての合成保存は Open C に残る。完全な open は §5.3 で Open C として整理する。
+したがって、本稿の主張は「 $\mathbf{Man}$ 全域で離散化関手が完成した」ではない。正確には、strict 1-functor 部分と chain-map 部分は閉じ、残る未解決核が defect 2-cell の連続側同定へ縮約された、である。**合成保存**: ordinary composition としての合成保存は Theorem A の範囲で閉じ、monoidal coherence としての合成保存は Open C に残る。完全な open は §5.3 で Open C として整理する。
 
 ここで q=5 anomaly や `e_2(A_5)=11` の donor は、C1 を補強する**supporting evidence**ではあっても、Theorem A/B/Open C の proof spine ではない。本稿の spine は projection functoriality / cubical chain map / defect 2-cell open の三層で立て、q=5 donor は数値的補助証拠として外周に留める。
 
@@ -235,7 +235,7 @@ Walsh 基底は位置 $w$ に依存しない。ゆえに離散 Chebyshev torsion
 
 Paper I §9.5 は次の景色を提示した。
 
-> **圏論 = $\Phi \to 0$ 極限** — 方向性定理より $F_{ij} = (\alpha/2)[d(\Phi T)]_{ij}$ である。ゆえに $\Phi \to 0$ 極限では忘却曲率は消える。合成ドリフト $\delta = G(f \circ g) - G(f) \circ G(g)$ もゼロへ行く。$\ker(G) = \{0\}$ となる。Hom 空間は $[0,1]$ から $\{0,1\}$ へ退化する。これは標準圏の公理に他ならない。
+> **圏論 = $\Phi \to 0$ 極限** — 方向性定理より $F_{ij} = (\alpha/2)[d(\Phi T)]_{ij}$ である。ゆえに $\Phi \to 0$ 極限では忘却曲率は消える。合成ドリフト $\delta = G(f \circ g) - G(f) \circ G(g)$ もゼロへ行く。 $\ker(G) = \{0\}$ となる。Hom 空間は $[0,1]$ から $\{0,1\}$ へ退化する。これは標準圏の公理に他ならない。
 
 直感は正しい方向を向いている。だが 2026-04-14 の形式化検証は、ここに二つの切断面があることを示した。
 
@@ -265,7 +265,7 @@ Euclid 幾何と Riemann 幾何の比喩はまだ生きている。壊れたの�
 
 automath の世界では、no-consecutive-1s 制約が laxity の源である。制約があると carry defect が立ち上がる。制約を外すと carry defect は消える。fold は strict に戻る。
 
-no-consecutive-1s 制約が消えると、全ての語が安定になる。$X_m = \{0,1\}^m$ となる。fold $\Phi_{\mathrm{fold}}$ は単なる bit 切り捨てになり、加算 $\oplus$ は通常の mod 加算へ戻る。このとき carry defect を生む Fibonacci 閾値は拘束力を失う。
+no-consecutive-1s 制約が消えると、全ての語が安定になる。 $X_m = \{0,1\}^m$ となる。fold $\Phi_{\mathrm{fold}}$ は単なる bit 切り捨てになり、加算 $\oplus$ は通常の mod 加算へ戻る。このとき carry defect を生む Fibonacci 閾値は拘束力を失う。
 
 $$\kappa = 0 \quad \text{for all } x,y$$
 
@@ -294,7 +294,7 @@ Open C は単一の問題だが、3 つの独立な実装路線を持つ:
 
 1. **路線 1 (Dual citizenship 採用の橋梁公理)**: `ZeroForgetCollapse` を **A+B Dual citizenship 構造** で採用し (d)→(e) を局所固定する。これは `\delta=0` から Boolean 回復が自動ではないというギャップを、橋梁公理として明示的に塞ぐ路線である [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L166]。**射程明示** (2026-04-27 第三次更新): 「Boolean 化」の意味を 3 軸 (Hom 集合の濃度 / 値 / 存在 indicator) に分解した結果、ZFC は 2 解釈下で異なる地位を持つ — **解釈 A (V-enriched [0,1] base 文脈)** では独立公理 (反例 min合成圏が有効、派生候補は **2 経路 ((a) Lawvere Boolean topos / (c) HoTT)** に縮約。(d) Smithe Bayesian lens 合成は /noe+ L3 で **派生不能 (Closed)** 確定 — Kleisli morphism collapse は base monoidal V を変えない enriched category theory 標準事実 + Paper II §7.5 インデックス圏不一致 (Poly vs (ℝ,≤)) の二重防御) / **解釈 B (Set existence indicator 文脈)** では Paper IX §3.5(ii) からの派生定理候補 (Mor(C_α)(I,X) = ∅ なら indicator 0、≠ ∅ なら indicator 1)。同一 ZFC が 2 解釈下で並列保持される (Yugaku Definition Surface Protocol)。**Boolean 化 3 軸 ↔ 派生候補 ↔ 解釈の 3:3 対応構造**: (i) 濃度↔3.1 Lawvere↔解釈 A / (ii) 値↔3.4 Smithe (Closed)↔解釈 A / (iii) indicator↔3.3 HoTT + 3.2 Paper IX↔解釈 A or B。詳細は `三者対応辞書.md` §7.5 OT-S05-3 + OP-S05-3.1〜3.4。
 
-2. **路線 2 (極限戦略)**: $\{0,1\}^{\mathbb{N}}$ を固定 ambient profinite として、$\lambda$-依存弱*連続測度族 $\mu_\lambda$ を構成する。これは $X_\infty(\lambda)$ 自体を動かす案ではなく、期待値の連続変形を問う路線である [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L196] [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L208]。
+2. **路線 2 (極限戦略)**: $\{0,1\}^{\mathbb{N}}$ を固定 ambient profinite として、 $\lambda$-依存弱*連続測度族 $\mu_\lambda$ を構成する。これは $X_\infty(\lambda)$ 自体を動かす案ではなく、期待値の連続変形を問う路線である [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L196] [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L208]。
 
 3. **路線 3 (関手 debt)**: `Discretizable` + `DescendsToCube` typeclass を付与した $\mathbf{Man}$ 上の射クラスへ拡張し、Strategy B (逆極限経由) で `discretize_functorial` の sorry を剥がす。これは full $\mathbf{Man}$ 上の無条件 strict functor 化ではなく、descent data を持つ射への拡張である [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L357] [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/三者対応辞書.md L394] [SOURCE: /home/makaron8426/Sync/oikos/01_ヘゲモニコン｜Hegemonikon/10_知性｜Nous/04_企画｜Boulēsis/12_遊学｜Yugaku/03_忘却論｜Oblivion/01_草稿｜Drafts/02_伴走｜Companion/automath_bridge/形式化仕様書.md L86]。
 
@@ -306,9 +306,9 @@ Open C は単一の問題だが、3 つの独立な実装路線を持つ:
 
 ここで、物理的計算における Landauer 的熱散逸を、本稿の忘却曲率と直結させる誘惑が生じる。だが同一視してはならない。Landauer の原理が与えるのは、忘却が物理的消去として実装されるときの最小熱価格である [9]。一方、本稿の曲率は、その忘却が合成と可換でないときの構造的 defect を測る。Bennett が示したように、計算そのものは可逆な履歴保存として実装できる [10]。熱価格が必然化するのは、計算ではなく、保存された区別を本当に消去する局面である。
 
-したがって、熱散逸は曲率そのものではない。熱散逸は忘却射 $G$ の非単射性に対する scalar cost であり、曲率は $G$ の非可換性に対する obstruction である。$G$ が一様な消去なら、消去価格はありえても曲率は立たない。これは §5.1 の注意、すなわち $F = 0$ は $\Phi = 0$ を含意しない、という区別と同じである。
+したがって、熱散逸は曲率そのものではない。熱散逸は忘却射 $G$ の非単射性に対する scalar cost であり、曲率は $G$ の非可換性に対する obstruction である。 $G$ が一様な消去なら、消去価格はありえても曲率は立たない。これは §5.1 の注意、すなわち $F = 0$ は $\Phi = 0$ を含意しない、という区別と同じである。
 
-逆に、$G$ が合成順序に依存して異なる区別を潰すなら、二つの経路
+逆に、 $G$ が合成順序に依存して異なる区別を潰すなら、二つの経路
 
 $$G(f \circ g) \qquad \text{and} \qquad G(f) \circ G(g)$$
 
@@ -324,7 +324,7 @@ $$\delta_G(f,g) = G(f \circ g) - G(f) \circ G(g)$$
 
 ## §6　collision kernel — 忘却論の新しいスペクトル不変量
 
-**定義 6.0.1 (collision kernel).** 各 $m$ について $d_m(x) := |\Phi_{\mathrm{fold}}^{-1}(x)|$ を fold fiber の衝突多重度とする。$q \geq 2$ に対し、モーメント和
+**定義 6.0.1 (collision kernel).** 各 $m$ について $d_m(x) := |\Phi_{\mathrm{fold}}^{-1}(x)|$ を fold fiber の衝突多重度とする。 $q \geq 2$ に対し、モーメント和
 
 $$S_q(m) := \sum_{x \in X_m} d_m(x)^q$$
 
@@ -348,7 +348,7 @@ $$\text{tr}(A_q) = 2, \quad \det(A_q) = -2 \quad \text{for } q = 2, 3, 4$$
 
 ### 6.2 普遍不変量の忘却論的解釈
 
-忘却論の Paper V (繰り込みは忘却である) は、$\beta$-関数と忘却場のスケール不変性を定式化した。だが、fiber 構造上のモーメント和に対応する概念は持たない。
+忘却論の Paper V (繰り込みは忘却である) は、 $\beta$-関数と忘却場のスケール不変性を定式化した。だが、fiber 構造上のモーメント和に対応する概念は持たない。
 
 tr = 2, det = -2 という普遍不変量は、忘却論への新しい輸入である。
 
@@ -368,7 +368,7 @@ tr = 2, det = -2 という普遍不変量は、忘却論への新しい輸入で
 
 **第一: 格子ゲージ理論の先例 (Wilson 1974)**。連続ゲージ理論 (Yang-Mills) の離散版としての格子ゲージ理論には、50 年の主流物理学の蓄積がある。格子上の plaquette action は、連続曲率 tensor $F_{\mu\nu}$ の離散版である。両者は連続極限で接続する。automath の carry defect と忘却論の忘却曲率 $F_{ij}$ の関係は、Wilson 格子の plaquette と Yang-Mills の $F_{\mu\nu}$ の関係と構造同型である。ここで言う「離散版」は、全域定理というより、連続版の**局所的な離散模型**としての資格を持つ、という意味である。
 
-**第二: 圏論的単体 $\Delta^n$ の橋**。Paper I Appendix B は、圏論的単体 $\Delta^n$、すなわち離散確率分布上で、方向性定理の具体計算を完了した。$\Delta^n$ 上の Chebyshev 1-形式は $T_i = 1 - (n+1)p_i$ である。指数型族ゆえに $dT = 0$ が成り立つ。一様分布 $(1/3, 1/3, 1/3)$ では $F_{12} = 0$ である。非対称点 $(0.15, 0.15, 0.70)$ では $F_{12} = -2.728$ である。$\Delta^n$ は $\{0,1\}^n$ の統計多様体への持ち上げの自然候補である。各 bit 位置を Bernoulli 確率変数と読めば、安定語 (No11 制約) は Bernoulli 積空間の制約付き部分多様体に対応する。carry defect は、この部分多様体上で方向性定理を有限・離散 obstruction model として可視化する witness である。
+**第二: 圏論的単体 $\Delta^n$ の橋**。Paper I Appendix B は、圏論的単体 $\Delta^n$、すなわち離散確率分布上で、方向性定理の具体計算を完了した。 $\Delta^n$ 上の Chebyshev 1-形式は $T_i = 1 - (n+1)p_i$ である。指数型族ゆえに $dT = 0$ が成り立つ。一様分布 $(1/3, 1/3, 1/3)$ では $F_{12} = 0$ である。非対称点 $(0.15, 0.15, 0.70)$ では $F_{12} = -2.728$ である。 $\Delta^n$ は $\{0,1\}^n$ の統計多様体への持ち上げの自然候補である。各 bit 位置を Bernoulli 確率変数と読めば、安定語 (No11 制約) は Bernoulli 積空間の制約付き部分多様体に対応する。carry defect は、この部分多様体上で方向性定理を有限・離散 obstruction model として可視化する witness である。
 
 **第三: Baez–Stay (2009) の「Rosetta Stone」方法論**。異なる圏のあいだの構造的類似そのものが、数学的対象である。自然変換である。automath と忘却論の対応を自然変換として構成すること、それが離散化関手 $D$ の関手性を証明することに他ならない。Baez–Stay は、物理学・位相・論理・計算の対応を、「単なる比喩」としてでなく、「関手的対応」として定式化した。本稿の第一主張も同じ方法論に従う。
 
@@ -389,15 +389,15 @@ tr = 2, det = -2 という普遍不変量は、忘却論への新しい輸入で
 
 ### 7.3 「忘却論に黄金比 $\varphi$ がないのは致命的である」
 
-逆である。$\varphi$ は最初から忘却論の内部にあった。連続極限では見えなかっただけである。$\varphi$ は格子現象だからである。離散的な自己参照再帰の収束率だからである。既存公理系の内部から $\varphi$ へ至る線は四本ある。だが四本は同格ではない。本稿で証明の主線として採るのは Route D である。Route A は離散証人、Route C は容量系、Route B は事後的な Kalon 読みである。先に閉じるべきは spine であって、修辞ではない。
+逆である。 $\varphi$ は最初から忘却論の内部にあった。連続極限では見えなかっただけである。 $\varphi$ は格子現象だからである。離散的な自己参照再帰の収束率だからである。既存公理系の内部から $\varphi$ へ至る線は四本ある。だが四本は同格ではない。本稿で証明の主線として採るのは Route D である。Route A は離散証人、Route C は容量系、Route B は事後的な Kalon 読みである。先に閉じるべきは spine であって、修辞ではない。
 
 **Route A (Discrete witness): 反 Markov セクターの成長率としての $\varphi$**
 
-Paper III (Markov 圏の向こう側) は、$\alpha < 0$ セクターが $\mathbb{Z}_2$ 次数付き反可換構造を持つことを確立した。anti-copy nilpotency $e_x \wedge e_x = 0$ は、Pauli 排他律の圏論的翻訳である (Paper III §3.1(D))。同一の構造単位が隣接位置を占めることを禁じる。
+Paper III (Markov 圏の向こう側) は、 $\alpha < 0$ セクターが $\mathbb{Z}_2$ 次数付き反可換構造を持つことを確立した。anti-copy nilpotency $e_x \wedge e_x = 0$ は、Pauli 排他律の圏論的翻訳である (Paper III §3.1(D))。同一の構造単位が隣接位置を占めることを禁じる。
 
 $m$ 個の格子点を持つ 1 次元離散格子で、この隣接排他を課すと、許される配置数はちょうど $F_{m+2}$ になる。Fibonacci 数である。漸近成長率は $\varphi = (1+\sqrt{5})/2$ である。
 
-これは automath の no-consecutive-1s 制約そのものである。黄金比は、$\alpha < 0$ セクターにおける、最小の fermionic exclusion の下で生き残る構造の成長率である。だがここで得られるのは C3-core そのものではなく、同じ排他則が離散格子上で何を生むかを示す**離散証人**である。
+これは automath の no-consecutive-1s 制約そのものである。黄金比は、 $\alpha < 0$ セクターにおける、最小の fermionic exclusion の下で生き残る構造の成長率である。だがここで得られるのは C3-core そのものではなく、同じ排他則が離散格子上で何を生むかを示す**離散証人**である。
 
 **Route B (Interpretive reading): 溶解-結晶化随伴の Kalon としての $\varphi$**
 
@@ -416,7 +416,7 @@ $\varphi$ は、fold-unfold cycle の Kalon である。忘却と回復が完全
 
 **Route C (Entropic corollary): 排他下の容量上限としての $\log \varphi$**
 
-Paper IX (エントロピーは忘却である) は、CPS エントロピー単調性定理 (Th. 3.4.1) を証明した。$S_{\text{CPS}}(p, \alpha)$ は $\alpha$ に対して単調増加する。制約のない 1-bit 容量は $\log 2$ である。隣接排他 (no-consecutive-1s) を課すと、容量は $\log \varphi$ に下がる。golden-mean shift の位相エントロピーである。automath はこれを `topological_entropy_eq_log_phi` として機械検証している。
+Paper IX (エントロピーは忘却である) は、CPS エントロピー単調性定理 (Th. 3.4.1) を証明した。 $S_{\text{CPS}}(p, \alpha)$ は $\alpha$ に対して単調増加する。制約のない 1-bit 容量は $\log 2$ である。隣接排他 (no-consecutive-1s) を課すと、容量は $\log \varphi$ に下がる。golden-mean shift の位相エントロピーである。automath はこれを `topological_entropy_eq_log_phi` として機械検証している。
 
 $\log \varphi$ は、最小 fermionic 制約の下での情報ボトルネック容量である。したがって Route C は C3-core の**容量版の系**であり、排他制約が growth rate だけでなく capacity をも $\log \varphi$ へ押し下げることを示す。
 
@@ -436,17 +436,17 @@ $$U_{\text{arrow}}(1) \leq U_{\text{compose}}(1.5) \leq U_{\text{depth}}(2) \leq
 
 *Reason.* grade が異なるだけでなく、同じ構造単位が tower の隣接位置を二重占有することになるからである。これは anti-copy nilpotency $e_a \wedge e_a = 0$ (Paper III §2.3, §3.1(D)) に反する。公理は一つの仕事にしか使えない。
 
-**Proposition F2.1** (排他は加法性を強制する). $A(n)$ を、$n$-cell を定義するために新たに必要な独立公理集合とする。このとき:
+**Proposition F2.1** (排他は加法性を強制する). $A(n)$ を、 $n$-cell を定義するために新たに必要な独立公理集合とする。このとき:
 
 $$A(n) = A(n-1) \sqcup A(n-2) \quad \text{(disjoint union)}$$
 
 したがって $|A(n)| = |A(n-1)| + |A(n-2)|$ である。Fibonacci 再帰である。
 
-*Proof sketch.* 各層 $n$ は、二つの公理プールから公理を引く。$A(n-1)$ は直接前提である。関係づけられる構造そのものである。$A(n-2)$ は coherence 条件である。合成法則が成り立つための条件である。Alētheia の証明 (Proof 1–7) は、この二層依存を確立している。
+*Proof sketch.* 各層 $n$ は、二つの公理プールから公理を引く。 $A(n-1)$ は直接前提である。関係づけられる構造そのものである。 $A(n-2)$ は coherence 条件である。合成法則が成り立つための条件である。Alētheia の証明 (Proof 1–7) は、この二層依存を確立している。
 
 補題 F2.1a により、公理の grade は一意である。補題 F2.1b により、同一公理が grade $n-1$ と grade $n-2$ の役割を兼任することはできない。ゆえに $A(n-1)$ と $A(n-2)$ は非交差であり、各層の新公理数は足し算になる。
 
-ゆえに $A(n-1) \cap A(n-2) = \varnothing$ である。和は互いに素である。$\square$
+ゆえに $A(n-1) \cap A(n-2) = \varnothing$ である。和は互いに素である。 $\square$
 
 *なぜ tensor product ($\times$) でなく disjoint union ($+$) なのか。* enrichment に現れる tensor product $\text{Hom}(B,C) \otimes \text{Hom}(A,B)$ (Paper III §2.4, Proof 3) は、**インスタンス空間 (instance space)**、すなわち具体的射の空間に作用する。これに対し、公理数 $|A(n)|$ は、instance 数ではなく、独立条件の数を測る。nilpotency は、公理を単一役割に固定する。ゆえに成長は加法になる。インスタンス空間は乗法的に増えうる。だが文法、すなわち公理数は Fibonacci 的に増える。
 
@@ -456,7 +456,7 @@ $$\lim_{n \to \infty} \frac{|A(n)|}{|A(n-1)|} = \varphi$$
 
 である。特に、seed の確定は tower 全体の**具体列**を与えるためには必要だが、`growth rate = \varphi` という**漸近主張**には不要である。
 
-*Reason.* Fibonacci 型線形漸化式の漸近比は、特性方程式 $x^2 = x + 1$ の正の根 $\varphi$ に収束する。seed は係数を決めるが、支配根は変えない。$\square$
+*Reason.* Fibonacci 型線形漸化式の漸近比は、特性方程式 $x^2 = x + 1$ の正の根 $\varphi$ に収束する。seed は係数を決めるが、支配根は変えない。 $\square$
 
 以上で C3-core の骨格は
 
@@ -486,7 +486,7 @@ Lean 4 による autoformalization は、この三件が見えた後の **verifi
 - **C3 verification layer**: C3-core の recurrence と系 F2.2 を Lean 4 へ落とし、その後で具体列と連続リフトを追加する。autoformalization は proof debt の代用品ではなく、閉じた spine の検証器である
 - **C2 (forcing $\leftrightarrow$ $\alpha$-filtration)**: automath の 11-layer conservative extension と、忘却論の $\alpha$-忘却濾過 (Paper VIII) の対応を精密化する。layer 数の不一致 (11 vs. 8) を解く正規化写像を構成する
 - **三者統合**: automath の Rosetta Stone (Lean 4) × The Omega (Von Neumann algebras + QCA) × 忘却論 (category theory + information geometry) を統合する。三つの独立言語が同じ構造を記述するなら、その構造こそが物理学の文法である
-- **対称性は非対称世界の特殊解として読める** (Tolmetes 2026-05-08): §2.4 共通構造の対応表は、対称的世界 (carry indicator $\kappa = 0$ / Levi-Civita 接続 $\alpha = 0$) を非対称世界 ($\kappa = 1$ / $\alpha \neq 0$) の特殊解として読み返す射影を含意する。Paper VIII が派生する $|F| = g_{\mathrm{eff}} \cdot |T|_g$ は忘却曲率テンソル $F_{ij}$ にノルム射影 (= 方向情報の忘却) を適用して導出されるため、ニュートン力学は忘却論が自身の方向情報を忘却した像として位置づけられる。本稿ではこれを **carry defect の存在論的射影 (existential reading)** と呼び、C4 の射程 (Paper I C5 を物理的同一視に折りたたむ overclaim の禁止) を保ったまま支線として記録する
+- **対称性は非対称世界の特殊解として読める** (Tolmetes 2026-05-08): §2.4 共通構造の対応表は、対称的世界 (carry indicator $\kappa = 0$ / Levi-Civita 接続 $\alpha = 0$) を非対称世界 ($\kappa = 1$ / $\alpha \neq 0$) の特殊解として読み返す射影を含意する。Paper VIII が派生する $|F| = g_{\mathrm{eff}} \cdot |T|_g$ は忘却曲率テンソル $F _{ij}$ にノルム射影 (= 方向情報の忘却) を適用して導出されるため、ニュートン力学は忘却論が自身の方向情報を忘却した像として位置づけられる。本稿ではこれを **carry defect の存在論的射影 (existential reading)** と呼び、C4 の射程 (Paper I C5 を物理的同一視に折りたたむ overclaim の禁止) を保ったまま支線として記録する
 
 ---
 
@@ -500,7 +500,7 @@ automath が Lean 4 で証明したのは、この命題の有限・離散側の
 
 これは偶然ではない。
 
-黄金比 $\varphi$ が連続定式化に現れなかったのは、それが不要だからでない。格子現象だからである。忘却の階層の各公理は、ただ一つの構造役割しか担えない (Pauli 排他律: $e_x \wedge e_x = 0$)。この事実が、公理数を各層で加法的に成長させる。$|A(n)| = |A(n-1)| + |A(n-2)|$ である。Fibonacci である。成長率が $\varphi$ である。ここで seed が未確定でも壊れないのは、本稿の主張が tower の具体列ではなく、その seed 非依存の漸近比にかかっているからである。連続極限では、公理計数は微分幾何へ溶け、$\varphi$ は消える。格子ゲージ理論の連続極限で、格子間隔が消えるのと同じである。
+黄金比 $\varphi$ が連続定式化に現れなかったのは、それが不要だからでない。格子現象だからである。忘却の階層の各公理は、ただ一つの構造役割しか担えない (Pauli 排他律: $e_x \wedge e_x = 0$)。この事実が、公理数を各層で加法的に成長させる。 $|A(n)| = |A(n-1)| + |A(n-2)|$ である。Fibonacci である。成長率が $\varphi$ である。ここで seed が未確定でも壊れないのは、本稿の主張が tower の具体列ではなく、その seed 非依存の漸近比にかかっているからである。連続極限では、公理計数は微分幾何へ溶け、 $\varphi$ は消える。格子ゲージ理論の連続極限で、格子間隔が消えるのと同じである。
 
 本稿で直接に閉じる spine は Route D のうち recurrence と seed-free asymptotic corollary までである。Route A はその離散証人であり、Route C は容量としての系であり、Route B は得られた $\varphi$ を Kalon として読む。順序を誤ってはならない。先に証明を閉じ、その後に意味を読む。
 

@@ -347,9 +347,9 @@ $$\frac{d\alpha_{\text{eff}}}{dt} = \underbrace{\frac{\beta_\alpha}{\mu}}_{\leq 
 
 **α_eff マスター方程式.** μ(x,t) が ∂_t μ = L[μ] に従うとき、α_eff は自律方程式を持たず、μ の動力学を β_α で翻訳する:
 
-$$\partial_t \alpha_{\text{eff}}(x,t) = \Psi'(\alpha) \cdot \frac{\beta_\alpha(\theta(x), \mu)}{\mu} \cdot L[\mu](x,t) \tag{ME}$$
+$$\partial_t \alpha_{\text{eff}}(x,t) = \Psi'(\alpha) \cdot \frac{\beta_\alpha(\theta(x), \mu)}{\mu} \cdot L[\mu] (x,t) \tag{ME}$$
 
-方程式型は L の構造が決定する: 一様減衰 ($L = -\gamma\mu$) なら各点独立 ODE、拡散 ($L = D_\mu \nabla^2 \mu$) なら Fisher-KPP 型反応拡散、Hamilton-Jacobi 型 ($L = -H(\nabla\mu)$) ならエイコナル型。α_eff の等位面速度:
+方程式型は L の構造が決定する: 一様減衰 ($L = -\gamma\mu$) なら各点独立 ODE、拡散 ($L = D_\mu \nabla^2 \mu$) なら Fisher-KPP 型反応拡散、Hamilton-Jacobi 型 ($L = -H(\nabla\mu)$ ) ならエイコナル型。α_eff の等位面速度:
 
 $$v_\alpha = -\frac{(\beta_\alpha / \mu) \cdot \partial_t \mu}{\|(\nabla_M \alpha) \cdot d\theta + (\beta_\alpha / \mu) \cdot \nabla_x \mu\|}$$
 
@@ -367,9 +367,9 @@ $$v_\alpha = -\frac{(\beta_\alpha / \mu) \cdot \partial_t \mu}{\|(\nabla_M \alph
 
 [A4] $\lim_{\alpha \to -\infty}\Psi(\alpha) = 0,\quad \lim_{\alpha \to +\infty}\Psi(\alpha) = 1$ — 境界閉包
 
-ロジスティック・シグモイド $\bar{\eta}$ (Paper VIII Prop. 6.7.4c) は $\mathcal{E}_{\Psi}$ の代表元であり、erf, $\arctan/\pi + 1/2$ への線形変換、任意の対称累積分布 (ただし [A1]-[A4] を満たす正則代表) も $\mathcal{E}_{\Psi}$ に属する。
+ロジスティック・シグモイド $\bar{\eta}$ (Paper VIII Prop. 6.7.4c) は $\mathcal{E}_{\Psi}$ の代表元であり、erf, $\arctan/\pi + 1/2$ への線形変換、任意の対称累積分布 (ただし [A1]-[A4] を満たす正則代表) も $\mathcal{E} _{\Psi}$ に属する。
 
-**補題 2.7.2 (front 速度の Ψ-不変性).** $\Psi \in \mathcal{E}_{\Psi}$ とする。$\alpha_{\text{eff}}$ の等位面の法線速度
+**補題 2.7.2 (front 速度の Ψ-不変性).** $\Psi \in \mathcal{E}_{\Psi}$ とする。 $\alpha _{\text{eff}}$ の等位面の法線速度
 
 $$
 v_\alpha := -\frac{\partial_t \alpha_{\text{eff}}}{\|\nabla_x \alpha_{\text{eff}}\|}
@@ -388,9 +388,9 @@ $$
 \nabla_x\alpha_{\text{eff}} = \Psi'(\alpha)\left((\nabla_M \alpha)\cdot d\theta + \frac{\beta_\alpha}{\mu}\nabla_x\mu\right)
 $$
 
-となる。$\Psi'(\alpha)$ は分子・分母の両方に共通因子として現れ、$\Psi'(\alpha) > 0$ (要請 [A2]) より約分可能。したがって上式を得る。□
+となる。 $\Psi'(\alpha)$ は分子・分母の両方に共通因子として現れ、 $\Psi'(\alpha) > 0$ (要請 [A2]) より約分可能。したがって上式を得る。□
 
-**注 (Ψ-依存量).** 補題 2.7.2 が示す Ψ-不変性は front 速度の比 $\chi = V_{\text{null}}/V_{\text{carrier}}$ や等位面のトポロジーといった**定性的構造**に限定される。以下の量は $\Psi \in \mathcal{E}_{\Psi}$ の選び方に依存する: (i) $\alpha_{\text{eff}}$ の絶対数値、(ii) Fisher-KPP 進行波の有効拡散係数 $D_{\text{eff}}$ (Case 2)、(iii) bye 時刻における $\alpha_{\text{eff}}$ のジャンプ量 $\Delta\mu_{\text{bye}}$ (§5.3)。これらは「予測力低下」ではなく「実験で Ψ を fit できる自由度」と解釈される (Wilson 流の RG 繰り込みスキーム独立性と同型)。
+**注 (Ψ-依存量).** 補題 2.7.2 が示す Ψ-不変性は front 速度の比 $\chi = V_{\text{null}}/V_{\text{carrier}}$ や等位面のトポロジーといった**定性的構造**に限定される。以下の量は $\Psi \in \mathcal{E}_{\Psi}$ の選び方に依存する: (i) $\alpha _{\text{eff}}$ の絶対数値、(ii) Fisher-KPP 進行波の有効拡散係数 $D _{\text{eff}}$ (Case 2)、(iii) bye 時刻における $\alpha _{\text{eff}}$ のジャンプ量 $\Delta\mu _{\text{bye}}$ (§5.3)。これらは「予測力低下」ではなく「実験で Ψ を fit できる自由度」と解釈される (Wilson 流の RG 繰り込みスキーム独立性と同型)。
 
 ---
 

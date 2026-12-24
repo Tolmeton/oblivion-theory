@@ -58,9 +58,7 @@ companion matrix の最終行: `[10, -20, -8, -11, -2]`
 
 [SOURCE: `CollisionKernel.lean` L374-379 `collisionKernel5_cayley_hamilton`]
 特性多項式:
-$$
-\chi_{A_5}(x) = x^5 + 2x^4 + 11x^3 + 8x^2 + 20x - 10
-$$
+$$\chi_{A_5}(x) = x^5 + 2x^4 + 11x^3 + 8x^2 + 20x - 10$$
 
 [SOURCE: `CollisionZeta.lean` L844-857 `collisionKernel5_trace_pow_1..6`]
 trace power: `-2, -18, 34, 66, -272, -114`
@@ -86,21 +84,15 @@ numpy による固有値計算結果:
 #### 棄却点 2: `χ_{A_5}(x)` は `x² − x − 1` で割り切れない
 
 多項式除算により:
-$$
-\chi_{A_5}(x) \div (x^2 - x - 1) = x^3 + 3x^2 + 15x + 26 \quad \text{余り} = 61x + 16
-$$
+$$\chi_{A_5}(x) \div (x^2 - x - 1) = x^3 + 3x^2 + 15x + 26 \quad \text{余り} = 61x + 16$$
 
 余り `61x + 16 ≠ 0` であり、`x² - x - 1` は `χ_{A_5}(x)` の因子ではない。
 
 等価に:
-$$
-\chi_{A_5}(\varphi) = 61\varphi + 16, \quad \chi_{A_5}(\psi) = 61\psi + 16
-$$
+$$\chi_{A_5}(\varphi) = 61\varphi + 16, \quad \chi_{A_5}(\psi) = 61\psi + 16$$
 
 どちらも 0 ではない。resultant:
-$$
-\mathrm{Res}(\chi_{A_5}, x^2 - x - 1) = \chi_{A_5}(\varphi) \cdot \chi_{A_5}(\psi) = (61\varphi + 16)(61\psi + 16) = -2489 \neq 0
-$$
+$$\mathrm{Res}(\chi_{A_5}, x^2 - x - 1) = \chi_{A_5}(\varphi) \cdot \chi_{A_5}(\psi) = (61\varphi + 16)(61\psi + 16) = -2489 \neq 0$$
 
 したがって `χ_{A_5}` と `x² - x - 1` は互いに素。**共通根なし**。
 
@@ -269,9 +261,7 @@ Pentagon equation (Mac Lane coherence axiom の associator 版) はこの F が�
 #### 候補 B: Quantum dimension としての L_5
 
 Fibonacci anyon の 5-particle state space の total quantum dimension は:
-$$
-D_5 = \sum_a d_a^2 = 1^2 + \varphi^2 = 2 + \varphi \approx 3.618
-$$
+$$D_5 = \sum_a d_a^2 = 1^2 + \varphi^2 = 2 + \varphi \approx 3.618$$
 
 ただし 5-anyon の fusion tree 数は `F_6 = 8` (total) で、 `L_5 = 11` は `tr(N^5)` として別枠。
 
