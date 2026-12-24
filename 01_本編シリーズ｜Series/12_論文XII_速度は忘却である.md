@@ -230,7 +230,7 @@ $$
 **定義 2.2 (低可区別性帯).** 閾値 `ε ≥ 0` に対し、
 
 $$
-N_t^\varepsilon := \{x \in X \mid \Delta_t(x) \leq \varepsilon\}
+N_t^\varepsilon := \lbrace x \in X \mid \Delta_t(x) \leq \varepsilon\rbrace 
 $$
 
 を時刻 `t` の**低可区別性帯**と呼ぶ。その境界
@@ -244,7 +244,7 @@ $$
 **定義 2.3 (担体 front).** 閾値 `κ_c > 0` に対し、
 
 $$
-\Sigma_t^{\kappa_c} := \{x \in X \mid C_t(x) = \kappa_c\}
+\Sigma_t^{\kappa_c} := \lbrace x \in X \mid C_t(x) = \kappa_c\rbrace 
 $$
 
 を**担体 front**と呼ぶ。
@@ -351,7 +351,7 @@ $$\partial_t \alpha_{\text{eff}}(x,t) = \Psi'(\alpha) \cdot \frac{\beta_\alpha(\
 
 方程式型は L の構造が決定する: 一様減衰 ($L = -\gamma\mu$) なら各点独立 ODE、拡散 ($L = D_\mu \nabla^2 \mu$) なら Fisher-KPP 型反応拡散、Hamilton-Jacobi 型 ($L = -H(\nabla\mu)$ ) ならエイコナル型。α_eff の等位面速度:
 
-$$v_\alpha = -\frac{(\beta_\alpha / \mu) \cdot \partial_t \mu}{\|(\nabla_M \alpha) \cdot d\theta + (\beta_\alpha / \mu) \cdot \nabla_x \mu\|}$$
+$$v_\alpha = -\frac{(\beta_\alpha / \mu) \cdot \partial_t \mu}{\Vert (\nabla_M \alpha) \cdot d\theta + (\beta_\alpha / \mu) \cdot \nabla_x \mu\Vert }$$
 
 分母は ∇_M α ⊥ Im(dθ) の点でゼロとなりうるため、front 速度に物理的上界は存在しない。[定理 90%] 詳細は ROM IV Part A。
 
@@ -372,13 +372,13 @@ $$v_\alpha = -\frac{(\beta_\alpha / \mu) \cdot \partial_t \mu}{\|(\nabla_M \alph
 **補題 2.7.2 (front 速度の Ψ-不変性).** $\Psi \in \mathcal{E}_{\Psi}$ とする。 $\alpha _{\text{eff}}$ の等位面の法線速度
 
 $$
-v_\alpha := -\frac{\partial_t \alpha_{\text{eff}}}{\|\nabla_x \alpha_{\text{eff}}\|}
+v_\alpha := -\frac{\partial_t \alpha_{\text{eff}}}{\Vert \nabla_x \alpha_{\text{eff}}\Vert }
 $$
 
 は $\Psi$ の選び方に依存しない:
 
 $$
-v_\alpha = -\frac{((\beta_\alpha/\mu)\partial_t \mu)}{\|(\nabla_M \alpha)\cdot d\theta + (\beta_\alpha/\mu)\nabla_x \mu\|}.
+v_\alpha = -\frac{((\beta_\alpha/\mu)\partial_t \mu)}{\Vert (\nabla_M \alpha)\cdot d\theta + (\beta_\alpha/\mu)\nabla_x \mu\Vert }.
 $$
 
 *証明*. (ME-t) と (ME-x) を代入すると、
@@ -403,14 +403,14 @@ $$
 $$
 v_{\text{null}}^\varepsilon(x,t)
 :=
--\frac{\partial_t \Delta_t(x)}{\|\nabla_x \Delta_t(x)\|}
+-\frac{\partial_t \Delta_t(x)}{\Vert \nabla_x \Delta_t(x)\Vert }
 \Bigg|_{x \in B_t^\varepsilon}
 $$
 
 $$
 v_{\text{carrier}}^{\kappa_c}(x,t)
 :=
--\frac{\partial_t C_t(x)}{\|\nabla_x C_t(x)\|}
+-\frac{\partial_t C_t(x)}{\Vert \nabla_x C_t(x)\Vert }
 \Bigg|_{x \in \Sigma_t^{\kappa_c}}
 $$
 
@@ -426,7 +426,7 @@ $$
 V_{\text{null}}^{\varepsilon,p}(t)
 :=
 Q_p\Big(
-\{|v_{\text{null}}^\varepsilon(x,t)| : x \in B_t^\varepsilon\}
+\lbrace |v_{\text{null}}^\varepsilon(x,t)| : x \in B_t^\varepsilon\rbrace 
 \Big)
 $$
 
@@ -434,7 +434,7 @@ $$
 V_{\text{carrier}}^{\kappa_c,p}(t)
 :=
 Q_p\Big(
-\{|v_{\text{carrier}}^{\kappa_c}(x,t)| : x \in \Sigma_t^{\kappa_c}\}
+\lbrace |v_{\text{carrier}}^{\kappa_c}(x,t)| : x \in \Sigma_t^{\kappa_c}\rbrace 
 \Big)
 $$
 
@@ -483,7 +483,7 @@ $$
 後で使う first-passage time を
 
 $$
-\tau_\chi := \inf\{t \mid \chi(t) > 1\}
+\tau_\chi := \inf\lbrace t \mid \chi(t) > 1\rbrace 
 $$
 
 と定める。
@@ -497,13 +497,13 @@ $$
 `f_t(x)` を `C^1` 級の時間依存スカラー場とし、正則な level set
 
 $$
-\Gamma_t^c := \{x \in X \mid f_t(x)=c\}
+\Gamma_t^c := \lbrace x \in X \mid f_t(x)=c\rbrace 
 $$
 
 を考える。`x(t) \in \Gamma_t^c` をこの front 上の軌道とすると、その法線方向速度 `v_n` は
 
 $$
-v_n = -\frac{\partial_t f}{\|\nabla_x f\|}
+v_n = -\frac{\partial_t f}{\Vert \nabla_x f\Vert }
 $$
 
 で与えられる。
@@ -517,7 +517,7 @@ $$
 を得る。単位法線 `n = \nabla_x f / \|\nabla_x f\|` を用いれば、法線方向速度 `v_n = n \cdot \dot{x}(t)` は
 
 $$
-v_n = -\frac{\partial_t f}{\|\nabla_x f\|}
+v_n = -\frac{\partial_t f}{\Vert \nabla_x f\Vert }
 $$
 
 に等しい。□
@@ -538,7 +538,7 @@ $$
 $$
 \partial_t \Delta_t(x) \neq \lambda(x,t) \cdot \partial_t C_t(x)
 \quad \text{かつ} \quad
-\|\nabla_x \Delta_t(x)\| \neq \nu(x,t) \cdot \|\nabla_x C_t(x)\|
+\Vert \nabla_x \Delta_t(x)\Vert \neq \nu(x,t) \cdot \Vert \nabla_x C_t(x)\Vert 
 $$
 
 を満たす偏差成分が存在する（ここで `λ, ν` は任意の滑らかな非零関数）。
@@ -577,7 +577,7 @@ XII.1' は XII.1 と同じ結論だが、**残る仮定は A1 (正則性) のみ
 **定義 XII-D2 (Level 1 構造定数候補).** Level 1 spacetime `S` において carrier front の characteristic speed が有限上界を持つとき、
 
 $$
-c_{L1}(S) := \sup\{V_{\mathrm{carrier}}(t) \mid t \in I,\ \text{admissible carrier regime in } S\}
+c_{L1}(S) := \sup\lbrace V_{\mathrm{carrier}}(t) \mid t \in I,\ \text{admissible carrier regime in } S\rbrace 
 $$
 
 を `S` の **Level 1 構造定数候補** と呼ぶ。これは真空光速に限らず、その圏で因果的 carrier が従う有効速度上限を表す。
@@ -632,7 +632,7 @@ $$
 >
 > また C^1 超曲面のコンパクト部分の H^{n-1} 測度は有限: H^{n-1}(B_t^ε) < ∞。ゆえに
 >
-> $$\int_{B_t^\varepsilon} |v_\text{null}(x,t)| \, d\mathcal{H}^{n-1}(x) \leq C(t) \cdot \mathcal{H}^{n-1}(B_t^\varepsilon) < \infty \quad (\forall\, t \in [0,T]).$$
+> $$\int_{B_t^\varepsilon} |v_\text{null}(x,t)| \thinspace  d\mathcal{H}^{n-1}(x) \leq C(t) \cdot \mathcal{H}^{n-1}(B_t^\varepsilon) < \infty \quad (\forall\thinspace  t \in [0,T]).$$
 >
 > **Step 5 (パラメータ依存可測性).**
 > 写像 t ↦ ∫_{B_t^ε} v_null(x,t) dH^{n-1}(x) の [0,T] 上の Lebesgue 可測性を示す。被積分関数 v_null(x,t) は (x,t) について連続（Step 3）、積分領域 B_t^ε は t について連続的に変形する（正則値定理から M_ε の t-slice が連続族をなすことによる）。これは **Carathéodory 条件**を満たすパラメータ依存積分であり、標準的な定理（e.g., Aliprantis–Border, *Infinite Dimensional Analysis*, Th. 4.44）により t について可測関数となる。
@@ -676,7 +676,7 @@ $$
 一般に、正則な level set `f_t(x)=c` の法線速度は
 
 $$
-v_n = -\frac{\partial_t f}{\|\nabla_x f\|}
+v_n = -\frac{\partial_t f}{\Vert \nabla_x f\Vert }
 $$
 
 で与えられる。従って `Δ_t` と `C_t` が別の場であり、front を追跡できるなら、両者の速度はそれぞれ別個に書ける。
@@ -744,21 +744,21 @@ $$
 > **命題 L3.1 (β_α ≤ 0 による front law 分離の十分条件).** Paper V 定理 2.3.1（β_α ≤ 0: 忘却場の β 関数は非正）を仮定する。α-忘却濾過 {C_α} の下で、三場 Φ, Δ, C の時間発展が以下の構造を持つ:
 >
 > (i) **Φ の front 速度**: β_α ≤ 0 は ∂_t α_eff ≥ 0（忘却は不可逆的に増大）を含意する。したがって Φ の level set B_t^ε := ∂{Φ ≤ ε} の法線速度は
-> $$v_{\mathrm{null}} = -\frac{\partial_t \Phi}{\|\nabla_x \Phi\|}$$
+> $$v_{\mathrm{null}} = -\frac{\partial_t \Phi}{\Vert \nabla_x \Phi\Vert }$$
 > であり、∂_t Φ の符号は α_eff の増大に支配される。
 >
 > (ii) **C の front 速度**: C は担体流であり、Perrone DPI（Paper IX Th. 3.4.1 参照）より忘却によって C は非増加。しかし C の空間的再配置（front の移動）は Φ とは異なる駆動項——具体的には圏 C_α の射の合成構造（ネットワーク的連結性）——に依存する。
 >
 > (iii) **十分条件**: 以下の条件 **(D-Sep)** の下で v_null ≠ v_carrier:
 >
-> $$\textbf{(D-Sep)} \quad \exists\, (x_0, t_0) \text{ s.t. } \frac{\partial_t \Phi(x_0,t_0)}{\|\nabla_x \Phi(x_0,t_0)\|} \neq \frac{\partial_t C(x_0,t_0)}{\|\nabla_x C(x_0,t_0)\|}$$
+> $$\textbf{(D-Sep)} \quad \exists\thinspace (x_0, t_0) \text{ s.t. } \frac{\partial_t \Phi(x_0,t_0)}{\Vert \nabla_x \Phi(x_0,t_0)\Vert } \neq \frac{\partial_t C(x_0,t_0)}{\Vert \nabla_x C(x_0,t_0)\Vert }$$
 >
 > *証明.* 補題 4.1 より v_null と v_carrier は各場の時間微分と空間勾配の比で決まる。Φ の時間微分は β_α ≤ 0 から α_eff の単調増大に駆動される（Paper V）。C の時間微分は射の合成的流量変化に駆動される（Paper VIII §6.10）。これらの駆動項が異なるメカニズムから生じるため、(D-Sep) が成立する具体的状況は generic（特殊でない場合に成立）。□
 
 > **命題 L3.2 ((D-Sep) の β_α ≤ 0 からの構造的帰結).** β_α ≤ 0 かつ忘却場が空間的に非均一（∇_x Φ ≢ 0）かつ担体場が非定常（∂_t C ≢ 0）のとき、(D-Sep) は generically 成立する。
 >
 > *証明スケッチ.* v_null = v_carrier が恒等的に成立すると仮定する。すなわち全ての (x,t) で:
-> $$\frac{\partial_t \Phi}{\|\nabla_x \Phi\|} = \frac{\partial_t C}{\|\nabla_x C\|}$$
+> $$\frac{\partial_t \Phi}{\Vert \nabla_x \Phi\Vert } = \frac{\partial_t C}{\Vert \nabla_x C\Vert }$$
 > これは ∂_t Φ · ‖∇_x C‖ = ∂_t C · ‖∇_x Φ‖ を意味する。左辺は β_α で制御される項（忘却の不可逆的増大）を含み、右辺は射の合成的流量（ネットワーク構造）で制御される。両者が全時空点で比例するためには Φ と C が比例的に縛られる（∂_t Φ / ∂_t C = ‖∇_x Φ‖ / ‖∇_x C‖ = const）必要があるが、これは L1.3 の C ≠ g(Φ)（Φ と C の関数的独立性）に矛盾する。
 >
 > より精密には: v_null = v_carrier ∀(x,t) ⟹ Φ/C 比が時空定数 ⟹ C = (const)·Φ + (const) ⟹ C = g(Φ) (affine) ⟹ L1.3 に矛盾（(H5)-(H7) の下で）。
@@ -835,7 +835,7 @@ Paper X は Context Rot (Feng et al. 2026) を忘却関手の具体的インス�
 **予想 XII.1 (Context Rot onset).** Context Rot は静的な「悪い状態」というより、first-passage problem
 
 $$
-\tau_{\text{rot}} \approx \tau_\chi := \inf\{t \mid \chi(t) > 1\}
+\tau_{\text{rot}} \approx \tau_\chi := \inf\lbrace t \mid \chi(t) > 1\rbrace 
 $$
 
 として捉えるべきである。
@@ -861,7 +861,7 @@ $$
 $$
 \text{Drift}(T)
 \approx
-\lambda \int_0^T \max(0, \chi(t)-1)\,dt
+\lambda \int_0^T \max(0, \chi(t)-1)\thinspace dt
 \qquad (\lambda > 0)
 $$
 
@@ -1149,9 +1149,9 @@ Paper I は忘却場 `Φ` の勾配 `∇Φ` から重力のような力を導出
 ---
 
 [^alpha-eff]: 本稿の `α_eff` は、Paper V の RG 変数 `α_III` を Paper VIII の忘却強度 `α_VIII` へ境界閉包 η̄ で移した有効忘却強度を指す。
-[^paper-v-beta-alpha-status]: Paper V 定理 2.3.1「α の漸近自由性」(§2.3)。1ループ T-射影 RG 流のもとで $n < 5$ かつ $\alpha < \alpha_* = \sqrt{\varepsilon/c_n}$ のとき $\beta_{\alpha_{\mathrm{III}}} < 0$。§5.2.2 の $\beta_{\bar{u}} = -\varepsilon\bar{u} + c_n\bar{u}^2$（$\bar{u} = \alpha^2$）からチェーンルールで導かれる。
+[^paper-v-beta-alpha-status]: Paper V 定理 2.3.1「α の漸近自由性」(§2.3)。1ループ T-射影 RG 流のもとで `n < 5` かつ `α < α_* = √(ε/c_n)` のとき `β_{α_III} < 0`。§5.2.2 の `β_ū = −ε·ū + c_n·ū²`（`ū = α²`）からチェーンルールで導かれる。
 [^rom-xii-20260409]: 内部ROM「ROM_2026-04-09_PaperXII_α場マスター方程式と非崩壊性証明.md」(Records/c_ROM/rom, 2026-04-09)。Part A §3 は `∂_t α_eff = Ψ'(α)\cdot(β_α/μ)\cdot L[μ]` を導き、Part B 定理 8.1 は境界 `α=1` で `C(x,1)=0` と `Δ(x,1)=Δ_Ob(x)` の非定値性から `Δ ≠ h(C)` を示す。
-[^psi-time-indirect]: Ψ の時間依存性は $\mu(x,t)$ を介して間接的に発生する。Ψ 自体は時間引数を持たない。
+[^psi-time-indirect]: Ψ の時間依存性は `μ(x,t)` を介して間接的に発生する。Ψ 自体は時間引数を持たない。
 
 ### 変更履歴
 

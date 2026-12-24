@@ -160,7 +160,7 @@ W-P5 は Strong P5 と異なり、matrix-level 埋込を主張しない。あく
 ### 3.1 Fibonacci fusion matrix
 
 $$
-N_\tau = \begin{pmatrix} 0 & 1 \\ 1 & 1 \end{pmatrix}
+N_\tau = \begin{pmatrix} 0 & 1 \cr 1 & 1 \end{pmatrix}
 $$
 
 - `τ × τ = 1 + τ` の linearization (行: input, 列: output, 基底 `{1, τ}`)
@@ -211,7 +211,7 @@ n=1..7 検算:
 Fibonacci anyon の F-matrix `F^{τττ}_τ` (associator の τ-sector 成分):
 
 $$
-F = \begin{pmatrix} 1/\varphi & 1/\sqrt{\varphi} \\ 1/\sqrt{\varphi} & -1/\varphi \end{pmatrix}
+F = \begin{pmatrix} 1/\varphi & 1/\sqrt{\varphi} \cr 1/\sqrt{\varphi} & -1/\varphi \end{pmatrix}
 $$
 
 numpy 検算:

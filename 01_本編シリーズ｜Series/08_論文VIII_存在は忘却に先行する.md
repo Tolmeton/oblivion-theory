@@ -354,13 +354,13 @@ Paper I §5.9.1 の対応表 (L484-488):
 
 そのノルムレベルでの分離 (Paper I §5.9.1, L492-496):
 
-$$\|F\| = g_{\text{eff}} \cdot \|T\|_g$$
+$$\Vert F\Vert = g_{\text{eff}} \cdot \Vert T\Vert _g$$
 
-ここで $g_{\text{eff}} := (\alpha/2)\|d\Phi\||\sin\theta|$。
+ここで $g_{\text{eff}} := (\alpha/2)\Vert d\Phi\Vert |\sin\theta|$。
 
 Paper I L500 の核心:
 
-> 「 $g$ は物体を区別しない。落下の速さが異なるのは空気抵抗 — すなわち物体の側の性質 — による。同様に、広義忘却 $g_{\text{eff}}$ は情報を区別しない。**「何が忘れられるか」は情報の側の性質 — 圏における射の密度、すなわち Chebyshev ノルム $\|T\|_g$ — が決める。**」
+> 「 $g$ は物体を区別しない。落下の速さが異なるのは空気抵抗 — すなわち物体の側の性質 — による。同様に、広義忘却 $g_{\text{eff}}$ は情報を区別しない。**「何が忘れられるか」は情報の側の性質 — 圏における射の密度、すなわち Chebyshev ノルム $\Vert T\Vert _g$ — が決める。**」
 
 これは CPS0' の動的表現に他ならない:
 
@@ -414,7 +414,7 @@ CPS0' は「成立場は居住状態なしに存在しうる」と述べるが�
 
 Paper I §5.9.5 が示した通り、ノルム射影 ‖·‖: Ω²(M) → C^∞(M) 自体が**方向情報を忘却する関手**である:
 
-$$F_{ij} \xrightarrow{\text{忘却 (ノルム射影)}} \|F\| = g_{\text{eff}} \cdot \|T\|_g$$
+$$F_{ij} \xrightarrow{\text{忘却 (ノルム射影)}} \Vert F\Vert = g_{\text{eff}} \cdot \Vert T\Vert _g$$
 
 **F=mg は忘却理論の自己適用である** — 忘却曲率テンソルに忘却関手 (ノルム射影) を適用した結果がニュートン的スカラー方程式を生む。理論が自分自身を記述する。
 
@@ -489,7 +489,7 @@ Hom(−, X) は X が Ob(C) に属することを暗黙に仮定している。�
 >
 > **(iii) 存在のみ** (α = 1): C_1 = C_disc なので y_1(X) = δ_X（クロネッカー前層）:
 >
-> $$y_1(X)(Y) = \begin{cases} \{id_X\} & (Y = X) \\ \varnothing & (Y \neq X) \end{cases}$$
+> $$y_1(X)(Y) = \begin{cases} \lbrace id_X\rbrace & (Y = X) \cr \varnothing & (Y \neq X) \end{cases}$$
 >
 > 異なる対象 X ≠ Y に対し δ_X ≠ δ_Y。ここで残るのは対象ラベルと恒等射だけであり、非自明な射構造は失われている。したがって、**対象は「在る」が「何であるか」は不定。** §2.2 の空のディレクトリ ~/A と同型の状態。
 >
@@ -537,7 +537,7 @@ Paper VII §1.3 の核心的観察: 「世界 S のインスタンスは無限�
 
 > **定理 6.3.2 (有限主体定理).** 観測容量 κ < ∞ の有限主体 O に対し、実効忘却パラメータ
 >
-> $$\alpha_O(X) := \max\!\left(0,\; 1 - \frac{\kappa}{\left|\coprod_Y \mathrm{Hom}_C(Y, X)\right|}\right)$$
+> $$\alpha_O(X) := \max\negthinspace \left(0,\mspace{5mu} 1 - \frac{\kappa}{\left|\coprod_Y \mathrm{Hom}_C(Y, X)\right|}\right)$$
 >
 > は次を満たす:
 >
@@ -569,7 +569,7 @@ Inoué (2026) [6] は、層のトポス Sh(S¹)（円周 S¹ 上の層の圏）�
 
 > **命題 6.4.1 (Inoué-CPS0' 対応).** Inoué が構成する Sh(S¹) の対象 E は、CPS0' の圏論的インスタンスである:
 >
-> (i) **内部的存在** (internally inhabited): トポスの内部論理で $\exists x.\; x \in E$ が証明可能 → **成立場は内部的に確保される** (THAT ✓)
+> (i) **内部的存在** (internally inhabited): トポスの内部論理で $\exists x.\mspace{5mu} x \in E$ が証明可能 → **成立場は内部的に確保される** (THAT ✓)
 >
 > (ii) **大域的名前の不在** (no global element): $\Gamma(E) = \mathrm{Hom}(1, E) = \varnothing$ → **居住状態は大域的に決定されない** (global WHAT ✗)
 >
@@ -635,7 +635,7 @@ $$\Phi(-1)=\mathrm{Existence},\quad \Phi(0)=\mathrm{Object},\quad \Phi(1)=\mathr
 
 > **系 6.5.3 (忘却の階層的構造 — Paper VII §6.3 との統合).** Paper VII 定理 6.3.1 の普遍フィルトレーション
 >
-> $$U_{\text{arrow}}(1) \leq U_{\text{compose}}(1.5) \leq U_{\text{depth}}(2) \leq U_{\text{precision}}(3) \leq U_{\text{causal}}(4) \leq U_{\text{context}}(\infty\!-\!1) \leq U_{\text{adjoint}}(\infty) \leq U_{\text{self}}(\omega)$$
+> $$U_{\text{arrow}}(1) \leq U_{\text{compose}}(1.5) \leq U_{\text{depth}}(2) \leq U_{\text{precision}}(3) \leq U_{\text{causal}}(4) \leq U_{\text{context}}(\infty\negthinspace -\negthinspace 1) \leq U_{\text{adjoint}}(\infty) \leq U_{\text{self}}(\omega)$$
 >
 > は α-忘却濾過 {C_α} の離散的骨格 (discrete skeleton) として解釈される。括弧内の数値は圏論的 cell 次元であり、α-忘却濾過における離散化された α 値に対応する:
 >
@@ -700,13 +700,13 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 
 > **命題 6.7.4c (境界閉包定理).** 拡張写像 $\bar{\eta}: \bar{\mathbb{R}} \to [0,1]$ を
 >
-> $$\bar{\eta}(\alpha) := \begin{cases} 0 & \text{if } \alpha = -\infty \\ \eta(\alpha) = \frac{1}{1+e^{-\alpha}} & \text{if } \alpha \in \mathbb{R} \\ 1 & \text{if } \alpha = +\infty \end{cases}$$
+> $$\bar{\eta}(\alpha) := \begin{cases} 0 & \text{if } \alpha = -\infty \cr \eta(\alpha) = \frac{1}{1+e^{-\alpha}} & \text{if } \alpha \in \mathbb{R} \cr 1 & \text{if } \alpha = +\infty \end{cases}$$
 >
-> と定義する（ $\bar{\mathbb{R}} := \mathbb{R} \cup \{-\infty, +\infty\}$ は二点コンパクト化）。このとき:
+> と定義する（ $\bar{\mathbb{R}} := \mathbb{R} \cup \lbrace -\infty, +\infty\rbrace$ は二点コンパクト化）。このとき:
 >
 > (i) $\bar{\eta}$ は $\bar{\mathbb{R}}$ 上の連続単調増加全射 $\bar{\mathbb{R}} \to [0,1]$ であり、位相的同相写像。
 >
-> (ii) $\bar{\eta}$ は α-忘却濾過の境界公理と整合的: $\bar{\eta}(-\infty) = 0$ は (F2) $C_0 = C$ に、 $\bar{\eta}(+\infty) = 1$ は (F3) $\mathrm{Mor}(C_1) = \{\mathrm{id}\}$ に対応。
+> (ii) $\bar{\eta}$ は α-忘却濾過の境界公理と整合的: $\bar{\eta}(-\infty) = 0$ は (F2) $C_0 = C$ に、 $\bar{\eta}(+\infty) = 1$ は (F3) $\mathrm{Mor}(C_1) = \lbrace \mathrm{id}\rbrace$ に対応。
 >
 > (iii) $\mathrm{CPS}^{Z_2}$ の拡大は**不要**: $\bar{\eta}$ の端点 $\pm\infty$ に対応する対象は CPS^{Z₂} には存在しないが、B の値域は Filt([0,1], WdSub(C)) であり、C_0 と C_1 は忘却濾過として**既に定義済み**（(F2), (F3)）。したがって B の値域を閉包するために必要なのは $\bar{\eta}$ の連続拡張のみであり、CPS^{Z₂} の圏構造の変更は不要。
 >
@@ -738,7 +738,7 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 
 > *証明.*
 >
-> (a) 反例の構成: 有限圏 $C$ に $\mathrm{Hom}(X, Y) = \{f, g\}$、 $|f| = |g| = 0$、 $E(f) = E(g) = 1/2$ とする。すると $B(f)$ と $B(g)$ は共に「 $\alpha < 1/2$ で存在し $\alpha \geq 1/2$ で消滅」という同一の生存プロファイルを持つ。B は両者を区別できない。
+> (a) 反例の構成: 有限圏 $C$ に $\mathrm{Hom}(X, Y) = \lbrace f, g\rbrace$、 $|f| = |g| = 0$、 $E(f) = E(g) = 1/2$ とする。すると $B(f)$ と $B(g)$ は共に「 $\alpha < 1/2$ で存在し $\alpha \geq 1/2$ で消滅」という同一の生存プロファイルを持つ。B は両者を区別できない。
 >
 > (b) (Sep) の下では: $B(f) = B(g)$ ならば全ての $\alpha$ で $f \in \mathrm{Mor}(C_\alpha) \Leftrightarrow g \in \mathrm{Mor}(C_\alpha)$。これは $E(f) = E(g)$ を意味する。命題 6.7.4(ii) より $|f| = |g|$ も保存される。(Sep) より $f = g$。
 >
@@ -756,7 +756,7 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 
 > **定義 6.7.10a (Paper I テーゼの圏論的定式化).** Paper I の中心テーゼ——「プロセスの本質はその忘却に対する応答で決定される」——を以下のように定式化する:
 >
-> $$\textbf{(T₁)}_{\mathrm{cat}} \quad \forall\, f, g \in \mathrm{Mor}(\mathrm{CPS}^{Z_2})(X, Y): \left[\forall\, \alpha \in [0,1],\; f \in \mathrm{Mor}(C_\alpha) \Leftrightarrow g \in \mathrm{Mor}(C_\alpha)\right] \wedge |f| = |g| \;\Longrightarrow\; f = g$$
+> $$\textbf{(T₁)}_{\mathrm{cat}} \quad \forall\thinspace  f, g \in \mathrm{Mor}(\mathrm{CPS}^{Z_2})(X, Y): \left[\forall\thinspace \alpha \in [0,1],\mspace{5mu} f \in \mathrm{Mor}(C_\alpha) \Leftrightarrow g \in \mathrm{Mor}(C_\alpha)\right] \wedge |f| = |g| \mspace{5mu}\Longrightarrow\mspace{5mu} f = g$$
 >
 > すなわち、**忘却に対する生存プロファイル**（どの α で生き残りどの α で消滅するか）と Z₂-次数が射を完全に決定する。
 
@@ -795,22 +795,22 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 >
 > $$
 > p:[0,\pi]\to M
-> $$
+>$$
 >
 > であって、 $\theta$ をその単調座標とするものをいう。ここで使う正規化は、可能な限り既存本文へ還元する。Paper I §6.7.1 は Fisher 計量 $g^{(0)}$ を唯一の計量として固定し、α は計量ではなく接続側にのみ入るとした。したがって経路速度の規格化は**新しい力学**ではなく、固定された計量背景での座標ゲージの選択として扱える。さらに Paper I Appendix C.5 は Liouville 変換（測地座標変換）により変数係数を除去できること、そして canonical simplex 模型ではその測地長が $\pi$ に正規化されることを示した。これを受けて、本節では Paper I §5.9 のノルム表示
 >
 > $$
-> \|F\|=\frac{\alpha_I}{2}\|d\Phi\|\cdot\|T\|_g\cdot|\sin\theta|
-> $$
+> \Vert F\Vert =\frac{\alpha_I}{2}\Vert d\Phi\Vert \cdot\Vert T\Vert _g\cdot|\sin\theta|
+>$$
 >
-> における prefactor $(\alpha_I/2)\|d\Phi\|\|T\|_g$ が、固定計量のもとで選んだ測地的パラメータに吸収されているものを**正規化された Euler path**と呼ぶ。Paper VIII 定理 6.5.1 の力学的面では $g _{\mathrm{eff}}$ は全対象に一様に作用する forgetting face と読まれているから、この正規化の下で経路に沿って変化する局所非整列密度は角度因子 $\sin\theta$ のみで与えられる。 $\alpha_E:[0,\pi]\to[0,1]$ を Euler path 上の**累積忘却度**とし、本稿が route B の最小追加公理として受理するのは次の 1 文である:
+> における prefactor $(\alpha_I/2)\Vert d\Phi\Vert \Vert T\Vert _g$ が、固定計量のもとで選んだ測地的パラメータに吸収されているものを**正規化された Euler path**と呼ぶ。Paper VIII 定理 6.5.1 の力学的面では $g _{\mathrm{eff}}$ は全対象に一様に作用する forgetting face と読まれているから、この正規化の下で経路に沿って変化する局所非整列密度は角度因子 $\sin\theta$ のみで与えられる。 $\alpha_E:[0,\pi]\to[0,1]$ を Euler path 上の**累積忘却度**とし、本稿が route B の最小追加公理として受理するのは次の 1 文である:
 >
 > **(Route B_min)** 正規化 Euler path 上で、累積忘却度 $\alpha_E$ は局所非整列密度 $\rho_E$ の**正規化累積量**である。すなわち、任意の $0\le a\le b\le\pi$ に対し
 >
 > $$
 > \alpha_E(b)-\alpha_E(a)
-> =\frac{\int_a^b \rho_E(\varphi)\,d\varphi}{\int_0^\pi \rho_E(\varphi)\,d\varphi}
-> $$
+> =\frac{\int_a^b \rho_E(\varphi)\thinspace d\varphi}{\int_0^\pi \rho_E(\varphi)\thinspace d\varphi}
+>$$
 >
 > が成り立つ。現行本文で `E1 / E2 / E3` と呼んでいた局所性・一次性・端点正規化は、この 1 文を展開した読みとして扱い、独立公理としては数えない。
 
@@ -820,8 +820,8 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 > \frac{d\alpha_E}{d\theta}=\frac12\sin\theta,
 > \qquad
 > \alpha_E(\theta)=\frac{1-\cos\theta}{2}
-> =\sin^2\!\left(\frac{\theta}{2}\right)
-> $$
+> =\sin^2\negthinspace \left(\frac{\theta}{2}\right)
+>$$
 >
 > を満たす。
 
@@ -829,10 +829,10 @@ Paper III は Amari の α-接続パラメータ α_III ∈ ℝ を用いて CPS
 
 $$
 \alpha_E(\theta)
-=\frac{\int_0^\theta \rho_E(\varphi)\,d\varphi}{\int_0^\pi \rho_E(\varphi)\,d\varphi}
+=\frac{\int_0^\theta \rho_E(\varphi)\thinspace d\varphi}{\int_0^\pi \rho_E(\varphi)\thinspace d\varphi}
 $$
 
-で与えられる。正規化された Euler path では、Paper I §5.9 の prefactor $(\alpha_I/2)\|d\Phi\|\|T\|_g$ は経路上で固定されているから、局所力学で変化するのは角度因子 $\sin\theta$ のみである。したがってある定数 $K>0$ が存在して
+で与えられる。正規化された Euler path では、Paper I §5.9 の prefactor $(\alpha_I/2)\Vert d\Phi\Vert \Vert T\Vert _g$ は経路上で固定されているから、局所力学で変化するのは角度因子 $\sin\theta$ のみである。したがってある定数 $K>0$ が存在して
 
 $$
 \rho_E(\theta)=K\sin\theta
@@ -842,7 +842,7 @@ $$
 
 $$
 \alpha_E(\theta)
-=\frac{\int_0^\theta K\sin\varphi\,d\varphi}{\int_0^\pi K\sin\varphi\,d\varphi}
+=\frac{\int_0^\theta K\sin\varphi\thinspace d\varphi}{\int_0^\pi K\sin\varphi\thinspace d\varphi}
 =\frac{1-\cos\theta}{2}
 $$
 
@@ -859,13 +859,13 @@ $$
 > $$
 > \alpha_{\mathrm{III}}^{E}(\theta):=\log\frac{\alpha_E(\theta)}{1-\alpha_E(\theta)}
 > =2\log\tan\left(\frac{\theta}{2}\right)
-> $$
+>$$
 >
 > を定めると、定義 6.7.1 の正規化写像 η に対して
 >
 > $$
-> \eta\!\left(\alpha_{\mathrm{III}}^{E}(\theta)\right)=\alpha_E(\theta)
-> $$
+> \eta\negthinspace \left(\alpha_{\mathrm{III}}^{E}(\theta)\right)=\alpha_E(\theta)
+>$$
 >
 > が成り立つ。したがって Euler path 上では
 >
@@ -873,7 +873,7 @@ $$
 > \theta \longmapsto \alpha_{\mathrm{III}}^{E}(\theta)
 > \xrightarrow{\ \eta\ }
 > \alpha_E(\theta)
-> $$
+>$$
 >
 > が可換であり、 $\alpha_E$ は `α_III → α_VIII` 架橋の**開区間上での経路実現**とみなせる。さらに端点では $\alpha_{\mathrm{III}}^{E}(\theta)$ は発散するが、
 >
@@ -881,7 +881,7 @@ $$
 > \lim_{\theta\to 0^+}\alpha_{\mathrm{III}}^{E}(\theta)=-\infty,
 > \qquad
 > \lim_{\theta\to \pi^-}\alpha_{\mathrm{III}}^{E}(\theta)=+\infty
-> $$
+>$$
 >
 > と命題 6.7.4c の境界閉包 $\bar{\eta}(-\infty)=0$, $\bar{\eta}(+\infty)=1$ を組み合わせれば、境界値として $\alpha_E(0)=0$, $\alpha_E(\pi)=1$ が回復される。したがって可換性は開区間で成立し、端点では既存の boundary closure によって閉じる。
 
@@ -891,7 +891,7 @@ $$
 > E_p:I_\pi\to\mathrm{Filt}([0,1],\mathrm{WdSub}(C)),
 > \qquad
 > E_p(\theta):=C_{\alpha_E(\theta)}
-> $$
+>$$
 >
 > と定めることで得られる。 $\alpha_E$ は $[0,\pi]$ 上で単調増加であり、(F4) より $\theta_1\le\theta_2 \Rightarrow C_{\alpha_E(\theta_2)}\subseteq C_{\alpha_E(\theta_1)}$ だから、 $E_p$ は経路順序を忘却濾過の縮退列へ送る order-preserving functor になる。したがって Euler path の categorical content はスカラー $\alpha_E$ 単体ではなく、それが誘導する濾過列 $E_p$ にある。
 
@@ -931,19 +931,19 @@ $$
 
 S_α(X) を C の篩として見る素朴な修正として、**C-拡大 α-篩** $\bar{S}_\alpha(X)$ を、S_α(X) を C の右イデアルで閉じたものとして定義する:
 
-$$\bar{S}_\alpha(X) := \{h \in \mathrm{Mor}(C) \mid \mathrm{cod}(h) = X,\; \exists f \in S_\alpha(X),\; \exists g \in \mathrm{Mor}(C): h = f \circ g\}$$
+$$\bar{S}_\alpha(X) := \lbrace h \in \mathrm{Mor}(C) \mid \mathrm{cod}(h) = X,\mspace{5mu} \exists f \in S_\alpha(X),\mspace{5mu} \exists g \in \mathrm{Mor}(C): h = f \circ g\rbrace$$
 
 $\bar{S}_\alpha(X)$ は C 上の X の篩であり、C_α の射から C の合成で生成される最小の篩である。
 
 > **定義 6.8.5 (α-被覆族).** 各対象 X に対し、α-被覆族 J_α(X) を
 >
-> $$J_\alpha(X) := \{T \text{ sieve on } X \mid \exists\beta \leq \alpha:\; \bar{S}_\beta(X) \subseteq T\}$$
+> $$J_\alpha(X) := \lbrace T \text{ sieve on } X \mid \exists\beta \leq \alpha:\mspace{5mu} \bar{S}_\beta(X) \subseteq T\rbrace$$
 >
 > と定義する。すなわち、忘却パラメータ β ≤ α で生成される篩 $\bar{S}_\beta(X)$ を含む全ての篩を被覆とする。この定義は上方閉（飽和）条件を内蔵する: $T \in J _\alpha(X)$ かつ $T \subseteq T'$（篩）ならば $T' \in J _\alpha(X)$ が直ちに従う。
 
 > **監査 6.8.6 (素朴な C-拡大構成の退化).** 上の $\bar{S}_\alpha(X)$ を用いると、任意の α と X について $\bar{S} _\alpha(X)=t_X$ となる。したがって定義 6.8.5 の $J _\alpha(X)$ は全 α で最大篩のみを被覆とする自明な位相へ退化し、非自明な α 依存 Grothendieck 位相は得られない。
 
-*証明.* C_α は広部分圏であるから、任意の対象 X について $id_X \in Mor(C_\alpha)$ であり、したがって $id_X \in S_\alpha(X)$。任意の C の射 h: Z → X に対し、 $h = id_X \circ h$ と書ける。定義 6.8.4 の C-拡大では $f=id_X \in S_\alpha(X)$ と $g=h \in Mor(C)$ を許すので、全ての h: Z → X が $\bar{S}_\alpha(X)$ に含まれる。よって $\bar{S} _\alpha(X)=t_X$。このとき $J _\alpha(X)=\{T \mid t_X \subseteq T\}=\{t_X\}$ であり、α に依存しない。□
+*証明.* C_α は広部分圏であるから、任意の対象 X について $id_X \in Mor(C_\alpha)$ であり、したがって $id_X \in S_\alpha(X)$。任意の C の射 h: Z → X に対し、 $h = id_X \circ h$ と書ける。定義 6.8.4 の C-拡大では $f=id_X \in S_\alpha(X)$ と $g=h \in Mor(C)$ を許すので、全ての h: Z → X が $\bar{S}_\alpha(X)$ に含まれる。よって $\bar{S} _\alpha(X)=t_X$。このとき $J _\alpha(X)=\lbrace T \mid t_X \subseteq T\rbrace =\lbrace t_X\rbrace$ であり、α に依存しない。□
 
 **帰結.** 現行の素朴構成は Grothendieck 位相としては閉じるが、得られるのは常に自明位相である。したがって OP-VIII-1 の非自明な site-level realization は、次のいずれかを満たす別構成を要する:
 
@@ -988,11 +988,11 @@ $\bar{S}_\alpha(X)$ は C 上の X の篩であり、C_α の射から C の合�
 
 **設定.** $S^1$ を円周、 $p: \mathbb{R} \to S^1$ を被覆写像 $p(t) = e^{2\pi i t}$ とする。 $\mathbb{R}$ の $S^1$ 上の局所切断の層 $E \in \mathrm{Sh}(S^1)$ を次の関手で定義する:
 
-$$E(U) = \{s: U \to \mathbb{R} \mid p \circ s = \mathrm{id}_U\} \quad (U \subseteq S^1 \text{ 開集合})$$
+$$E(U) = \lbrace s: U \to \mathbb{R} \mid p \circ s = \mathrm{id}_U\rbrace \quad (U \subseteq S^1 \text{ 開集合})$$
 
-**内部的存在** $(\exists x.\; x \in E)$. 任意の開集合 $U \subsetneq S^1$ (真の開部分集合) に対し $E(U) \neq \varnothing$。
-例として $U = S^1 \setminus \{\mathrm{pt}\}$ では、適当な分枝を取ることで $s(e^{2\pi i t}) = t$ が $E(U)$ の要素になる。
-したがって $\mathrm{Sh}(S^1)$ の内部論理で $\exists x.\; x \in E$ が成立する。
+**内部的存在** $(\exists x.\mspace{5mu} x \in E)$. 任意の開集合 $U \subsetneq S^1$ (真の開部分集合) に対し $E(U) \neq \varnothing$。
+例として $U = S^1 \setminus \lbrace \mathrm{pt}\rbrace$ では、適当な分枝を取ることで $s(e^{2\pi i t}) = t$ が $E(U)$ の要素になる。
+したがって $\mathrm{Sh}(S^1)$ の内部論理で $\exists x.\mspace{5mu} x \in E$ が成立する。
 
 **大域的不在** $(\Gamma(E) = \varnothing)$. $E(S^1) = \Gamma(E) = \mathrm{Hom}(1, E) = \varnothing$。
 連続写像 $s: S^1 \to \mathbb{R}$ で $p \circ s = \mathrm{id}_{S^1}$ を満たすものが存在すれば、基本群に $p _* \circ s _* = \mathrm{id} _{\pi_1(S^1)}$ が生じる。
@@ -1077,7 +1077,7 @@ Grothendieck コサイクル条件の非自明性が、α-忘却濾過の単調�
 
 本節も §6.2–§6.5 の定理核から派生する拡張層である。ここで示すのは、射減衰 (F4) を有限対象集合上の射計数へ射影したときに得られる計数的な単調性であり、米田の `α=0` 相対化そのものではない。
 
-**準備.** 局所小圏 C と α-忘却濾過 {C_α} に対し、有限部分対象集合 $\{X_1, \ldots, X_n\} \subseteq \mathrm{Ob}(C)$ を固定する。**射計数行列** (morphism counting matrix) を
+**準備.** 局所小圏 C と α-忘却濾過 {C_α} に対し、有限部分対象集合 $\lbrace X_1, \ldots, X_n\rbrace \subseteq \mathrm{Ob}(C)$ を固定する。**射計数行列** (morphism counting matrix) を
 
 $$M_{ij}(\alpha) := |\mathrm{Hom}_{C_\alpha}(X_i, X_j)|$$
 
@@ -1089,7 +1089,7 @@ $$M_{ij}(\alpha) := |\mathrm{Hom}_{C_\alpha}(X_i, X_j)|$$
 
 **定義 6.10.2 (圏論的忘却エントロピー).** α-忘却濾過 {C_α} の忘却エントロピーを
 
-$$S_{\mathrm{cat}}(\alpha) := \log m(0) - \log m(\alpha) = \log \frac{|\mathrm{Mor}(C)|_{\{X_i\}}}{|\mathrm{Mor}(C_\alpha)|_{\{X_i\}}}$$
+$$S_{\mathrm{cat}}(\alpha) := \log m(0) - \log m(\alpha) = \log \frac{|\mathrm{Mor}(C)|_{\lbrace X_i\rbrace }}{|\mathrm{Mor}(C_\alpha)|_{\lbrace X_i\rbrace }}$$
 
 で定義する。
 

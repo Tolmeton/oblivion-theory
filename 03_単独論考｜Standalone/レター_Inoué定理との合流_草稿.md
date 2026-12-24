@@ -99,7 +99,7 @@ Inoué [9] の中心的構成を忘却論の言語で再計算し、CPS0' の実
 
 **設定.** S¹ を円周とし、p: ℝ → S¹ を被覆写像 p(t) = e^{2πit} とする。ℝ の S¹ 上の局所切断の層を E ∈ Sh(S¹) とする:
 
-$$E(U) = \{s: U \to \mathbb{R} \mid p \circ s = \mathrm{id}_U\} \quad (U \subseteq S^1 \text{ 開集合})$$
+$$E(U) = \lbrace s: U \to \mathbb{R} \mid p \circ s = \mathrm{id}_U\rbrace \quad (U \subseteq S^1 \text{ 開集合})$$
 
 **内部的存在.** 任意の開集合 U ⊊ S¹ (真の開部分集合) に対し、E(U) ≠ ∅ — 被覆の局所切断は常に存在する。例えば U = S¹ \ {pt} ≅ (0,1) に対し s: U → ℝ, s(e^{2πit}) = t は E(U) の要素。Sh(S¹) の内部論理で ∃x. x ∈ E が成立。
 

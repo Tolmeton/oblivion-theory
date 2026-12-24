@@ -94,7 +94,7 @@ Paper II の直接架橋は依然として [予想] 水準にとどまる。
 
 情報幾何学 [1] が示すとおり、二つの確率分布 p, q の距離は Fisher 情報計量 g_{ij} によって定まる:
 
-$$d(p, q) = \inf_{\gamma} \int \sqrt{g_{ij}(\gamma)\dot\gamma^i \dot\gamma^j}\, dt$$
+$$d(p, q) = \inf_{\gamma} \int \sqrt{g_{ij}(\gamma)\dot\gamma^i \dot\gamma^j}\thinspace  dt$$
 
 距離は空間の性質ではなく、計量 (ものさし) の性質である。計量を変えれば距離が変わる。同じ二点間でも距離は一意ではない。
 
@@ -376,7 +376,7 @@ Face Lemma の構造的核心は、随伴 $F \dashv G$ の三角恒等式 $\vare
 
 この階層全体が、Face Lemma の「3射 + 合成制約」の自己無撞着性を、幾何的 defect から保存型 coupling projection へ落とす過程として読めるか? これが本稿最大の未証明予想である。
 
-**[予想 D3]**: Einstein 方程式の場の方程式としての定式化 (最小作用原理 $\delta S_{EH} = 0$, $S_{EH} = \frac{1}{16\pi G_N} \int R \sqrt{-g}\, d^4 x$) は、D2 の三層分離を積分形式で支える minimal non-trivial condition である。これが閉じたとき、Jacobson (1995) の熱力学的導出 ($\delta Q = T dS$ から Einstein 方程式) と Verlinde (2011) の entropic gravity は、この minimal condition の熱力学的 / 情報論的実現例として再読できる。したがって両者は D3 自体の前提ではなく、D1-D3 が閉じた後に妥当性を試す後段の検証面である。
+**[予想 D3]**: Einstein 方程式の場の方程式としての定式化 (最小作用原理 $\delta S_{EH} = 0$, $S_{EH} = \frac{1}{16\pi G_N} \int R \sqrt{-g}\thinspace  d^4 x$) は、D2 の三層分離を積分形式で支える minimal non-trivial condition である。これが閉じたとき、Jacobson (1995) の熱力学的導出 ($\delta Q = T dS$ から Einstein 方程式) と Verlinde (2011) の entropic gravity は、この minimal condition の熱力学的 / 情報論的実現例として再読できる。したがって両者は D3 自体の前提ではなく、D1-D3 が閉じた後に妥当性を試す後段の検証面である。
 
 ### 8.2.1　dictionary の証明義務
 
